@@ -1,0 +1,152 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1791237591,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1791323958
+},
+{
+"id": "14050001982647039",
+"fran": 1791237591,
+"linjer": [
+"13"
+],
+"stopp": [
+"2771000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1789729072,
+1792272600
+]
+],
+"rubrik": "Avstängd hiss vid Hallunda",
+"text": "Hissen vid Hallunda, mot Eriksberg, är avstängd på grund av tekniskt fel. Resenärer hänvisas till hissen mot Eriksberg vid Norsborg. \n\nHissen beräknas åter vara i drift den 16 oktober.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1791269762
+},
+{
+"id": "14050001988554624",
+"fran": 1791237591,
+"linjer": [
+"13"
+],
+"stopp": [
+"2741000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1791190518,
+1791840600
+]
+],
+"rubrik": "Avstängd hiss vid Masmo",
+"text": "Hissen vid Masmo är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1791323958
+},
+{
+"id": "14050001988910652",
+"fran": 1791273157,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [
+"1151000",
+"3201000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1791273082,
+1791276626
+]
+],
+"rubrik": "Stopp mellan Västra Skogen och Fridhemsplan ",
+"text": "Stopp mellan Västra Skogen  och Fridhemsplan i båda riktningarna för tunnelbanans blå linje 10 och 11 på grund av vagnfel. I övrigt kan förseningar och inställda avgångar förekomma.\n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\nTrafiken beräknas åter vara igång cirka kl. 10",
+"till": 1791273369
+},
+{
+"id": "14050001988962384",
+"fran": 1791287004,
+"linjer": [
+"14"
+],
+"stopp": [
+"2221000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1791286988,
+1791895320
+]
+],
+"rubrik": "Avstängd hiss vid Tekniska högskolan",
+"text": "En av hissarna vid Tekniska högskolan, entrén mot Odengatan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Roslagsbanan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1791289839
+},
+{
+"id": "14050001988963905",
+"fran": 1791287250,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1791287224,
+1791290760
+]
+],
+"rubrik": "Felaktigt inställda avgångar",
+"text": "På grund av ett tekniskt fel vid Åkeshov visas enstaka tåg på linje 17, 18 och 19 som inställda under ”Sök avgångar”.",
+"till": 1791290726
+},
+{
+"id": "14050001988993140",
+"fran": 1791292871,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1791292804,
+1791307800
+]
+],
+"rubrik": "Felaktigt inställda avgångar",
+"text": "På grund av ett tekniskt fel vid Åkeshov visas enstaka tåg på linje 17, 18 och 19 som inställda under ”Sök avgångar”.",
+"till": 1791299429
+}
+]
