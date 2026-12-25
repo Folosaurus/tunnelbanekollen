@@ -1,0 +1,183 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1790805594,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1790891926
+},
+{
+"id": "14050001982647039",
+"fran": 1790805594,
+"linjer": [
+"13"
+],
+"stopp": [
+"2771000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1789729072,
+1792272600
+]
+],
+"rubrik": "Avstängd hiss vid Hallunda",
+"text": "Hissen vid Hallunda, mot Eriksberg, är avstängd på grund av tekniskt fel. Resenärer hänvisas till hissen mot Eriksberg vid Norsborg. \n\nHissen beräknas åter vara i drift den 16 oktober.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1790891926
+},
+{
+"id": "14050001986534511",
+"fran": 1790805594,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1121000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790676438,
+1790902800
+]
+],
+"rubrik": "Avstängd hiss vid Rådmansgatan",
+"text": "En av hissarna vid Rådmansgatan, entrén mot Handelshögskolan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Tegnérgatan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1790891926
+},
+{
+"id": "14050001987317820",
+"fran": 1790836736,
+"linjer": [
+"11"
+],
+"stopp": [
+"3231000",
+"3251000",
+"3261000",
+"3271000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790836707,
+1790840100
+]
+],
+"rubrik": "Stopp mellan Akalla och Hallonbergen",
+"text": "Stopp mellan Akalla och Hallonbergen i båda riktningarna för tunnelbanans blå linje 11 på grund av tekniskt fel på banan. I övrigt kan förseningar och inställda avgångar förekomma.\n\nErsättningsbussar är beställda,\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\nTrafiken beräknas åter vara igång cirka kl. 09:30",
+"till": 1790836936
+},
+{
+"id": "14050001987319645",
+"fran": 1790837059,
+"linjer": [
+"11"
+],
+"stopp": [
+"1051000",
+"1151000",
+"3031000",
+"3131000",
+"3161000",
+"3201000",
+"3211000",
+"3221000",
+"3231000",
+"3251000",
+"3261000",
+"3271000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790837025,
+1790840580
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans blå linje 11 på grund av tidigare tekniskt fel på banan.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1790837946
+},
+{
+"id": "14050001987427027",
+"fran": 1790860516,
+"linjer": [
+"14"
+],
+"stopp": [
+"2831000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790860455,
+1791495000
+]
+],
+"rubrik": "Avstängd hiss vid Hägerstensåsen",
+"text": "Hissen vid Hägerstensåsen, entrén mot Personnevägen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Hägerstensåsen.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1790870172
+},
+{
+"id": "14050001987445368",
+"fran": 1790862953,
+"linjer": [
+"13"
+],
+"stopp": [],
+"orsak": 11,
+"effekt": 8,
+"giltig": [
+[
+1790862946,
+1790866490
+]
+],
+"rubrik": "Stopp mellan Sätra och Liljeholmen",
+"text": "Stopp mellan Sätra  och Liljeholmen i båda riktningarna för tunnelbanans röda linje 13 på grund av ordningsproblem. I övrigt kan förseningar och inställda avgångar förekomma.\n\nBussar är beställda och beräknas preliminärt vara i trafik cirka kl. 16:20 \nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\nTrafiken beräknas åter vara igång cirka kl. 16:50",
+"till": 1790863332
+},
+{
+"id": "14050001987450306",
+"fran": 1790863407,
+"linjer": [
+"13"
+],
+"stopp": [],
+"orsak": 11,
+"effekt": 8,
+"giltig": [
+[
+1790863377,
+1790866962
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans röda linje 13 på grund av tidigare ordningsproblem.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1790866914
+}
+]
