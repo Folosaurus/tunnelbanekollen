@@ -79,6 +79,7 @@ def bygg(mapp, ut):
         if all(x.exists() for x in d3):
             for x in d3: (k / x.name).symlink_to(x)
     bas = json.loads(gzip.open(ROT / "app/bas.json.gz", "rt").read())
+    P = None
     with tempfile.TemporaryDirectory() as d:
         try:
             f = os.environ.get("NATT_GTFS")
@@ -90,6 +91,9 @@ def bygg(mapp, ut):
                     with zipfile.ZipFile(f"{d}/ny.zip", "w") as z:
                         for x in pathlib.Path(f"{d}/st").rglob("*.txt"): z.write(x, x.name)
                     f = f"{d}/ny.zip"
+            sys.path.insert(0, str(ROT / "app/analys")); import start
+            try: P = start.plan(f, IDAG - dt.timedelta(1))
+            except Exception as e: print("Första och sista tåget kunde inte räknas:", type(e).__name__, str(e)[:200])
             tidtabell(bas, f, IDAG - dt.timedelta(1)); print("tidtabell:", len(bas["trips"]), "turer till", max(bas["day"]))
         except Exception as e:
             print("Tidtabellen kunde inte förnyas, den inbyggda används:", type(e).__name__, str(e)[:200])
@@ -101,6 +105,9 @@ def bygg(mapp, ut):
     import dag, stn
     J = dag.build(); bas["dag"] = dict(e=J["e"][:1], d={d: x for d, x in J["d"].items() if x["i"] == 0})
     bas["stn"] = stn.build(); print("dagar:", len(bas["stn"]["d"]), "till", bas["stn"]["d"][-1], "tidtabell från", bas["stn"]["t0"])
+    if P:
+        import start, era
+        bas["start"] = start.bygg(P, E[0], bas["stn"]["t0"], {str(d) for d in era.eras()[1]}); print("börjar och tas ur:", len(bas["start"]["u"]), "tider")
     import sido
     try:
         bas["sido"] = sido.build(str(mapp.parent / "perioder")); print("sidospår:", len(bas["sido"]["e"]), "fall ur", len(bas["sido"]["d"]), "dygn med positioner")
