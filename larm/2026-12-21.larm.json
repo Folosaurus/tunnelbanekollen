@@ -1,0 +1,180 @@
+[
+{
+"id": "14050002016295255",
+"fran": 1797807604,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"1011000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797654300,
+1798328100
+]
+],
+"rubrik": "Ombord B2 SLU bussterminal",
+"text": "Bussar mot Nacka och Värmdö avgår från Slussens nya bussterminal",
+"till": 1797893962
+},
+{
+"id": "14050002018455858",
+"fran": 1797807604,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1797495077,
+1798756200
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med våren 2027. ",
+"till": 1797893962
+},
+{
+"id": "14050002019451018",
+"fran": 1797807604,
+"linjer": [
+"10"
+],
+"stopp": [
+"3431000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797769760,
+1798410600
+]
+],
+"rubrik": "Avstängd hiss vid Sundbybergs centrum",
+"text": "En av hissarna vid Sundbybergs centrum, entrén mot Sundbybergs station, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Prästgårdsgatan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797893962
+},
+{
+"id": "14050002019578786",
+"fran": 1797826368,
+"linjer": [
+"10"
+],
+"stopp": [
+"3451000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797826303,
+1798434694
+]
+],
+"rubrik": "Avstängd hiss vid Rissne",
+"text": "Hissen vid Rissne är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797893962
+},
+{
+"id": "14050002019679625",
+"fran": 1797852441,
+"linjer": [
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797852434,
+1797856030
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan Gröna och Röda linjens plattformar och biljetthallen vid entrén mot Centralstationen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797853431
+},
+{
+"id": "14050002019719433",
+"fran": 1797862143,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2511000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797862088,
+1798497000
+]
+],
+"rubrik": "Avstängd hiss vid Mariatorget",
+"text": "En av hissarna vid Mariatorget, entrén mot Mariatorget, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Polishuset.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797869476
+},
+{
+"id": "14050002019771350",
+"fran": 1797871152,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1171000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797871119,
+1798479480
+]
+],
+"rubrik": "Avstängd hiss vid Kristineberg",
+"text": "Hissen vid Kristineberg är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797893962
+},
+{
+"id": "14050002019774251",
+"fran": 1797871514,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2531000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797871454,
+1798497000
+]
+],
+"rubrik": "Avstängd hiss vid Hornstull",
+"text": "Hissen vid Hornstull, entrén mot Högalidsparken, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Hornstull och bussar.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797893962
+}
+]
