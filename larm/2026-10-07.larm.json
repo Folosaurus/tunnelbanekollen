@@ -1,0 +1,110 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1791323981,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1791410377
+},
+{
+"id": "14050001988554624",
+"fran": 1791323981,
+"linjer": [
+"13"
+],
+"stopp": [
+"2741000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1791190518,
+1791840600
+]
+],
+"rubrik": "Avstängd hiss vid Masmo",
+"text": "Hissen vid Masmo är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1791380072
+},
+{
+"id": "14050001989413885",
+"fran": 1791383336,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1301000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1791383299,
+1791993600
+]
+],
+"rubrik": "Avstängd hiss vid Vällingby",
+"text": "Hissen vid Vällingby, mellan plattfomen för tåg mot Hässelby strand och entrén mot Lyckselevägen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Vällingbyplan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1791410377
+},
+{
+"id": "14050001989485254",
+"fran": 1791397526,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1791397502,
+1791761400
+]
+],
+"rubrik": "Utgången vid Liljeholmen mot Trekanten kommer stängas av den 12 oktober",
+"text": "Från och med måndag den 12 oktober är utgången vid Liljeholmen mot Trekanten avstängd på grund av arbeten med tunnelbanans nya gula linje. Även utomhustrappan från Liljeholmstorget mot Trekanten kommer stängas av i samband med att utgången från tunnelbanan stängs av.\n\nUtgången från tunnelbanan och utomhustrappan kommer att vara avstängda under hela arbetets gång. För passage mot Trekanten hänvisar vi till utgången mot Nybohovshissen alternativt utgången mot Tvärbanan.\n\nLäs mer om den nya gula linjen på nyatunnelbanan.se/gul-linje.",
+"till": 1791410377
+},
+{
+"id": "14050001989502667",
+"fran": 1791398084,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2601000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1791398039,
+1791761400
+]
+],
+"rubrik": "Inför Sölves avst. RP",
+"text": "Liljeholmen: Fr.o.m. måndag den 12 oktober kommer utgången mot Trekanten stängas av pga arbeten med tunnelbanans nya gula linje. Läs mer på sl.se under trafikläget.",
+"till": 1791410377
+}
+]
