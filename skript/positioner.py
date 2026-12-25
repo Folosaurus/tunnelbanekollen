@@ -1,20 +1,15 @@
-"""Testar om tåg på stickspår syns i SL:s historiska fordonspositioner (KoDa).
+"""Hämtar alla tunnelbanetågs positioner för en dag ur KoDa, även tåg som rapporterar utan tur.
 
-Sparar för en dag: alla fordon inom en ruta runt en plats, samt alla tunnelbanefordon som rapporterar utan tur.
-Nyckeln läses från KODA_KEY och skrivs aldrig ut.
-Användning: python positioner.py <utmapp> <datum> [lat_min lat_max lon_min lon_max]
+En rad per ny rapport från tåget. Nyckeln läses från KODA_KEY och skrivs aldrig ut.
+Användning: python positioner.py <utmapp> <datum>
 """
 import gzip, pathlib, subprocess, sys, tempfile
 from google.transit import gtfs_realtime_pb2 as rt
 from hamta import FORDON, Fel, ladda, skriv
 
-RUTA = (59.2725, 59.2825, 18.0890, 18.1010)  # Skogskyrkogården med stickspåret söder om stationen
-
-
 def main():
     ut, datum = pathlib.Path(sys.argv[1]), sys.argv[2]
-    ruta = tuple(map(float, sys.argv[3:7])) if len(sys.argv) >= 7 else RUTA
-    mal = ut / f"{datum}.pos.csv.gz"
+    mal = ut / f"{datum}.alla.csv.gz"
     if mal.exists():
         return
     with tempfile.TemporaryDirectory() as d:
@@ -27,7 +22,7 @@ def main():
             raise Fel("Arkivet gick inte att packa upp")
         arkiv.unlink()
         rader, sist, lasta, trasiga = [], 0, 0, 0
-        tb, utan, iruta = set(), set(), set()
+        tb, utan, forra = set(), set(), {}
         for f in sorted(x for x in mapp.rglob("*") if x.is_file()):
             try:
                 data = f.read_bytes()
@@ -46,22 +41,20 @@ def main():
             for e in h.entity:
                 v = e.vehicle
                 fid, tur, la, lo = v.vehicle.id, v.trip.trip_id, v.position.latitude, v.position.longitude
-                metro = bool(FORDON.match(fid))
-                inne = ruta[0] <= la <= ruta[1] and ruta[2] <= lo <= ruta[3]
-                if metro:
-                    tb.add(fid)
-                    if not tur:
-                        utan.add(fid)
-                if inne:
-                    iruta.add(fid)
-                if inne or (metro and not tur):
-                    rader.append((nu, v.timestamp or "", fid, tur, v.trip.schedule_relationship, f"{la:.6f}", f"{lo:.6f}",
-                                  f"{v.position.bearing:.0f}", f"{v.position.speed:.1f}", v.stop_id[-7:], v.current_status, int(inne)))
+                if not FORDON.match(fid):
+                    continue
+                tb.add(fid)
+                if not tur:
+                    utan.add(fid)
+                nyckel = (v.timestamp or nu, tur)
+                if forra.get(fid) == nyckel:
+                    continue
+                forra[fid] = nyckel
+                rader.append((fid[-6:], v.timestamp or nu, tur, f"{la:.5f}", f"{lo:.5f}", f"{v.position.bearing:.0f}", nu))
         if not lasta:
             raise Fel("Inga läsbara filer i arkivet")
-        skriv(mal, ["sedd", "tid", "fordon", "tur", "typ", "lat", "lon", "riktning", "fart", "stopp", "status", "i_rutan"], rader)
-        print(f"  {lasta} lästa, {trasiga} trasiga, {len(tb)} tunnelbanefordon, {len(utan)} av dem någon gång utan tur, "
-              f"{len(iruta)} fordon i rutan, {len(rader)} rader", flush=True)
+        skriv(mal, ["omlopp", "tid", "tur", "lat", "lon", "riktning", "sedd"], sorted(rader))
+        print(f"  {lasta} lästa, {trasiga} trasiga, {len(tb)} tåg, {len(utan)} av dem någon gång utan tur, {len(rader)} rader", flush=True)
 
 
 if __name__ == "__main__":
