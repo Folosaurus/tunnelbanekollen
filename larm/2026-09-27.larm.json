@@ -1,0 +1,335 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1790460003,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1790546376
+},
+{
+"id": "14050001982647039",
+"fran": 1790460003,
+"linjer": [
+"13"
+],
+"stopp": [
+"2771000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1789729072,
+1792272600
+]
+],
+"rubrik": "Avstängd hiss vid Hallunda",
+"text": "Hissen vid Hallunda, mot Eriksberg, är avstängd på grund av tekniskt fel. Resenärer hänvisas till hissen mot Eriksberg vid Norsborg. \n\nHissen beräknas åter vara i drift den 16 oktober.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1790546376
+},
+{
+"id": "14050001985157121",
+"fran": 1790460003,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [
+"3161000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790343197,
+1790976600
+]
+],
+"rubrik": "Avstängd hiss vid Stadshagen",
+"text": "En av hissarna vid Stadshagen, entrén mot Mariedalsvägen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot S:t Görans sjukhus.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1790546376
+},
+{
+"id": "14050001985708276",
+"fran": 1790464507,
+"linjer": [
+"10"
+],
+"stopp": [],
+"orsak": 11,
+"effekt": 8,
+"giltig": [
+[
+1790464445,
+1790479800
+]
+],
+"rubrik": "Stopp mellan Fridhemsplan och Sundbybergs C ",
+"text": "Stopp mellan Fridhemsplan och Sundbybergs C  i båda riktningarna för tunnelbanans blå linje 10 på grund av ordningsproblem. I övrigt kan förseningar och inställda avgångar förekomma.\n\n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\n",
+"till": 1790464688
+},
+{
+"id": "14050001985709368",
+"fran": 1790464744,
+"linjer": [
+"10"
+],
+"stopp": [],
+"orsak": 11,
+"effekt": 8,
+"giltig": [
+[
+1790464730,
+1790479800
+]
+],
+"rubrik": "Stopp mellan Fridhemsplan och Västra skogen",
+"text": "Stopp mellan Fridhemsplan och Västra skogen  i båda riktningarna för tunnelbanans blå linje 10 på grund av ordningsproblem. I övrigt kan förseningar och inställda avgångar förekomma.\n\n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\n",
+"till": 1790464869
+},
+{
+"id": "14050001985769686",
+"fran": 1790499709,
+"linjer": [
+"13"
+],
+"stopp": [
+"1011000",
+"1021000",
+"1051000",
+"2101000",
+"2111000",
+"2121000",
+"2131000",
+"2211000",
+"2221000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790499660,
+1790528400
+]
+],
+"rubrik": "Reducerad trafik",
+"text": "Reducerad trafik för tunnelbanans röda linje 13 mellan Östermalmstorg och Ropsten på grund av växelfel.\n\nFör resor till och från Ropsten: Tågbyte krävs vid Östermalmstorg spår 1.\n\nI övrigt kan förseningar och inställda avgångar förekomma. Det kan bli trångt ombord på tågen.\n\nTrafiken beräknas vara åter igång igen 27/9.",
+"till": 1790528398
+},
+{
+"id": "14050001985801538",
+"fran": 1790504851,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790504809,
+1790528400
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans röda linje 13 och 14 på grund av växelfel.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1790504966
+},
+{
+"id": "14050001985806691",
+"fran": 1790505022,
+"linjer": [
+"14"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790505003,
+1790528400
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans röda linje 14 på grund av växelfel.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1790505134
+},
+{
+"id": "14050001985843525",
+"fran": 1790513152,
+"linjer": [
+"11"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790513095,
+1790516681
+]
+],
+"rubrik": "Förseningar för tunnelbanans blå linje 11",
+"text": "Förseningar upp till 6 minuter för tunnelbanans blå linje 11 på grund av tekniskt fel. Inställda avgångar förekommer.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1790513152
+},
+{
+"id": "14050001985844035",
+"fran": 1790513228,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790513146,
+1790516700
+]
+],
+"rubrik": "Förseningar för tunnelbanans blå linje 10 och 11",
+"text": "Förseningar upp till 6 minuter för tunnelbanans blå linje 10 och 11 på grund av tekniskt fel. Inställda avgångar förekommer.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1790513228
+},
+{
+"id": "14050001985844654",
+"fran": 1790513285,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790513232,
+1790516700
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar upp till 6 minuter för tunnelbanans blå linje 10 och 11 på grund av tekniskt fel. Inställda avgångar förekommer.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1790515324
+},
+{
+"id": "14050001985852592",
+"fran": 1790515380,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790515351,
+1790524800
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar upp till 6 minuter för tunnelbanans blå linje 10 och 11 på grund av tekniskt fel. Inställda avgångar förekommer.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1790516988
+},
+{
+"id": "14050001985860754",
+"fran": 1790517049,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790517006,
+1790524800
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar upp till 6 minuter för tunnelbanans blå linje 10 och 11 på grund av tidigare tekniskt fel. Inställda avgångar förekommer.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1790517566
+},
+{
+"id": "14050001985899780",
+"fran": 1790525353,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790525303,
+1790528820
+]
+],
+"rubrik": "Förseningar, inställda avgångar och förlängd restid",
+"text": "Förseningar och inställda avgångar för tunnelbanans gröna linje 17, 18 och 19 på grund av vagnfel. Alla tåg samsas på ett spår mellan Rådmansgatan och Fridhemsplan i båda riktningarna vilket medför förlängd restid på upp till 15 minuter. Det kan bli trångt ombord på tågen.\n\nTåg kan avgå från annat spår än ordinarie, uppmärksamma utrop från förare angående tågets destination.\n\nPrognos för när trafiken åter kan bedrivas med normal kapacitet saknas.",
+"till": 1790525413
+},
+{
+"id": "14050001985901336",
+"fran": 1790525527,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790525482,
+1790529074
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare vagnfel.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1790527850
+},
+{
+"id": "14050001985910519",
+"fran": 1790527917,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790527792,
+1790532000
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare vagnfel.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1790528277
+}
+]
