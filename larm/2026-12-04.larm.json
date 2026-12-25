@@ -1,0 +1,569 @@
+[
+{
+"id": "14050002008058626",
+"fran": 1796338794,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1231000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1795334018,
+1796382000
+]
+],
+"rubrik": "Avstängd hiss vid Brommaplan",
+"text": "Hissen vid Brommaplan är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1796381952
+},
+{
+"id": "14050002008985944",
+"fran": 1796338794,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2511000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1795529226,
+1796400000
+]
+],
+"rubrik": "Begränsad framkomlighet vid Mariatorget",
+"text": "Begränsad framkomlighet vid entrén mot Mariatorget på grund av underhållsarbeten. Om möjligt välj annan väg.\n\nArbetet beräknas pågå till den 4 december.",
+"till": 1796399970
+},
+{
+"id": "14050002011064593",
+"fran": 1796338794,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2601000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1795986964,
+1796776200
+]
+],
+"rubrik": "Underhållsarbete vid Liljeholmen",
+"text": "Mellan den 29 november och 8 december kommer tågen mot Fruängen och Norsborg under kvällstid att avgå från spår 3 pga underhållsarbete. \n\nDessa dagar gäller ändrat avgångsspår:\n\nSöndag 29 nov från kl 21:30\nTisdag 01 dec från kl 21:30\nTorsdag 03 dec från kl 21:30\nSöndag 06 dec från kl 21:30\nTisdag 08 dec från kl 21:30\n\nVar uppmärksamma på utrop från förare angående tågets destination.",
+"till": 1796425123
+},
+{
+"id": "14050002011773783",
+"fran": 1796338794,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1796127529,
+1804717800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med våren 2027. ",
+"till": 1796425123
+},
+{
+"id": "14050002011974339",
+"fran": 1796338794,
+"linjer": [
+"13"
+],
+"stopp": [
+"2621000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796156624,
+1796769000
+]
+],
+"rubrik": "Avstängd hiss vid Örnsberg",
+"text": "Hissen vid Örnsberg är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1796364744
+},
+{
+"id": "14050002012701667",
+"fran": 1796338794,
+"linjer": [
+"13"
+],
+"stopp": [
+"2771000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796295368,
+1796941800
+]
+],
+"rubrik": "Avstängd hiss vid Hallunda",
+"text": "Hissen vid Hallunda, mot Hallunda torg, är avstängd på grund av tekniskt fel.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1796425123
+},
+{
+"id": "14050002012896737",
+"fran": 1796338794,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1511000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796328157,
+1796941800
+]
+],
+"rubrik": "Avstängd hiss vid Medborgarplatsen",
+"text": "En av hissarna vid Medborgarplatsen är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1796425123
+},
+{
+"id": "14050002012957159",
+"fran": 1796355525,
+"linjer": [
+"11"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796355482,
+1796360400
+]
+],
+"rubrik": "Trafikstörning på Blå linjen",
+"text": "En trafikstörning har nyss inträffat på tunnelbanans blå linje.\n\nOm du befinner dig på en station eller ombord på ett tåg: Var uppmärksam på högtalarutrop.\n\nVid behov kommer mer information att publiceras i SL-appen, på SL.se och de digitala skyltarna på station.",
+"till": 1796356230
+},
+{
+"id": "14050002012958333",
+"fran": 1796355783,
+"linjer": [
+"11"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796355762,
+1796360400
+]
+],
+"rubrik": "Stopp mellan Hallonbergen och Västra skogen",
+"text": "Stopp mellan Hallonbergen och Västra skogen i båda riktningarna för tunnelbanans blå linje 11 på grund av tekniskt fel på banan. I övrigt kan förseningar och inställda avgångar förekomma.\n\nBussar är beställda och beräknas preliminärt vara i trafik cirka kl. 05:30 \nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\n",
+"till": 1796356230
+},
+{
+"id": "14050002013045587",
+"fran": 1796371418,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1796371404,
+1796389200
+]
+],
+"rubrik": "Trafikstörning på Röda linjen",
+"text": "En trafikstörning har nyss inträffat på tunnelbanans röda linje.\n\nOm du befinner dig på en station eller ombord på ett tåg: Var uppmärksam på högtalarutrop.\n\nVid behov kommer mer information att publiceras i SL-appen, på SL.se och de digitala skyltarna på station.",
+"till": 1796371884
+},
+{
+"id": "14050002013051217",
+"fran": 1796372029,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 12,
+"effekt": 8,
+"giltig": [
+[
+1796371725,
+1796375316
+]
+],
+"rubrik": "Enstaka förseningar och inställda avgångar",
+"text": "Enstaka förseningar och inställda avgångar kan förekomma för tunnelbanans röda linje 13 och 14 på grund av tidigare sjukdomsfall.",
+"till": 1796372029
+},
+{
+"id": "14050002013179718",
+"fran": 1796394986,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1231000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796394937,
+1796657700
+]
+],
+"rubrik": "Avstängd hiss vid Brommaplan",
+"text": "Hissen vid Brommaplan är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1796425123
+},
+{
+"id": "14050002013247568",
+"fran": 1796401720,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796401709,
+1796405253
+]
+],
+"rubrik": "Förlängd restid",
+"text": "Restiden förbi Skärmarbrink kan bli förlängd med upp till 3 minuter på grund av växelfel. I övrigt kan förseningar och inställda avgångar förekomma.",
+"till": 1796402401
+},
+{
+"id": "14050002013254664",
+"fran": 1796402469,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796402441,
+1796405220
+]
+],
+"rubrik": "Förlängd restid",
+"text": "Restiden förbi Skärmarbrink kan bli förlängd med upp till 3 minuter på grund av växelfel. \n\nTågen från Skarpnäck och Farsta strand avgår en minut tidigare än ordinarie tidtabell. I övrigt kan förseningar och inställda avgångar förekomma.",
+"till": 1796402738
+},
+{
+"id": "14050002013258421",
+"fran": 1796402800,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796402748,
+1796405220
+]
+],
+"rubrik": "Förlängd restid",
+"text": "Restiden förbi Skärmarbrink kan bli förlängd med upp till 3 minuter på grund av växelfel. \n\nTågen från Skarpnäck och Farsta strand avgår en minut tidigare än ordinarie tidtabell. I övrigt kan förseningar och inställda avgångar förekomma.",
+"till": 1796404231
+},
+{
+"id": "14050002013268961",
+"fran": 1796404306,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796404084,
+1796405220
+]
+],
+"rubrik": "Förlängd restid",
+"text": "Restiden förbi Skärmarbrink på tunnelbanans gröna linje 17, 18 och 19 mot Hässelby strand kan bli förlängd med upp till 3 minuter på grund av växelfel. \n\nTågen från Skarpnäck och Farsta strand avgår en minut tidigare än ordinarie tidtabell. I övrigt kan förseningar och inställda avgångar förekomma.",
+"till": 1796404306
+},
+{
+"id": "14050002013270414",
+"fran": 1796404378,
+"linjer": [
+"17",
+"18"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796404233,
+1796405243
+]
+],
+"rubrik": "Förlängd restid",
+"text": "Restiden förbi Skärmarbrink på tunnelbanans gröna linje 17 och 18 mot Hässelby strand kan bli förlängd med upp till 3 minuter på grund av växelfel. \n\nTågen från Skarpnäck och Farsta strand avgår en minut tidigare än ordinarie tidtabell. I övrigt kan förseningar och inställda avgångar förekomma.",
+"till": 1796405134
+},
+{
+"id": "14050002013280031",
+"fran": 1796405193,
+"linjer": [
+"17",
+"18"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796405016,
+1796419800
+]
+],
+"rubrik": "Förlängd restid",
+"text": "Restiden förbi Skärmarbrink på tunnelbanans gröna linje 17 och 18 mot Hässelby strand kan bli förlängd med upp till 3 minuter på grund av växelfel. \n\nTågen från Skarpnäck och Farsta strand avgår en minut tidigare än ordinarie tidtabell. I övrigt kan förseningar och inställda avgångar förekomma.",
+"till": 1796415535
+},
+{
+"id": "14050002013298485",
+"fran": 1796407947,
+"linjer": [
+"17",
+"18"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796407750,
+1796411160
+]
+],
+"rubrik": "(ÄR EJ SYNLIGT FÖR KUND ÄNNU) Förlängd restid, trafik på ett spår samt tågbyte",
+"text": "Ett växelfel vid Skärmarbrink medför förlängda restider, tågbyte och trafik på ett spår för tunnelbanans linje 17 och 18:\n\nLinje 18: Tågen samsas på ett spår vid Skärmarbrink och Gullmarsplan. Vid Skärmarbrink och Gullmarsplan används spår 3 för tågen mellan Alvik och Farsta strand. \n\nLinje 17: Tågen går mellan Skarpnäck och Skärmarbrink. Resenärer på linje 17 mellan Gullmarsplan och Skärmarbrink hänvisas att medfölja tåg på linje 18.",
+"till": 1796411101
+},
+{
+"id": "14050002013312961",
+"fran": 1796411337,
+"linjer": [
+"17",
+"18"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796411042,
+1796416200
+]
+],
+"rubrik": "(ÄR EJ SYNLIGT FÖR KUND ÄNNU) Förlängd restid, trafik på ett spår samt tågbyte",
+"text": "Ett växelfel vid Skärmarbrink medför förlängda restider, tågbyte och trafik på ett spår för tunnelbanans linje 17 och 18:\n\nSå här går trafiken: \n\nLinje 17: Tågen går mellan Skarpnäck och Skärmarbrink. \n- Resenärer på linje 17 mellan Gullmarsplan och Skärmarbrink hänvisas att medfölja tåg på linje 18. Tåg mot Alvik avgår från spår 3 vid Skärmarbrink (där tåg vanligtvis avgår mot Farsta strand). \n\nLinje 18: Tågen samsas på ett spår vid Skärmarbrink och Gullmarsplan. \n- Vid Skärmarbrink och Gullmarsplan används spår 3 för tågen mellan Alvik och Farsta strand. \n- Vid Gullmarsplan avgår tågen mot Farsta strand från spår 3 (där tåg vanligtvis avgår mot Hagsätra) \n\n- Linje 19: Förseningar kan förekomma. \n\nPersonal är på plats och arbetar med att åtgärda växeln. \nDetta beräknas att pågå till cirka kl 21:30.",
+"till": 1796413520
+},
+{
+"id": "14050002013320744",
+"fran": 1796413279,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796413246,
+1797028200
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan Gröna och Röda linjens plattformar och biljetthallen vid entrén mot Centralstationen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1796420773
+},
+{
+"id": "14050002013344182",
+"fran": 1796413587,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796413561,
+1796417142
+]
+],
+"rubrik": "Förlängd restid, trafik på ett spår samt tågbyte",
+"text": "Ett växelfel vid Skärmarbrink medför förlängda restider, tågbyte och trafik på ett spår  för tunnelbanans gröna linje 17 och 18:\n\nSå här går trafiken: \n\nLinje 17: Tågen går mellan Skarpnäck och Skärmarbrink. \n- Resenärer på linje 17 mellan Gullmarsplan och Skärmarbrink hänvisas att medfölja tåg på linje 18. Tåg mot Alvik avgår från spår 3 vid Skärmarbrink (där tåg vanligtvis avgår mot Farsta strand). \n\nLinje 18: Tågen samsas på ett spår vid Skärmarbrink och Gullmarsplan. \n- Vid Skärmarbrink och Gullmarsplan används spår 3 för tågen mellan Alvik och Farsta strand. \n- Vid Gullmarsplan avgår tågen mot Farsta strand från spår 3 (där tåg vanligtvis avgår mot Hagsätra) \n\n- Linje 19: Förseningar kan förekomma. \n\nTågen avgår från andra spår än ordinarie, framförallt mellan Kärrtorp och Gullmarsplan. Var uppmärksam på utrop och de elektroniska skyltarna på station. \n\nPersonal är på plats och arbetar med att åtgärda växeln. \nDetta beräknas att pågå till cirka kl 21:30.",
+"till": 1796415135
+},
+{
+"id": "14050002013351079",
+"fran": 1796415204,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796415187,
+1796417100
+]
+],
+"rubrik": "Förlängd restid, trafik på ett spår samt tågbyte",
+"text": "Ett växelfel vid Skärmarbrink medför förlängda restider, tågbyte och trafik på ett spår  för tunnelbanans gröna linje 17 och 18:\n\nSå här går trafiken: \n\nLinje 17: Tågen går mellan Skarpnäck och Skärmarbrink. \n- Resenärer på linje 17 mellan Gullmarsplan och Skärmarbrink hänvisas att medfölja tåg på linje 18. Tåg mot Alvik avgår från spår 3 vid Skärmarbrink (där tåg vanligtvis avgår mot Farsta strand). \n\nLinje 18: Tågen samsas på ett spår vid Skärmarbrink och Gullmarsplan. \n- Vid Skärmarbrink och Gullmarsplan används spår 3 för tågen mellan Alvik och Farsta strand. \n\n- Linje 19: Förseningar kan förekomma. \n\nTågen avgår från andra spår än ordinarie, framförallt mellan Kärrtorp och Gullmarsplan. Var uppmärksam på utrop och de elektroniska skyltarna på station. \n\nPersonal är på plats och arbetar med att åtgärda växeln. \nDetta beräknas att pågå till cirka kl 21:30.",
+"till": 1796415337
+},
+{
+"id": "14050002013352235",
+"fran": 1796415401,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796415349,
+1796417100
+]
+],
+"rubrik": "Förlängd restid, trafik på ett spår samt tågbyte",
+"text": "Ett växelfel vid Skärmarbrink medför förlängda restider, tågbyte och trafik på ett spår  för tunnelbanans gröna linje 17 och 18:\n\nSå här går trafiken: \n\nLinje 17: Tågen går mellan Skarpnäck och Skärmarbrink. \n- Resenärer på linje 17 mellan Gullmarsplan och Skärmarbrink hänvisas att medfölja tåg på linje 18. Tåg mot Alvik avgår från spår 3 vid Skärmarbrink (där tåg vanligtvis avgår mot Farsta strand). \n\nLinje 18: Tågen samsas på ett spår vid Skärmarbrink och Gullmarsplan. \n- Vid Skärmarbrink och Gullmarsplan används spår 3 för tågen mellan Alvik. Linje 19 trafikerar från ordinarie spår vid Gullmarsplan. \n\n- Linje 19: Förseningar kan förekomma. \n\nTågen avgår från andra spår än ordinarie, framförallt mellan Kärrtorp/Blåsut och Gullmarsplan. Var uppmärksam på utrop och de elektroniska skyltarna på station. \n\nPersonal är på plats och arbetar med att åtgärda växeln. \nDetta beräknas att pågå till cirka kl 21:30.",
+"till": 1796415739
+},
+{
+"id": "14050002013354286",
+"fran": 1796415805,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796415741,
+1796417100
+]
+],
+"rubrik": "Förlängd restid, trafik på ett spår samt tågbyte",
+"text": "Ett växelfel vid Skärmarbrink medför förlängda restider, tågbyte och trafik på ett spår  för tunnelbanans gröna linje 17 och 18:\n\nSå här går trafiken: \n\nLinje 17: Tågen går mellan Skarpnäck och Skärmarbrink. \n- Resenärer på linje 17 mellan Gullmarsplan och Skärmarbrink hänvisas att medfölja tåg på linje 18. Tåg mot Alvik avgår från spår 3 vid Skärmarbrink (där tåg vanligtvis avgår mot Farsta strand). \n\nLinje 18: Tågen samsas på ett spår vid Skärmarbrink och Gullmarsplan. \n- Vid Skärmarbrink och Gullmarsplan används spår 3 för tågen mellan Alvik. Linje 19 trafikerar från ordinarie spår vid Gullmarsplan. \n\n- Linje 19: Förseningar kan förekomma. \n\nTågen avgår från andra spår än ordinarie, framförallt mellan Kärrtorp/Blåsut och Gullmarsplan. Var uppmärksam på utrop och de elektroniska skyltarna på station. \n\nPersonal är på plats och arbetar med att åtgärda växeln. \nDetta beräknas att pågå till cirka kl 22:00.",
+"till": 1796416049
+},
+{
+"id": "14050002013355853",
+"fran": 1796416112,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796416069,
+1796419800
+]
+],
+"rubrik": "Förlängd restid, trafik på ett spår samt tågbyte",
+"text": "Ett växelfel vid Skärmarbrink medför förlängda restider, tågbyte och trafik på ett spår  för tunnelbanans gröna linje 17 och 18:\n\nSå här går trafiken: \n\nLinje 17: Tågen går mellan Skarpnäck och Skärmarbrink. \n- Resenärer på linje 17 mellan Gullmarsplan och Skärmarbrink hänvisas att medfölja tåg på linje 18. Tåg mot Alvik avgår från spår 3 vid Skärmarbrink (där tåg vanligtvis avgår mot Farsta strand). \n\nLinje 18: Tågen samsas på ett spår vid Skärmarbrink och Gullmarsplan. \n- Vid Skärmarbrink och Gullmarsplan används spår 3 för tågen mellan Alvik. Linje 19 trafikerar från ordinarie spår vid Gullmarsplan. \n\n- Linje 19: Förseningar kan förekomma. \n\nTågen avgår från andra spår än ordinarie, framförallt mellan Kärrtorp/Blåsut och Gullmarsplan. Var uppmärksam på utrop och de elektroniska skyltarna på station. \n\nPersonal är på plats och arbetar med att åtgärda växeln. \nDetta beräknas att pågå till cirka kl 22:00.",
+"till": 1796416405
+},
+{
+"id": "14050002013358159",
+"fran": 1796416464,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796416423,
+1796420013
+]
+],
+"rubrik": "Oregelbunden trafik och inställda avgångar",
+"text": "Oregelbunden trafik och inställda avgångar för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare växelfel.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1796419693
+}
+]
