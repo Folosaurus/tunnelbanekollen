@@ -66,4 +66,5 @@ jobs:
     if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     steps:
-      - run: curl -sf --retry 5 --retry-all-errors -X POST -H "Authorization: Bearer ${{ github.token }}" -d '{"ref":"main"}' "https://api.github.com/repos/${{ github.repository }}/actions/workflows/vakt.yml/dispatches"
+      - run: |
+          curl -sf --retry 5 --retry-all-errors -X POST -H "Authorization: Bearer ${{ github.token }}" -d '{"ref":"main"}' "https://api.github.com/repos/${{ github.repository }}/actions/workflows/vakt.yml/dispatches"
