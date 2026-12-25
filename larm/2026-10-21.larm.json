@@ -1,0 +1,421 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1792533587,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1792619982
+},
+{
+"id": "14050001993076533",
+"fran": 1792533587,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1131000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792146916,
+1792755240
+]
+],
+"rubrik": "Avstängd hiss vid Odenplan",
+"text": "Hissen vid Odenplan, mellan plattformen och biljetthallen vid entrén mot Odenplan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Västmannagatan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22. ",
+"till": 1792619982
+},
+{
+"id": "14050001994221093",
+"fran": 1792533587,
+"linjer": [
+"10"
+],
+"stopp": [
+"3441000",
+"3451000",
+"3461000",
+"3471000",
+"3481000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792409519,
+1793021460
+]
+],
+"rubrik": "Avstängd hiss vid Rinkeby",
+"text": "Hissen vid Rinkeby, mellan biljetthallen och mellanplanet, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792619982
+},
+{
+"id": "14050001994232300",
+"fran": 1792533587,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1201000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792411020,
+1792791000
+]
+],
+"rubrik": "Avstängd hiss vid Alvik",
+"text": "En av hissarna vid Alvik, entrén mot Tranebergsvägen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Alviks torg.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792555380
+},
+{
+"id": "14050001994552674",
+"fran": 1792533587,
+"linjer": [
+"13"
+],
+"stopp": [
+"2131000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792472220,
+1793140200
+]
+],
+"rubrik": "Avstängd hiss vid Ropsten",
+"text": "Hissen vid Ropsten, entrén mot Hjorthagen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792619982
+},
+{
+"id": "14050001994693017",
+"fran": 1792533587,
+"linjer": [
+"11"
+],
+"stopp": [
+"3231000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792494356,
+1793140200
+]
+],
+"rubrik": "Avstängd hiss vid Hallonbergen",
+"text": "Hallonbergen: Hissen mellan plattformen för tåg mot Akalla och mellanplanet är avstängd pga tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer eller hissen vid den andra plattformen vid Hallonbergen, som nås genom tågbyte.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792619982
+},
+{
+"id": "14050001994713217",
+"fran": 1792533587,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1111000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792499227,
+1793111160
+]
+],
+"rubrik": "Avstängd hiss vid Hötorget",
+"text": "Hissen vid Hötorget, mellan plattformen och biljetthallen vid entrén mot Kungsgatan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Olof Palmes gata.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792576145
+},
+{
+"id": "14050001995003882",
+"fran": 1792561376,
+"linjer": [
+"13"
+],
+"stopp": [
+"2111000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792561338,
+1793226600
+]
+],
+"rubrik": "Avstängd hiss vid Karlaplan",
+"text": "En av hissarna vid Karlaplan, entrén mot Valhallavägen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Karlaplan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792567221
+},
+{
+"id": "14050001995032732",
+"fran": 1792565308,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792565200,
+1792568783
+]
+],
+"rubrik": "Enstaka förseningar",
+"text": "Enstaka förseningar kan förekomma för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare trafikhändelse.",
+"till": 1792567746
+},
+{
+"id": "14050001995088723",
+"fran": 1792576145,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1111000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792576127,
+1793095200
+]
+],
+"rubrik": "Avstängd hiss vid Hötorget",
+"text": "Hissarna vid Hötorget, både mellan plattformen och biljetthallen vid entrén mot Kungsgatan och vid entrén mot Olof Palmes gata, är avstängda på grund av tekniska fel. Resenärer i behov av hiss hänvisas till den andra entrén.\n\nVi saknar prognos för när hissarna åter kan vara i drift.\n\nHissarna omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792576206
+},
+{
+"id": "14050001995090463",
+"fran": 1792576269,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1111000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792576226,
+1793095200
+]
+],
+"rubrik": "Avstängd hiss vid Hötorget",
+"text": "Hissarna vid Hötorget, både mellan plattformen och biljetthallen vid entrén mot Kungsgatan och vid entrén mot Olof Palmes gata, är avstängda på grund av tekniska fel. Resenärer i behov av hiss hänvisas till den andra entrén.\n\nEn av hissarna beräknas vara i drift igen den 27 oktober. För övriga hissar saknas prognos.\n\nHissarna omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792576501
+},
+{
+"id": "14050001995092858",
+"fran": 1792576559,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1111000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792576510,
+1793095200
+]
+],
+"rubrik": "Avstängda hissar vid Hötorget",
+"text": "Hissarna vid Hötorget, både mellan plattformen och biljetthallen vid entrén mot Kungsgatan och vid entrén mot Olof Palmes gata, är avstängda på grund av tekniska fel. Resenärer i behov av hiss hänvisas till den andra entrén.\n\nEn av hissarna beräknas vara i drift igen den 27 oktober. För övriga hissar saknas prognos.\n\nHissarna omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792579695
+},
+{
+"id": "14050001995107194",
+"fran": 1792579759,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1111000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792579719,
+1793095200
+]
+],
+"rubrik": "Avstängda hissar vid Hötorget",
+"text": "Hissarna vid Hötorget, både mellan plattformen och biljetthallen vid entrén mot Kungsgatan och vid entrén mot Olof Palmes gata, är avstängda på grund av tekniska fel. Resenärer i behov av hiss hänvisas till angränsande stationer. \n\nEn av hissarna beräknas vara i drift igen den 27 oktober. För övriga hissar saknas prognos.\n\nHissarna omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792619982
+},
+{
+"id": "14050001995230790",
+"fran": 1792593983,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792593907,
+1792597440
+]
+],
+"rubrik": "Tågen kör med försiktighet",
+"text": "Tågen kör med försiktighet på tunnelbanans gröna linje 17, 18 och 19 på grund av hala spår.\n\n",
+"till": 1792594119
+},
+{
+"id": "14050001995233713",
+"fran": 1792594186,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792594108,
+1792597440
+]
+],
+"rubrik": "Tågen kör med försiktighet",
+"text": "Tågen kör med försiktighet på tunnelbanans gröna linje 17, 18 och 19 på grund av hala spår.\nFörseningar och inställda avgångar kan förekomma. ",
+"till": 1792595864
+},
+{
+"id": "14050001995251988",
+"fran": 1792595932,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792595869,
+1792597440
+]
+],
+"rubrik": "Tågen kör med försiktighet",
+"text": "Tågen kör med försiktighet på tunnelbanans gröna linje 17, 18 och 19 på grund av hala spår.\nFörseningar och inställda avgångar kan förekomma. ",
+"till": 1792596936
+},
+{
+"id": "14050001995263690",
+"fran": 1792596999,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792596938,
+1792597440
+]
+],
+"rubrik": "Tågen kör med försiktighet",
+"text": "Tågen kör med försiktighet på tunnelbanans gröna linje 17, 18 och 19 på grund av hala spår.\nFörseningar och inställda avgångar förekommer.",
+"till": 1792597405
+},
+{
+"id": "14050001995268818",
+"fran": 1792597801,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792597490,
+1792612800
+]
+],
+"rubrik": "Tågen kör med försiktighet",
+"text": "Tågen kör med försiktighet på tunnelbanans gröna linje 17, 18 och 19 på grund av hala spår.\nFörseningar och inställda avgångar förekommer.",
+"till": 1792605873
+},
+{
+"id": "14050001995327505",
+"fran": 1792606989,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792606970,
+1793995200
+]
+],
+"rubrik": "Avstängd hiss vid Östermalmstorg",
+"text": "En av hissarna vid Östermalmstorg, entrén mot Stureplan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Linnégatan.\n \nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792619982
+}
+]
