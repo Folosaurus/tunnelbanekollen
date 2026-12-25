@@ -1,0 +1,132 @@
+[
+{
+"id": "14050002016295255",
+"fran": 1798066794,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"1011000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797654300,
+1798328100
+]
+],
+"rubrik": "Ombord B2 SLU bussterminal",
+"text": "Bussar mot Nacka och Värmdö avgår från Slussens nya bussterminal",
+"till": 1798153129
+},
+{
+"id": "14050002018455858",
+"fran": 1798066794,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1797495077,
+1798756200
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med våren 2027. ",
+"till": 1798153129
+},
+{
+"id": "14050002019451018",
+"fran": 1798066794,
+"linjer": [
+"10"
+],
+"stopp": [
+"3431000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797769760,
+1798410600
+]
+],
+"rubrik": "Avstängd hiss vid Sundbybergs centrum",
+"text": "En av hissarna vid Sundbybergs centrum, entrén mot Sundbybergs station, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Prästgårdsgatan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798153129
+},
+{
+"id": "14050002019578786",
+"fran": 1798066794,
+"linjer": [
+"10"
+],
+"stopp": [
+"3451000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797826303,
+1798434694
+]
+],
+"rubrik": "Avstängd hiss vid Rissne",
+"text": "Hissen vid Rissne är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798153129
+},
+{
+"id": "14050002020041168",
+"fran": 1798066794,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1121000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797956579,
+1798583400
+]
+],
+"rubrik": "Avstängd hiss vid Rådmansgatan",
+"text": "En av hissarna vid Rådmansgatan, entrén mot Handelshögskolan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Tegnérgatan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798153129
+},
+{
+"id": "14050002020227600",
+"fran": 1798066794,
+"linjer": [
+"11"
+],
+"stopp": [
+"3211000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798025008,
+1798633380
+]
+],
+"rubrik": "Avstängd hiss vid Solna centrum",
+"text": "En av hissarna vid Solna centrum, entrén mot Tvärbanan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot bussterminalen.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798153129
+}
+]
