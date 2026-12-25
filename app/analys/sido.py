@@ -145,6 +145,7 @@ def handelser(A,ev,larm,t0,M):
         if e['ty']!='vand' or e['st'] not in SP or e.get('pa')==e.get('pb') or not 1500<=e['b']-e['a']<43200: continue
         if dt.datetime.fromtimestamp(e['a']).date().isoformat()<t0: continue
         if any(m[1]==e['st'] and abs((m[2]-mi(e['a'])+720)%1440-720)<=8 for m in M): continue
+        if e['st'] in DEPA and e['b']-e['a']>=3600: continue   # i depån, inte uppställt på linjen
         ANTAL[0]+=1; g=next((g for g in(GRON,ROD,BLA) if e['l'] in g),GRON if e['o'][0]=='0' else BLA if e['o'][0]=='1' else ROD)
         K=[r for r in L if g&set(r['linjer']) and r['fran']<=e['b'] and r['till']>=e['a']-1800 and AKUT(r)]
         if K: k=min(K,key=lambda r:abs(r['fran']-e['a'])); X.append([e['st'],int(e['a']),int(e['b']),e['l'],e['pa'],e['pb'],e.get('fr',''),k['rubrik'][:140],k['text'][:300],int(k['fran']),int(k['till'])])
