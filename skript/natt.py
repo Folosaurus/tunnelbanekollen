@@ -110,7 +110,9 @@ def bygg(mapp, ut):
         bas["start"] = start.bygg(P, E[0], bas["stn"]["t0"], {str(d) for d in era.eras()[1]}); print("börjar och tas ur:", len(bas["start"]["u"]), "tider")
     import sido
     try:
-        bas["sido"] = sido.build(str(mapp.parent / "perioder")); print("sidospår:", len(bas["sido"]["e"]), "fall ur", len(bas["sido"]["d"]), "dygn med positioner")
+        import era
+        bas["sido"] = sido.build(str(mapp.parent / "perioder"), bas["stn"]["t0"], {str(d) for d in era.eras()[1]}, str(mapp.parent / "larm"))
+        print("står undan:", len(bas["sido"]["m"]), "mönster,", len(bas["sido"]["h"]), "vid störning,", bas["sido"]["n"], "sparade")
     except Exception as e:
         print("Sidospåren kunde inte räknas:", type(e).__name__, str(e)[:200])
     assert len(bas["stn"]["d"]) >= 85 and len(bas["stn"]["s"]) >= 20, "För lite data, sidan byts inte ut"

@@ -45,6 +45,14 @@ jobs:
             timeout 60m python3 skript/positioner.py data/perioder "$dag" || echo "$dag blev inte klar, nytt försök nästa gång"
             bash skript/spara.sh data "perioder $dag" || true
           done
+      - name: Hämta störningsmeddelanden som saknas
+        run: |
+          for i in 1 2 3 4; do
+            dag=$(date -d "-$i day" +%F)
+            [ -f "data/larm/$dag.larm.json" ] && continue
+            timeout 40m python3 skript/larm.py data/larm "$dag" || echo "$dag blev inte klar, nytt försök nästa gång"
+            bash skript/spara.sh data "larm $dag" || true
+          done
       - name: Bygg sidan
         run: python3 skript/natt.py bygg data/dagar sida
       - name: Publicera

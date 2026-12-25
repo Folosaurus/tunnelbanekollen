@@ -1,4 +1,7 @@
-"""Tåg som troligen stått på ett sidospår fast SL inte rapporterar det.
+"""Återkommande gånger då ett tåg troligen har stått på ett sidospår: var, när, hur länge och vad som talar för det.
+
+Två sorters mönster: 1 = SL rapporterar när tåget lämnade plattformen och kom tillbaka, 2 = tåget bytte spår under vändningen.
+Mer än en timme räknas inte: då har tåget med största sannolikhet varit i depå. Undantaget är när SL hade en störning på linjen samtidigt.
 
 Parkerade tåg sänder inget. Därför används vad som händer precis före och efter:
   in  tåget kör utan tur till en plats med sidospår och slutar sända, och inget annat tåg tar vid där
@@ -9,7 +12,8 @@ Bort sorteras depåer, slutstationer, nummerbyten, pendling fram och tillbaka oc
 import csv,gzip,json,math,glob,os,collections,bisect,datetime as dt
 ds=lambda p,q:math.hypot((p[0]-q[0])*111320,(p[1]-q[1])*56700)
 TERM={'Kungsträdgården','Hjulsta','Akalla','Norsborg','Ropsten','Fruängen','Mörby centrum','Skarpnäck','Farsta strand','Hagsätra','Hässelby strand'}
-DEPA={'Högdalen','Vällingby','Liljeholmen','Gullmarsplan','Skärmarbrink','Rissne','Midsommarkransen'}
+# vid eller nära depå: tåg som dyker upp eller försvinner här kommer troligen från depån. Hökarängen har tunnel till Högdalsdepån
+DEPA={'Högdalen','Vällingby','Liljeholmen','Gullmarsplan','Skärmarbrink','Rissne','Midsommarkransen','Hökarängen','Åkeshov','Globen','Axelsberg','Telefonplan','Alby'}
 FALT=['o','t0','la0','lo0','tur0','hm','ht','t1','la1','lo1','tur1','sm','st','sla','slo']
 def perioder(rader):
     """rader: (omlopp, tid, tur, lat, lon) -> en rad per sammanhängande sändning"""
@@ -41,7 +45,8 @@ def las(mapp):
             if not p[6]: p[6]=x[6]
         else: U.append(list(x))
     return U,[os.path.basename(f)[:10] for f in sorted(glob.glob(mapp+'/*.per.csv.gz'))]
-def build(mapp,app='/tmp/rt/app.json',ev='/tmp/kth/e26.pkl'):
+ANTAL=[0]
+def build(mapp,t0='',spec=(),larm='',app='/tmp/rt/app.json',ev='/tmp/kth/e26.pkl'):
     A=json.load(open(app)); ST=[(s[0],s[1],s[2]) for s in A['st']]; near=lambda la,lo:min((ds((la,lo),s[1:]),s[0]) for s in ST)
     SPL={s['n'] for s in A['sid'] if s['k'] in('Vändspår','Uppställningsspår')}-TERM-DEPA
     U,dagar=las(mapp) if mapp else ([],[]); D=lambda t:(dt.datetime.fromtimestamp(t)-dt.timedelta(hours=3)).date(); E=[]
@@ -75,28 +80,79 @@ def build(mapp,app='/tmp/rt/app.json',ev='/tmp/kth/e26.pkl'):
     c=collections.Counter((e['s'],e['o'],D(e['a'])) for e in E); E=[e for e in E if c[e['s'],e['o'],D(e['a'])]<3]
     # ut som redan är slutet på ett in räknas en gång
     par={(e['s'],e['b']) for e in E if e['ty']=='in' and e['b']}; E=[e for e in E if not(e['ty']=='ut' and (e['s'],e['a']) in par)]
-    if ev:
-        import pickle; V=[e for e in pickle.load(open(ev,'rb'))[0] if e['ty']=='vand' and e['st'] in SPL]; T=collections.defaultdict(list)
-        V=[e for e in V if e['pa']!=e['pb'] and 1500<=e['b']-e['a']<43200]
-        for e in V: T[e['st']].append(e['a'])
-        for l in T.values(): l.sort()
-        for e in V:
-            if 1:
-                likn={D(t) for t in T[e['st']] if abs(t-e['a'])<21.5*86400 and abs((t-e['a']+43200)%86400-43200)<1500 and D(t)!=D(e['a'])}
-                if len(likn)<4: E.append(dict(s=e['st'],ty='vs',a=int(e['a']),b=int(e['b']),o=e['o'],o2=e['o'],k=0,fr=e.get('fr',''),st=0,m=0,pa=e['pa'],pb=e['pb'],to=e.get('to',''),l=e.get('l','')))
-    # återkommande vid samma klockslag = rutin
+    ok=[dt.date.fromisoformat(d) for d in dagar if d>=t0 and d not in spec]; tot=collections.Counter(d.weekday() for d in ok); C=collections.defaultdict(list); T=[]
     for e in E:
-        likn={D(f['a']) for f in E if f['s']==e['s'] and f['ty']==e['ty'] and abs(f['a']-e['a'])<21.5*86400 and abs((f['a']-e['a']+43200)%86400-43200)<1200 and D(f['a'])!=D(e['a'])}
-        e['r']=len(likn); e['g']=0 if e['st']>=(GR.get(e['o'][0],9) if dagar else 9) else 2 if e['ty']=='vs' or e['ty']=='in' and e['b'] and e['b']-e['a']<57600 else 1
-    # flera tåg samtidigt på samma vändspår går inte: då har numren flyttats runt vid en störning
-    W=[e for e in E if e['ty']=='vs']
-    for e in W:
-        if any(f is not e and f['s']==e['s'] and min(e['b'],f['b'])-max(e['a'],f['a'])>600 for f in W): e['g']=0
-    E=[e for e in E if e['r']<4]; E.sort(key=lambda e:-e['a'])
-    return dict(d=dagar,e=[[e['s'],e['ty'],e['a'],e['b'],e['o'],e['o2'],e['fr'],e.get('to',''),e.get('pa',''),e.get('pb',''),e['g'],e['k'],e['m']] for e in E])
+        if D(e['a']) in ok and e['st']<(GR.get(e['o'][0],9)): m=dt.datetime.fromtimestamp(e['a']); C[e['s'],e['ty']].append(((m.hour*60+m.minute-240)%1440,D(e['a']),e))
+    for (s,ty),l in sorted(C.items()):
+        l.sort(key=lambda x:x[0]); cl=[]
+        for x in l:
+            if cl and x[0]-cl[-1][-1][0]<=8 and x[0]-cl[-1][0][0]<=20: cl[-1].append(x)
+            else: cl.append([x])
+        for c in cl:
+            reg,h,v=_reg({x[1] for x in c},tot)
+            if reg: T.append([s,ty,(c[len(c)//2][0]+240)%1440,reg,h,v,collections.Counter(x[2]['fr'] for x in c).most_common(1)[0][0]])
+    M=monster(A,ev,t0,spec,U,ST) if ev else []
+    return dict(m=M,t=T,p=len(ok),h=handelser(A,ev,larm,t0,M) if ev else [],n=ANTAL[0] if ev else 0)
+def _reg(dagar,tot):
+    """vilka veckodagar gäller det? vardagar och helg slås ihop, enskild veckodag kräver tre veckor"""
+    wd=collections.Counter(d.weekday() for d in dagar); W=[]
+    for g in ((0,1,2,3,4),(5,6)):
+        n,v=sum(wd[w] for w in g),sum(tot[w] for w in g)
+        if n>=3 and v and n/v>=.6: W+=[w for w in g if tot[w]]
+        else: W+=[w for w in g if wd[w]>=3 and wd[w]/tot[w]>=.6]
+    return sorted(W),sum(wd[w] for w in W),sum(tot[w] for w in W)
+def monster(A,ev,t0,spec,U,ST):
+    import pickle,statistics as S
+    from fas import fas
+    E=pickle.load(open(ev,'rb'))[0]; fas(E); SP={s['n'] for s in A['sid'] if s['k'] in('Vändspår','Uppställningsspår')}-TERM
+    D=lambda a:(dt.datetime.fromtimestamp(a)-dt.timedelta(hours=3)).date(); mi=lambda a:(lambda x:x.hour*60+x.minute+x.second/60)(dt.datetime.fromtimestamp(a))
+    ok={D(e['a']) for e in E if e['ty']=='vand'}; ok={d for d in ok if t0<=d.isoformat() and d.isoformat() not in spec and d<max(ok)}|{max(ok)} if t0 else ok
+    ok={d for d in ok if d.isoformat() not in spec and d.isoformat()>=t0}
+    # sista dygnet i arkivet är bara dess första timmar
+    n=collections.Counter(D(e['a']) for e in E if e['ty']=='vand'); med=S.median(n[d] for d in ok); ok={d for d in ok if n[d]>med*.5}; tot=collections.Counter(d.weekday() for d in ok); M=[]
+    C=collections.defaultdict(list)
+    for e in E:
+        if e['ty']=='vand' and e['st'] in SP and e.get('pa')!=e.get('pb') and D(e['a']) in ok and 300<=e['b']-e['a']<3600: C[e['st']].append(((mi(e['a'])-180)%1440,D(e['a']),e))
+    for s,l in C.items():
+        l.sort(key=lambda x:x[0])
+        for hg in (0,1):
+            cl=[]
+            for x in l:
+                if (x[1].weekday()>4)!=bool(hg): continue
+                if cl and x[0]-cl[-1][-1][0]<=3 and x[0]-cl[-1][0][0]<=6: cl[-1].append(x)
+                else: cl.append([x])
+            for c in cl:
+                reg,h,v=_reg({x[1] for x in c},tot)
+                if not reg: continue
+                X=[x[2] for x in c if x[1].weekday() in reg]; B=[e for e in X if e['u'] and e['i']]; tid=S.median(e['b']-e['a'] for e in X)
+                kl=1 if len(B)>=max(3,.6*len(X)) else 2; borta=S.median(e['i'] for e in B) if kl==1 else 0
+                # bara de som står tydligt länge: annars är det en vanlig omväxling
+                if (borta if kl==1 else tid)<(840 if kl==1 else 720): continue
+                Y=B if kl==1 else X; q=lambda f:round(S.median(f(e) for e in Y)); mm=lambda f:round((S.median(((mi(f(e))-180)%1440) for e in Y)+180)%1440)
+                vv=[(e['i'] if kl==1 else e['b']-e['a']) for e in Y]
+                M.append([kl,s,mm(lambda e:e['a']),mm(lambda e:e['b']),mm(lambda e:e['a']+e['u']) if kl==1 else 0,mm(lambda e:e['a']+e['u']+e['i']) if kl==1 else 0,q(lambda e:e['i'] if kl==1 else e['b']-e['a']),min(vv),max(vv),reg,h,v,
+                    collections.Counter(e['l'] for e in X if e['l']).most_common(1)[0][0] if any(e['l'] for e in X) else '',collections.Counter(e['fr'] for e in X).most_common(1)[0][0],collections.Counter(e['to'] for e in X).most_common(1)[0][0],X[0]['pa'],X[0]['pb'],
+                    [[int(e['a']),int(e['b']-e['a']),int(e['u'] or 0),int(e['i'] or 0)] for e in sorted(Y,key=lambda e:-e['a'])[:12]]])
+    M.sort(key=lambda r:(r[0],r[1],(r[2]-180)%1440)); return M
+GRON,ROD,BLA={'17','18','19'},{'13','14'},{'10','11'}
+def handelser(A,ev,larm,t0,M):
+    """Ovanligt långa stopp (minst 25 min) på sidospår. Visas bara om SL hade ett meddelande om störning på linjen samtidigt."""
+    import pickle
+    E=pickle.load(open(ev,'rb'))[0]; SP={s['n'] for s in A['sid'] if s['k'] in('Vändspår','Uppställningsspår')}-TERM; L=[]
+    for f in sorted(glob.glob(larm+'/*.larm.json')) if larm else []: L+=json.load(open(f))
+    X=[]; ANTAL[0]=0; mi=lambda a:(lambda x:x.hour*60+x.minute)(dt.datetime.fromtimestamp(a))
+    for e in E:
+        if e['ty']!='vand' or e['st'] not in SP or e.get('pa')==e.get('pb') or not 1500<=e['b']-e['a']<43200: continue
+        if dt.datetime.fromtimestamp(e['a']).date().isoformat()<t0: continue
+        if any(m[1]==e['st'] and abs((m[2]-mi(e['a'])+720)%1440-720)<=8 for m in M): continue
+        ANTAL[0]+=1; g=next((g for g in(GRON,ROD,BLA) if e['l'] in g),GRON if e['o'][0]=='0' else BLA if e['o'][0]=='1' else ROD)
+        K=[r for r in L if g&set(r['linjer']) and r['fran']<=e['b'] and r['till']>=e['a']-1800 and AKUT(r)]
+        if K: k=min(K,key=lambda r:abs(r['fran']-e['a'])); X.append([e['st'],int(e['a']),int(e['b']),e['l'],e['pa'],e['pb'],e.get('fr',''),k['rubrik'][:140],k['text'][:300],int(k['fran']),int(k['till'])])
+    return sorted(X,key=lambda x:-x[1])
+def AKUT(r):
+    """akuta störningar: meddelandet kom och försvann samma dygn, inte planerade arbeten, hissar eller rulltrappor"""
+    s=(r['rubrik']+' '+r['text']).lower()
+    return r['till']-r['fran']<43200 and not any(w in s for w in('hiss','rulltrapp','entré','biljetthall','utgång'))
 if __name__=='__main__':
     import time; os.environ['TZ']='Europe/Stockholm'; time.tzset()
-    J=build('/tmp/pos/per'); h=lambda t:dt.datetime.fromtimestamp(t).strftime('%d/%m %H:%M') if t else '-'
-    print(J['d'][:1],len(J['e'])); print(collections.Counter((e[0],e[1],e[10]) for e in J['e']).most_common(60))
-    for e in J['e']:
-        print(e[0],e[1],'grad',e[10],h(e[2]),'→',h(e[3]),e[4],e[5],'från',e[6],e[8],e[9],'m',e[12])
+    J=build('/tmp/dw/perioder','2026-12-13',{'2026-12-22','2026-12-23','2026-12-24','2026-12-25'},'/tmp/dw/larm'); print(len(J['m']),collections.Counter((m[0],m[1]) for m in J['m']),'långa utanför mönster',J['n'],'med störning',len(J['h']),'upprepade tecken',J['t'],J['p']); print(J['h'][:3])
