@@ -1,0 +1,140 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1790978393,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1791064787
+},
+{
+"id": "14050001982647039",
+"fran": 1790978393,
+"linjer": [
+"13"
+],
+"stopp": [
+"2771000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1789729072,
+1792272600
+]
+],
+"rubrik": "Avstängd hiss vid Hallunda",
+"text": "Hissen vid Hallunda, mot Eriksberg, är avstängd på grund av tekniskt fel. Resenärer hänvisas till hissen mot Eriksberg vid Norsborg. \n\nHissen beräknas åter vara i drift den 16 oktober.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1791064787
+},
+{
+"id": "14050001987640236",
+"fran": 1790978393,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1201000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790911898,
+1791520260
+]
+],
+"rubrik": "Avstängd hiss vid Alvik",
+"text": "Hissen vid Alvik, mellan plattfomen för tåg mot Hässelby strand och biljetthallen vid entrén mot Alviks torg, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till hissen vid den andra plattformen, mot T-Centralen, som nås genom gångpassagen mellan plattformarna vid entrén mot Tranebergsvägen.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1791064787
+},
+{
+"id": "14050001987990752",
+"fran": 1791001721,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1791001651,
+1791003748
+]
+],
+"rubrik": "Trafikstörning på Röda linjen",
+"text": "En trafikstörning har nyss inträffat på tunnelbanans röda linje.\n\nOm du befinner dig på en station eller ombord på ett tåg: Var uppmärksam på högtalarutrop.\n\nVid behov kommer mer information att publiceras i SL-appen, på SL.se och de digitala skyltarna på station.",
+"till": 1791001776
+},
+{
+"id": "14050001988022361",
+"fran": 1791016652,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1791016638,
+1791018420
+]
+],
+"rubrik": "Trafikstörning på Röda linjen",
+"text": "En trafikstörning har nyss inträffat på tunnelbanans röda linje.\n\nOm du befinner dig på en station eller ombord på ett tåg: Var uppmärksam på högtalarutrop.\n\nVid behov kommer mer information att publiceras i SL-appen, på SL.se och de digitala skyltarna på station.",
+"till": 1791016770
+},
+{
+"id": "14050001988075124",
+"fran": 1791031172,
+"linjer": [
+"11"
+],
+"stopp": [
+"1051000",
+"1151000",
+"3031000",
+"3131000",
+"3161000",
+"3201000",
+"3211000",
+"3221000",
+"3231000",
+"3251000",
+"3261000",
+"3271000"
+],
+"orsak": 11,
+"effekt": 8,
+"giltig": [
+[
+1791031155,
+1791034722
+]
+],
+"rubrik": "Stopp mellan Kista och Hallonbergen",
+"text": "Stopp mellan Kista  och Hallonbergen i båda riktningarna för tunnelbanans blå linje 11 på grund av ordningsproblem. I övrigt kan förseningar och inställda avgångar förekomma.\n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\nTrafiken beräknas åter vara igång cirka kl. 15:00",
+"till": 1791031382
+}
+]
