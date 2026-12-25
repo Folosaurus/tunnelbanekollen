@@ -1,0 +1,759 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1794869980,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1794956372
+},
+{
+"id": "14050002001108915",
+"fran": 1794869980,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2601000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793875454,
+1795998600
+]
+],
+"rubrik": "Utgången vid Liljeholmen mot Trekanten är avstängd",
+"text": "Utgången samt hissen vid Liljeholmen mot Trekanten är avstängd sedan måndag den 12 oktober på grund av arbeten med tunnelbanans nya gula linje. Även utomhustrappan från Liljeholmstorget mot Trekanten är avstängd. \n\nUtgången från tunnelbanan och utomhustrappan kommer att vara avstängda under hela arbetets gång. För passage mot Trekanten hänvisar vi till utgången mot Nybohovshissen alternativt utgången mot Tvärbanan. \n\nLäs mer om den nya gula linjen på nyatunnelbanan.se/gul-linje.",
+"till": 1794956372
+},
+{
+"id": "14050002001110448",
+"fran": 1794869980,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2601000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793875562,
+1795998600
+]
+],
+"rubrik": "Pågående Sölves asvt. RP",
+"text": "Liljeholmen: Utgången samt hissen mot Trekanten är avstängd pga arbeten med tunnelbanans nya gula linje. Läs mer på sl.se under trafikläget.",
+"till": 1794956372
+},
+{
+"id": "14050002002649076",
+"fran": 1794869980,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1231000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1794224864,
+1795127400
+]
+],
+"rubrik": "Avstängd hiss vid Brommaplan",
+"text": "Hissen vid Brommaplan är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1794956372
+},
+{
+"id": "14050002003990163",
+"fran": 1794869980,
+"linjer": [
+"14"
+],
+"stopp": [
+"2241000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794480628,
+1795127400
+]
+],
+"rubrik": "Avstängd hiss vid Bergshamra",
+"text": "Hissen vid Bergshamra, mellan biljetthallen och gatuplan vid entrén mot Bergshamra centrum, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Södra Bergshamra.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1794956372
+},
+{
+"id": "14050002004789359",
+"fran": 1794869980,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2521000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794641688,
+1795300200
+]
+],
+"rubrik": "Avstängd hiss vid Zinkensdamm",
+"text": "En av hissarna vid Zinkensdamm är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1794956372
+},
+{
+"id": "14050002005432959",
+"fran": 1794869980,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1251000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794819174,
+1795427520
+]
+],
+"rubrik": "Avstängd hiss vid Ängbyplan",
+"text": "Hissen vid Ängbyplan är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1794956372
+},
+{
+"id": "14050002005511238",
+"fran": 1794869980,
+"linjer": [
+"17",
+"18"
+],
+"stopp": [
+"1601000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794835448,
+1796344200
+]
+],
+"rubrik": "Avstängd hiss vid Skärmarbrink",
+"text": "Skärmarbrink: Hissen mellan biljetthallen och plattformen för tåg mot Hässelby strand är avstängd pga tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer eller hissen vid den andra plattformen vid Skärmarbrink, som nås genom tågbyte.\n\nHissen beräknas åter vara i drift den 4 december.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1794956372
+},
+{
+"id": "14050002005527450",
+"fran": 1794869980,
+"linjer": [
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794837618,
+1795473000
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan Gröna och Röda linjens plattformar och biljetthallen vid entrén mot Centralstationen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1794905931
+},
+{
+"id": "14050002005189761",
+"fran": 1794870098,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1131000",
+"1151000",
+"1171000",
+"1241000",
+"1301000",
+"1551000",
+"1601000",
+"1951000",
+"2101000",
+"2241000",
+"2511000",
+"2601000",
+"2821000",
+"2851000",
+"3211000",
+"3251000",
+"3431000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1794752984,
+1795392000
+]
+],
+"rubrik": "Trygghetssutrop ombord kväll vardag",
+"text": "Om du känner dig otrygg eller ser någon som behöver hjälp, chatta med vår trygghetscentral i SL-appen eller ring 020-120 25 25. Med oss reser du aldrig ensam.",
+"till": 1794873569
+},
+{
+"id": "14050002005786115",
+"fran": 1794887910,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1794887863,
+1794891452
+]
+],
+"rubrik": "Trafikstörning på Gröna linjen",
+"text": "En trafikstörning har nyss inträffat på tunnelbanans gröna linje.\n\nOm du befinner dig på en station eller ombord på ett tåg: Var uppmärksam på högtalarutrop.\n\nVid behov kommer mer information att publiceras i SL-appen, på SL.se och de digitala skyltarna på station.",
+"till": 1794888165
+},
+{
+"id": "14050002005787649",
+"fran": 1794888165,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1794888156,
+1794891657
+]
+],
+"rubrik": "Stopp mellan Gullmarsplan och Skanstull",
+"text": "Stopp mellan Gullmarsplan och Skanstull i båda riktningarna för tunnelbanans gröna linje 17, 18 och 19 på grund av underhållsarbete. I övrigt kan förseningar och inställda avgångar förekomma.\n\n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\n",
+"till": 1794888805
+},
+{
+"id": "14050002005790458",
+"fran": 1794888805,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1794888786,
+1794892363
+]
+],
+"rubrik": "Förseningar för tunnelbanans gröna linje 17, 18 och 19",
+"text": "Förseningar upp till 10 minuter för tunnelbanans gröna linje 17, 18 och 19 på grund av underhållsarbete. Inställda avgångar förekommer.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1794891642
+},
+{
+"id": "14050002005803211",
+"fran": 1794891704,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1794891633,
+1794892320
+]
+],
+"rubrik": "Förseningar för tunnelbanans gröna linje 17, 18 och 19",
+"text": "Förseningar upp till 10 minuter för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare  underhållsarbete. Inställda avgångar förekommer.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1794891763
+},
+{
+"id": "14050002005804136",
+"fran": 1794891828,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1794891728,
+1794892320
+]
+],
+"rubrik": "Enstaka förseningar och inställda avgångar",
+"text": "Enstaka förseningar och inställda avgångar kan förekomma för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare underhållsarbete.",
+"till": 1794892276
+},
+{
+"id": "14050002005889443",
+"fran": 1794904942,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1794904924,
+1794907800
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare trafikhändelse och vagnfel.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1794906995
+},
+{
+"id": "14050002005903148",
+"fran": 1794907066,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794907035,
+1794907800
+]
+],
+"rubrik": "Enstaka förseningar och inställda avgångar",
+"text": "Enstaka förseningar och inställda avgångar kan förekomma för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare vagnfel.",
+"till": 1794907760
+},
+{
+"id": "14050002005918069",
+"fran": 1794910470,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794910315,
+1794913860
+]
+],
+"rubrik": "Förlängd restid, förseningar och inställda avgångar",
+"text": "Restiden förbi Gullmarsplan kan bli förlängd med upp till 5 minuter. I övrigt kan förseningar och inställda avgångar förekomma.",
+"till": 1794910528
+},
+{
+"id": "14050002005919991",
+"fran": 1794910591,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794910552,
+1794913860
+]
+],
+"rubrik": "Förlängd restid, förseningar och inställda avgångar",
+"text": "Restiden förbi Gullmarsplan kan bli förlängd med upp till 5 minuter pga signalfel. I övrigt kan förseningar och inställda avgångar förekomma.",
+"till": 1794911186
+},
+{
+"id": "14050002005922357",
+"fran": 1794911257,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794910980,
+1794913860
+]
+],
+"rubrik": "Förlängd restid, förseningar och inställda avgångar",
+"text": "Restiden förbi Gullmarsplan kan bli förlängd med upp till 10 minuter pga signalfel. I övrigt kan förseningar och inställda avgångar förekomma.",
+"till": 1794912175
+},
+{
+"id": "14050002005927838",
+"fran": 1794912232,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794912183,
+1794913860
+]
+],
+"rubrik": "Förlängd restid, förseningar och inställda avgångar",
+"text": "Restiden förbi Gullmarsplan kan bli förlängd med upp till 15 minuter pga signalfel. I övrigt kan förseningar och inställda avgångar förekomma.",
+"till": 1794913410
+},
+{
+"id": "14050002005933347",
+"fran": 1794913467,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794913417,
+1794916800
+]
+],
+"rubrik": "Förlängd restid, förseningar och inställda avgångar",
+"text": "Restiden förbi Gullmarsplan kan bli förlängd med upp till 15 minuter pga signalfel. I övrigt kan förseningar och inställda avgångar förekomma.",
+"till": 1794914406
+},
+{
+"id": "14050002005938645",
+"fran": 1794914466,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794914419,
+1794916800
+]
+],
+"rubrik": "Förlängd restid, förseningar och inställda avgångar",
+"text": "Restiden förbi Gullmarsplan kan bli förlängd med upp till 20 minuter pga signalfel. I övrigt kan förseningar och inställda avgångar förekomma.",
+"till": 1794914868
+},
+{
+"id": "14050002005941388",
+"fran": 1794914925,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794914889,
+1794916800
+]
+],
+"rubrik": "Förlängd restid, förseningar och inställda avgångar",
+"text": "Restiden förbi Gullmarsplan kan bli förlängd med upp till 20 minuter pga signalfel. I övrigt kan förseningar och inställda avgångar förekomma.\n\nPrognos för när trafiken kan vara igång saknas.",
+"till": 1794916177
+},
+{
+"id": "14050002005948301",
+"fran": 1794916236,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794916183,
+1794942000
+]
+],
+"rubrik": "Förlängd restid, förseningar och inställda avgångar",
+"text": "Restiden förbi Gullmarsplan kan bli förlängd med upp till 20 minuter pga signalfel. I övrigt kan förseningar och inställda avgångar förekomma.\n\nPrognos för när trafiken kan vara igång saknas.",
+"till": 1794923960
+},
+{
+"id": "14050002005996183",
+"fran": 1794922481,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794922437,
+1794945600
+]
+],
+"rubrik": "Reducerad trafik",
+"text": "Reducerad trafik för tunnelbanans gröna linje 17, 18 och 19 pga signalfel.\nI rusningstid förekommer inställda avgångar för tunnelbanans gröna linje 17, 18 och 19.\nRestiden förbi Gullmarsplan kan bli förlängd med upp till 20 minuter.\nFörseningar och inställda avgångar på hela gröna linjen.\n\nPlanera din resa i god tid, det kan bli trångt ombord på tågen. \n\nDetaljer om inställda avgångar hittar du på sl.se eller i SL-appen. ",
+"till": 1794922777
+},
+{
+"id": "14050002006007488",
+"fran": 1794922841,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794922805,
+1794945600
+]
+],
+"rubrik": "Reducerad trafik",
+"text": "Reducerad trafik för tunnelbanans gröna linje 17, 18 och 19 pga signalfel.\nI rusningstid förekommer inställda avgångar för tunnelbanans gröna linje 17, 18 och 19.\nRestiden förbi Gullmarsplan kan bli förlängd med upp till 20 minuter.\nFörseningar och inställda avgångar på hela gröna linjen.\n\nPlanera din resa i god tid, det kan bli trångt ombord på tågen. \nHänvisning till röda och blå linjen i innerstan.\n\nDetaljer om inställda avgångar hittar du på sl.se eller i SL-appen. ",
+"till": 1794927821
+},
+{
+"id": "14050002005182192",
+"fran": 1794924029,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1131000",
+"1151000",
+"1171000",
+"1241000",
+"1301000",
+"1551000",
+"1601000",
+"1951000",
+"2101000",
+"2241000",
+"2511000",
+"2601000",
+"2821000",
+"2851000",
+"3211000",
+"3251000",
+"3431000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1794752894,
+1795474500
+]
+],
+"rubrik": "Trygghetsutrop ombord. Dagtid varje dag",
+"text": "Om du känner dig otrygg eller ser någon som behöver hjälp, chatta med vår trygghetscentral i SL-appen eller ring 020-120 25 25. Med oss reser du aldrig ensam.",
+"till": 1794956075
+},
+{
+"id": "14050002006068442",
+"fran": 1794927821,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794927765,
+1794961800
+]
+],
+"rubrik": "Inställda avgångar i rusningstid",
+"text": "I rusningstid förekommer inställda avgångar för tunnelbanans gröna linje 17, 18 och 19 på grund av signalfel. \nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.\n\nPlanera din resa i god tid, det kan bli trångt ombord på tågen. \nHänvisning till röda och blå linjen i innerstan.\n\nDetaljer om inställda avgångar hittar du på sl.se eller i SL-appen. ",
+"till": 1794929827
+},
+{
+"id": "14050002006104896",
+"fran": 1794929887,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794929862,
+1794961800
+]
+],
+"rubrik": "Inställda avgångar i rusningstid",
+"text": "I rusningstid förekommer inställda avgångar för tunnelbanans gröna linje 17, 18 och 19 på grund av signalfel. \nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.\nTågbyten kan behövas vid Alvik eller Åkeshov för vidare resa mot Hässelby strand, respektive vid Gullmarsplan för vidare resa mot Skarpnäck, Farsta strand eller Hagsätra.\n\nPlanera din resa i god tid, det kan bli trångt ombord på tågen. \nHänvisning till röda och blå linjen i innerstan.\n\nDetaljer om inställda avgångar hittar du på sl.se eller i SL-appen. ",
+"till": 1794939383
+},
+{
+"id": "14050002006212579",
+"fran": 1794939448,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1011000",
+"1021000",
+"1051000",
+"1111000",
+"1121000",
+"1131000",
+"1141000",
+"1151000",
+"1161000",
+"1171000",
+"1201000",
+"1211000",
+"1221000",
+"1231000",
+"1241000",
+"1251000",
+"1261000",
+"1271000",
+"1281000",
+"1301000",
+"1311000",
+"1321000",
+"1331000",
+"1511000",
+"1521000",
+"1551000",
+"1601000",
+"1611000",
+"1621000",
+"1631000",
+"1641000",
+"1651000",
+"1661000",
+"1701000",
+"1711000",
+"1721000",
+"1821000",
+"1831000",
+"1841000",
+"1851000",
+"1861000",
+"1871000",
+"1881000",
+"1911000",
+"1921000",
+"1931000",
+"1941000",
+"1951000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794939323,
+1794942900
+]
+],
+"rubrik": "Oregelbunden trafik och inställda avgångar",
+"text": "Oregelbunden trafik och inställda avgångar för tunnelbanans gröna linje 17, 18 och 19 på grund av signalfel.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1794941198
+}
+]
