@@ -1,0 +1,682 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1792879188,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1792969191
+},
+{
+"id": "14050001994693017",
+"fran": 1792879188,
+"linjer": [
+"11"
+],
+"stopp": [
+"3231000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792494356,
+1793140200
+]
+],
+"rubrik": "Avstängd hiss vid Hallonbergen",
+"text": "Hallonbergen: Hissen mellan plattformen för tåg mot Akalla och mellanplanet är avstängd pga tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer eller hissen vid den andra plattformen vid Hallonbergen, som nås genom tågbyte.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792969191
+},
+{
+"id": "14050001995952376",
+"fran": 1792879188,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1111000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792737221,
+1793095200
+]
+],
+"rubrik": "Avstängd hiss vid Hötorget",
+"text": "En av hissarna vid Hötorget, entrén mot Olof Palmes gata, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Kungsgatan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792969191
+},
+{
+"id": "14050001996010987",
+"fran": 1792879188,
+"linjer": [
+"13"
+],
+"stopp": [
+"2121000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792750503,
+1793399400
+]
+],
+"rubrik": "Avstängd hiss vid Gärdet",
+"text": "Hissen vid Gärdet, mellan plattformen och biljetthallen vid entrén mot Askrikegatan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Furusundsgatan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792969191
+},
+{
+"id": "14050001996376180",
+"fran": 1792879188,
+"linjer": [
+"13"
+],
+"stopp": [
+"2771000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792847678,
+1793459663
+]
+],
+"rubrik": "Avstängd hiss vid Hallunda",
+"text": "Hissen vid Hallunda, mot Eriksberg, är avstängd på grund av tekniskt fel. Resenärer hänvisas till hissen mot Eriksberg vid Norsborg. \n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792969191
+},
+{
+"id": "14050001996391571",
+"fran": 1792879188,
+"linjer": [
+"14"
+],
+"stopp": [
+"2251000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792851746,
+1793463733
+]
+],
+"rubrik": "Avstängd hiss vid Danderyds sjukhus",
+"text": "Hissen vid Danderyds sjukhus, mellan plattformen och biljetthallen vid entrén mot bussterminalen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Mörbyskolan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792969191
+},
+{
+"id": "14050001996502764",
+"fran": 1792885946,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1311000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792885878,
+1793497860
+]
+],
+"rubrik": "Avstängd hiss vid Johannelund",
+"text": "Johannelund: Hissen mellan biljetthallen och plattformen för tåg mot Hässelby strand är avstängd pga tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer eller hissen vid den andra plattformen vid Johannelund, som nås genom tågbyte.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792969191
+},
+{
+"id": "14050001996516154",
+"fran": 1792894481,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792890820,
+1792904400
+]
+],
+"rubrik": "Felaktiga väntetider förekommer på elektroniska skyltar",
+"text": "Felaktiga väntetider förekommer på de elektroniska skyltarna för tunnelbanans gröna linje 17, 18 och 19 på grund av tekniskt fel. Tågen går enligt tidtabell eller utan större störningar.\n\nVid trafikstörningar kan skyltarna inte uppdateras. Var uppmärksam på stationsutrop eller fråga stationspersonalen.",
+"till": 1792895854
+},
+{
+"id": "14050001996539260",
+"fran": 1792898279,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792898208,
+1792908000
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans gröna linje 17, 18 och 19 på grund av  hala spår.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1792900511
+},
+{
+"id": "14050001996546921",
+"fran": 1792900581,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792900551,
+1792908000
+]
+],
+"rubrik": "Enstaka förseningar och inställda avgångar",
+"text": "Enstaka förseningar och inställda avgångar kan förekomma för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare hala spår.",
+"till": 1792901053
+},
+{
+"id": "14050001996550293",
+"fran": 1792901122,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792901095,
+1792908000
+]
+],
+"rubrik": "Enstaka förseningar och inställda avgångar",
+"text": "Enstaka förseningar och inställda avgångar kan förekomma för tunnelbanans gröna linje 17, 18 och 19 på grund av hala spår.",
+"till": 1792904963
+},
+{
+"id": "14050001996564625",
+"fran": 1792905032,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792904977,
+1792908000
+]
+],
+"rubrik": "Enstaka förseningar och inställda avgångar",
+"text": "Enstaka förseningar kan förekomma för tunnelbanans gröna linje 17, 18 och 19 på grund av hala spår.",
+"till": 1792907965
+},
+{
+"id": "14050001996625579",
+"fran": 1792931172,
+"linjer": [
+"19"
+],
+"stopp": [
+"1551000",
+"1611000",
+"1621000",
+"1631000",
+"1641000",
+"1651000",
+"1661000",
+"1701000",
+"1711000",
+"1721000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792931146,
+1792934713
+]
+],
+"rubrik": "Förseningar ",
+"text": "Förseningar till och från Hagsätra för tunnelbanans gröna linje 19 på grund av växelfel.\n",
+"till": 1792931245
+},
+{
+"id": "14050001996626208",
+"fran": 1792931316,
+"linjer": [
+"19"
+],
+"stopp": [
+"1551000",
+"1611000",
+"1621000",
+"1631000",
+"1641000",
+"1651000",
+"1661000",
+"1701000",
+"1711000",
+"1721000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792931289,
+1792934700
+]
+],
+"rubrik": "Förseningar ",
+"text": "Förseningar upp till 5 minuter till och från Hagsätra för tunnelbanans gröna linje 19 på grund av växelfel.\n",
+"till": 1792931559
+},
+{
+"id": "14050001996627090",
+"fran": 1792931632,
+"linjer": [
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792931610,
+1792935060
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar upp till 5 minuter till och från Hagsätra förekommer för tunnelbanans gröna linje 19 på grund av växelfel vid Hagsätra. \n\nInställda avgångar kan förekomma.",
+"till": 1792931688
+},
+{
+"id": "14050001996627761",
+"fran": 1792931759,
+"linjer": [
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792931701,
+1792935060
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar upp till 5 minuter till och från Hagsätra förekommer för tunnelbanans gröna linje 19 på grund av växelfel vid Hagsätra. \n\nInställda avgångar kan förekomma.",
+"till": 1792932028
+},
+{
+"id": "14050001996629567",
+"fran": 1792932099,
+"linjer": [
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792932089,
+1792935060
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar upp till 10 minuter till och från Hagsätra förekommer för tunnelbanans gröna linje 19 på grund av växelfel vid Hagsätra. \n\nInställda avgångar kan förekomma.",
+"till": 1792932906
+},
+{
+"id": "14050001996632742",
+"fran": 1792932979,
+"linjer": [
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792932955,
+1792935060
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar upp till 10 minuter till och från Hagsätra förekommer för tunnelbanans gröna linje 19 på grund av växelfel vid Hagsätra. \n\nInställda avgångar kan förekomma.",
+"till": 1792934648
+},
+{
+"id": "14050001996639109",
+"fran": 1792934717,
+"linjer": [
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792934645,
+1792935060
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar upp till 10 minuter till och från Hagsätra förekommer för tunnelbanans gröna linje 19 på grund av växelfel vid Hagsätra. \nInställda avgångar kan förekomma.\n\nPersonal är på plats för att åtgärda växelfelet. ",
+"till": 1792935047
+},
+{
+"id": "14050001996642023",
+"fran": 1792935488,
+"linjer": [
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792935455,
+1792945800
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar upp till 10 minuter till och från Hagsätra förekommer för tunnelbanans gröna linje 19 på grund av växelfel vid Hagsätra. \nInställda avgångar kan förekomma.\n\nPersonal är på plats för att åtgärda växelfelet. ",
+"till": 1792936666
+},
+{
+"id": "14050001996643789",
+"fran": 1792935562,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792935555,
+1792939021
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Tågen på tunnelbanans gröna linje 17, 18 och 19 kör med lägre hastighet på grund av hala spår för att minska risken för hjulskador och därmed undvika inställda avgångar. Detta medför förseningar upp till 10 minuter.\n\nEnstaka tåg kan få en ändrad slutstation och vända tidigare för att hålla jämna intervaller mellan avgångarna. \n\nRäkna med att din resa kan ta längre tid än vanligt.",
+"till": 1792936939
+},
+{
+"id": "14050001996651328",
+"fran": 1792937010,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792936961,
+1792954800
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Tågen på tunnelbanans gröna linje 17, 18 och 19 kör med lägre hastighet på grund av hala spår för att minska risken för hjulskador och därmed undvika inställda avgångar. Detta medför förseningar upp till 10 minuter.\n\nEnstaka tåg kan få en ändrad slutstation och vända tidigare för att hålla jämna intervaller mellan avgångarna. \n\nRäkna med att din resa kan ta längre tid än vanligt.",
+"till": 1792937733
+},
+{
+"id": "14050001996660104",
+"fran": 1792937788,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792937764,
+1792954800
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Tågen på tunnelbanans gröna linje 17, 18 och 19 kör med lägre hastighet på grund av hala spår för att minska risken för hjulskador och därmed undvika inställda avgångar. Detta medför förseningar upp till 15 minuter.\n\nEnstaka tåg kan få en ändrad slutstation och vända tidigare för att hålla jämna intervaller mellan avgångarna. \n\nRäkna med att din resa kan ta längre tid än vanligt.",
+"till": 1792938398
+},
+{
+"id": "14050001996668095",
+"fran": 1792938455,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792938405,
+1792954800
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Tågen på tunnelbanans gröna linje 17, 18 och 19 kör med lägre hastighet på grund av hala spår för att minska risken för hjulskador och därmed undvika inställda avgångar. Detta medför förseningar upp till 15 minuter.\n\nEnstaka tåg kan få en ändrad slutstation och vända tidigare för att hålla jämna intervaller mellan avgångarna. \n\nRäkna med att din resa kan ta längre tid än vanligt.\n\nFörseningar beräknas pågå till cirka kl. 22:00",
+"till": 1792938512
+},
+{
+"id": "14050001996673889",
+"fran": 1792938569,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792938517,
+1792954800
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Tågen på tunnelbanans gröna linje 17, 18 och 19 kör med lägre hastighet på grund av hala spår för att minska risken för hjulskador och därmed undvika inställda avgångar. Detta medför förseningar upp till 15 minuter.\n\nEnstaka tåg kan få en ändrad slutstation och vända tidigare för att hålla jämna intervaller mellan avgångarna. \n\nRäkna med att din resa kan ta längre tid än vanligt.\n\nFörseningarna beräknas pågå till cirka kl. 22:00",
+"till": 1792942054
+},
+{
+"id": "14050001996693658",
+"fran": 1792942126,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792942096,
+1792954800
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Tågen på tunnelbanans gröna linje 17, 18 och 19 kör med lägre hastighet på grund av hala spår för att minska risken för hjulskador och därmed undvika inställda avgångar. Detta medför förseningar upp till 20 minuter.\n\nEnstaka tåg kan få en ändrad slutstation och vända tidigare för att hålla jämna intervaller mellan avgångarna. \n\nRäkna med att din resa kan ta längre tid än vanligt.\n\nFörseningarna beräknas pågå till cirka kl. 22:00",
+"till": 1792945774
+},
+{
+"id": "14050001996711066",
+"fran": 1792945829,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792945792,
+1792954800
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Tågen på tunnelbanans gröna linje 17, 18 och 19 kör med lägre hastighet på grund av hala spår för att minska risken för hjulskador och därmed undvika inställda avgångar. Detta medför förseningar upp till 20 minuter.\n\nEnstaka tåg kan få en ändrad slutstation och vända tidigare för att hålla jämna intervaller mellan avgångarna. \n\nRäkna med att din resa kan ta längre tid än vanligt.\n\nFörseningarna beräknas pågå till cirka kl. 20:00",
+"till": 1792946338
+},
+{
+"id": "14050001996717457",
+"fran": 1792946396,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792946343,
+1792954800
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Tågen på tunnelbanans gröna linje 17, 18 och 19 kör med lägre hastighet på grund av hala spår för att minska risken för hjulskador och därmed undvika inställda avgångar. Detta medför förseningar upp till 10 minuter.\n\nEnstaka tåg kan få en ändrad slutstation och vända tidigare för att hålla jämna intervaller mellan avgångarna. \n\nRäkna med att din resa kan ta längre tid än vanligt.\n\nFörseningarna beräknas pågå till cirka kl. 20:00",
+"till": 1792952236
+},
+{
+"id": "14050001996746813",
+"fran": 1792952308,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792952259,
+1792965600
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Tågen på tunnelbanans gröna linje 17, 18 och 19 kör med lägre hastighet på grund av hala spår för att minska risken för hjulskador och därmed undvika inställda avgångar. Detta medför förseningar upp till 10 minuter.\n\nEnstaka tåg kan få en ändrad slutstation och vända tidigare för att hålla jämna intervaller mellan avgångarna. \n\nRäkna med att din resa kan ta längre tid än vanligt.\n\nFörseningarna beräknas pågå till cirka kl. 20:00",
+"till": 1792955244
+},
+{
+"id": "14050001996759339",
+"fran": 1792955315,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792955292,
+1792965600
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Tågen på tunnelbanans gröna linje 17, 18 och 19 kör med lägre hastighet på grund av hala spår för att minska risken för hjulskador och därmed undvika inställda avgångar. Detta medför förseningar upp till 10 minuter.\n\nEnstaka tåg kan få en ändrad slutstation och vända tidigare för att hålla jämna intervaller mellan avgångarna. \n\nRäkna med att din resa kan ta längre tid än vanligt.\n\nFörseningarna beräknas pågå till cirka kl. 22:00",
+"till": 1792957729
+},
+{
+"id": "14050001996820073",
+"fran": 1792966544,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792966499,
+1792976400
+]
+],
+"rubrik": "Trafikstörning på Blå linjen",
+"text": "En trafikstörning har nyss inträffat på tunnelbanans blå linje.\n\nOm du befinner dig på en station eller ombord på ett tåg: Var uppmärksam på högtalarutrop.\n\nVid behov kommer mer information att publiceras i SL-appen, på SL.se och de digitala skyltarna på station.",
+"till": 1792966544
+},
+{
+"id": "14050001996821982",
+"fran": 1792967347,
+"linjer": [
+"11"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792967330,
+1792970924
+]
+],
+"rubrik": "Trafikstörning på Blå linjen",
+"text": "En trafikstörning har nyss inträffat på tunnelbanans blå linje.\n\nOm du befinner dig på en station eller ombord på ett tåg: Var uppmärksam på högtalarutrop.\n\nVid behov kommer mer information att publiceras i SL-appen, på SL.se och de digitala skyltarna på station.",
+"till": 1792967517
+}
+]
