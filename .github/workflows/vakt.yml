@@ -2,7 +2,7 @@ name: Bevaka tågen
 
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "3-58/5 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -13,12 +13,12 @@ permissions:
 
 concurrency:
   group: vakt
-  cancel-in-progress: false
+  cancel-in-progress: true   # nästa körning tar över, den gamla fyller bara ut om nästa dröjer
 
 jobs:
   titta:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 16
     steps:
       - uses: actions/checkout@v4
         with:
@@ -35,9 +35,12 @@ jobs:
           mkdir lage && cd lage
           git init -q -b vakt
           git fetch -q --depth 1 "$URL" vakt && git show FETCH_HEAD:nu.json > nu.json || rm -f nu.json
-          python3 ../skript/vakt.py nu.json
           git config user.name "tunnelbanekollen"
           git config user.email "actions@users.noreply.github.com"
-          git add nu.json
-          git commit -qm "Läge"
-          git push -qf "$URL" vakt
+          for i in 1 2; do
+            [ $i = 2 ] && sleep 285
+            python3 ../skript/vakt.py nu.json
+            git add nu.json
+            git commit -q --amend -m "Läge" 2>/dev/null || git commit -qm "Läge"
+            git push -qf "$URL" vakt
+          done
