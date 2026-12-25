@@ -1,0 +1,50 @@
+name: Uppdatera webbsidan
+
+on:
+  schedule:
+    - cron: "23 3 * * *"    # cirka 04.23 svensk vintertid
+    - cron: "41 9 * * *"    # nytt försök om gårdagen inte var klar i natt
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["app/**", "skript/natt.py", ".github/workflows/natt.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: webbsida
+  cancel-in-progress: false
+
+jobs:
+  bygg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      KODA_KEY: ${{ secrets.KODA_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data
+      - run: |
+          pip install -q gtfs-realtime-bindings duckdb
+          command -v 7z >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq p7zip-full)
+      - name: Hämta dagar som saknas
+        run: |
+          for dag in $(python3 skript/natt.py saknas data/dagar 6); do
+            timeout 80m python3 skript/hamta.py data/dagar "$dag" || echo "$dag blev inte klar, nytt försök nästa gång"
+            bash skript/spara.sh data "$dag" || true
+          done
+      - name: Bygg sidan
+        run: python3 skript/natt.py bygg data/dagar sida
+      - name: Publicera
+        run: |
+          cd sida
+          git init -q -b gh-pages
+          git config user.name "tunnelbanekollen"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -qm "Uppdaterad $(TZ=Europe/Stockholm date '+%Y-%m-%d %H:%M')"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gh-pages
