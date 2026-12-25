@@ -1,0 +1,802 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1792969191,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1793055538
+},
+{
+"id": "14050001994693017",
+"fran": 1792969191,
+"linjer": [
+"11"
+],
+"stopp": [
+"3231000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792494356,
+1793140200
+]
+],
+"rubrik": "Avstängd hiss vid Hallonbergen",
+"text": "Hallonbergen: Hissen mellan plattformen för tåg mot Akalla och mellanplanet är avstängd pga tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer eller hissen vid den andra plattformen vid Hallonbergen, som nås genom tågbyte.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793055538
+},
+{
+"id": "14050001995952376",
+"fran": 1792969191,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1111000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792737221,
+1793095200
+]
+],
+"rubrik": "Avstängd hiss vid Hötorget",
+"text": "En av hissarna vid Hötorget, entrén mot Olof Palmes gata, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Kungsgatan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793008071
+},
+{
+"id": "14050001996010987",
+"fran": 1792969191,
+"linjer": [
+"13"
+],
+"stopp": [
+"2121000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792750503,
+1793399400
+]
+],
+"rubrik": "Avstängd hiss vid Gärdet",
+"text": "Hissen vid Gärdet, mellan plattformen och biljetthallen vid entrén mot Askrikegatan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Furusundsgatan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793055538
+},
+{
+"id": "14050001996376180",
+"fran": 1792969191,
+"linjer": [
+"13"
+],
+"stopp": [
+"2771000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792847678,
+1793459663
+]
+],
+"rubrik": "Avstängd hiss vid Hallunda",
+"text": "Hissen vid Hallunda, mot Eriksberg, är avstängd på grund av tekniskt fel. Resenärer hänvisas till hissen mot Eriksberg vid Norsborg. \n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793055538
+},
+{
+"id": "14050001996391571",
+"fran": 1792969191,
+"linjer": [
+"14"
+],
+"stopp": [
+"2251000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792851746,
+1793463733
+]
+],
+"rubrik": "Avstängd hiss vid Danderyds sjukhus",
+"text": "Hissen vid Danderyds sjukhus, mellan plattformen och biljetthallen vid entrén mot bussterminalen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Mörbyskolan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793002741
+},
+{
+"id": "14050001996502764",
+"fran": 1792969191,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1311000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792885878,
+1793497860
+]
+],
+"rubrik": "Avstängd hiss vid Johannelund",
+"text": "Johannelund: Hissen mellan biljetthallen och plattformen för tåg mot Hässelby strand är avstängd pga tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer eller hissen vid den andra plattformen vid Johannelund, som nås genom tågbyte.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792971145
+},
+{
+"id": "14050001996830635",
+"fran": 1792971685,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792971661,
+1792976400
+]
+],
+"rubrik": "Trafikstörning på Blå linjen",
+"text": "En trafikstörning har nyss inträffat på tunnelbanans blå linje.\n\nOm du befinner dig på en station eller ombord på ett tåg: Var uppmärksam på högtalarutrop.\n\nVid behov kommer mer information att publiceras i SL-appen, på SL.se och de digitala skyltarna på station.",
+"till": 1792971817
+},
+{
+"id": "14050001996877660",
+"fran": 1792988804,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792988790,
+1792992317
+]
+],
+"rubrik": "Stopp mellan T-Centralen och Kungsträdgården",
+"text": "Stopp mellan T-Centralen  och Kungsträdgården i båda riktningarna för tunnelbanans blå linje 10 och 11 på grund av tekniskt fel på banan. I övrigt kan förseningar och inställda avgångar förekomma.\n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\nPrognos för när trafiken kan vara igång saknas.",
+"till": 1792989471
+},
+{
+"id": "14050001996881617",
+"fran": 1792989543,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792989529,
+1792992300
+]
+],
+"rubrik": "Stopp mellan T-Centralen och Kungsträdgården",
+"text": "Stopp mellan T-Centralen  och Kungsträdgården i båda riktningarna för tunnelbanans blå linje 10 och 11 på grund av tekniskt fel på banan. I övrigt kan förseningar och inställda avgångar förekomma. Hänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\nVid T-Centralen:\n\nTåg mot Akalla avgår från spår 5.\n\nTåg mot Hjulsta avgår från spår 6\n\n\nPrognos för när trafiken kan vara igång saknas.",
+"till": 1792989996
+},
+{
+"id": "14050001996884840",
+"fran": 1792990068,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792990040,
+1792992300
+]
+],
+"rubrik": "Stopp mellan T-Centralen och Kungsträdgården",
+"text": "Stopp mellan T-Centralen  och Kungsträdgården i båda riktningarna för tunnelbanans blå linje 10 och 11 på grund av tekniskt fel på banan. I övrigt kan förseningar och inställda avgångar förekomma. Mellan T-Centralen och Kungsträdgården hänvisar vi till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\nVid T-Centralen:\n\nTåg mot Akalla avgår från spår 5.\n\nTåg mot Hjulsta avgår från spår 6\n\n\nPrognos för när trafiken kan vara igång saknas.",
+"till": 1792991164
+},
+{
+"id": "14050001996891498",
+"fran": 1792991237,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792991209,
+1792992300
+]
+],
+"rubrik": "Stopp mellan T-Centralen och Kungsträdgården",
+"text": "Stopp mellan T-Centralen  och Kungsträdgården i båda riktningarna för tunnelbanans blå linje 10 och 11 på grund av tekniskt fel på banan. I övrigt kan förseningar och inställda avgångar förekomma. Mellan T-Centralen och Kungsträdgården hänvisar vi till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\nVid T-Centralen:\n\nTåg mot Akalla avgår från spår 6\n\nTåg mot Hjulsta avgår från spår 5\n\n\nPrognos för när trafiken kan vara igång saknas.",
+"till": 1792991615
+},
+{
+"id": "14050001996894957",
+"fran": 1792991671,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792991630,
+1792994400
+]
+],
+"rubrik": "Stopp mellan T-Centralen och Kungsträdgården",
+"text": "Stopp mellan T-Centralen  och Kungsträdgården i båda riktningarna för tunnelbanans blå linje 10 och 11 på grund av tekniskt fel på banan. I övrigt kan förseningar och inställda avgångar förekomma. Mellan T-Centralen och Kungsträdgården hänvisar vi till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\nVid T-Centralen:\n\nTåg mot Akalla avgår från spår 6\n\nTåg mot Hjulsta avgår från spår 5\n\n\nPrognos för när trafiken kan vara igång saknas.",
+"till": 1792991799
+},
+{
+"id": "14050001996897847",
+"fran": 1792991985,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792991953,
+1792995546
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans blå linje 10 och 11 på grund av tidigare tekniskt fel på banan.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1792992185
+},
+{
+"id": "14050001997038316",
+"fran": 1793018615,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793018582,
+1793022176
+]
+],
+"rubrik": "Trafikstörning på Blå linjen",
+"text": "En trafikstörning har nyss inträffat på tunnelbanans blå linje.\n\nOm du befinner dig på en station eller ombord på ett tåg: Var uppmärksam på högtalarutrop.\n\nVid behov kommer mer information att publiceras i SL-appen, på SL.se och de digitala skyltarna på station.",
+"till": 1793018733
+},
+{
+"id": "14050001997078860",
+"fran": 1793025588,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793025549,
+1793039400
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Tågen på tunnelbanans gröna linje 17, 18 och 19 kör med lägre hastighet på grund av hala spår för att minska risken för hjulskador och därmed undvika inställda avgångar. Detta medför förseningar upp till 8 minuter.\n\nEnstaka tåg kan få en ändrad slutstation och vända tidigare för att hålla jämna intervaller mellan avgångarna. \n\nRäkna med att din resa kan ta längre tid än vanligt.",
+"till": 1793025997
+},
+{
+"id": "14050001997088083",
+"fran": 1793026055,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793025997,
+1793039400
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Tågen på tunnelbanans gröna linje 17, 18 och 19 kör med lägre hastighet på grund av hala spår för att minska risken för hjulskador och därmed undvika inställda avgångar. Detta medför förseningar upp till 8 minuter.\n\nEnstaka tåg kan få en ändrad slutstation och vända tidigare för att hålla jämna intervaller mellan avgångarna. \n\nRäkna med att din resa kan ta längre tid än vanligt.",
+"till": 1793026871
+},
+{
+"id": "14050001997100053",
+"fran": 1793026927,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793026885,
+1793039400
+]
+],
+"rubrik": "Förseningar på grund av hala spår",
+"text": "Tågen på tunnelbanans gröna linje 17, 18 och 19 kör med lägre hastighet på grund av hala spår för att minska risken för hjulskador och därmed undvika inställda avgångar. Detta medför förseningar upp till 5 minuter.\n\nRäkna med att din resa kan ta något längre tid än vanligt.",
+"till": 1793028167
+},
+{
+"id": "14050001997109390",
+"fran": 1793027450,
+"linjer": [
+"14"
+],
+"stopp": [
+"2211000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793027414,
+1793658600
+]
+],
+"rubrik": "Avstängd hiss vid Stadion",
+"text": "En av hissarna vid Stadion, entrén mot Nybrogatan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Valhallavägen.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793055538
+},
+{
+"id": "14050001997113551",
+"fran": 1793027919,
+"linjer": [
+"11"
+],
+"stopp": [],
+"orsak": 11,
+"effekt": 8,
+"giltig": [
+[
+1793027879,
+1793031467
+]
+],
+"rubrik": "Trafikstörning på Blå linjen",
+"text": "En trafikstörning har nyss inträffat på tunnelbanans blå linje.\n\nOm du befinner dig på en station eller ombord på ett tåg: Var uppmärksam på högtalarutrop.\n\nVid behov kommer mer information att publiceras i SL-appen, på SL.se och de digitala skyltarna på station.",
+"till": 1793028341
+},
+{
+"id": "14050001997114555",
+"fran": 1793028110,
+"linjer": [
+"11"
+],
+"stopp": [],
+"orsak": 11,
+"effekt": 8,
+"giltig": [
+[
+1793028048,
+1793031560
+]
+],
+"rubrik": "Stopp mellan Akalla och Hallonbergen",
+"text": "Stopp mellan Akalla och Hallonbergen i båda riktningarna för tunnelbanans blå linje 11 på grund av ordningsproblem. I övrigt kan förseningar och inställda avgångar förekomma.\n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\nTrafiken beräknas åter vara igång cirka kl. 16:30",
+"till": 1793028341
+},
+{
+"id": "14050001997115606",
+"fran": 1793028227,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793028170,
+1793039400
+]
+],
+"rubrik": "Förseningar på grund av hala spår",
+"text": "Tågen på tunnelbanans gröna linje 17, 18 och 19 kör med lägre hastighet på grund av hala spår, enstaka förseningar upp till 5 minuter förekommer.\n\nRäkna med att din resa kan ta något längre tid än vanligt.",
+"till": 1793030284
+},
+{
+"id": "14050001997121941",
+"fran": 1793028341,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [],
+"orsak": 11,
+"effekt": 8,
+"giltig": [
+[
+1793028324,
+1793031900
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans blå linje 10 och 11 på grund av tidigare ordningsproblem.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1793029039
+},
+{
+"id": "14050001997127804",
+"fran": 1793029100,
+"linjer": [
+"11"
+],
+"stopp": [],
+"orsak": 11,
+"effekt": 8,
+"giltig": [
+[
+1793029057,
+1793031886
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans blå linje 11 på grund av tidigare ordningsproblem.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1793029463
+},
+{
+"id": "14050001997135990",
+"fran": 1793030339,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793030310,
+1793039400
+]
+],
+"rubrik": "Förseningar på grund av hala spår",
+"text": "Tågen på tunnelbanans gröna linje 17, 18 och 19 kör med lägre hastighet på grund av hala spår, förseningar upp till 7 minuter förekommer.\nEnstaka tåg kan få sin destination ändrad, var uppmärksam på information från föraren.\n\nRäkna med att din resa kan ta längre tid än vanligt.",
+"till": 1793031184
+},
+{
+"id": "14050001997140947",
+"fran": 1793030584,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2511000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793030514,
+1793638907
+]
+],
+"rubrik": "Avstängd hiss vid Mariatorget",
+"text": "Hissen vid Mariatorget, entrén mot Polishuset, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Mariatorget.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793030704
+},
+{
+"id": "14050001997145557",
+"fran": 1793031065,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2511000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793031034,
+1793639189
+]
+],
+"rubrik": "Avstängd hiss vid Mariatorget",
+"text": "Hissen vid Mariatorget mellan biljetthallen och entrén mot Mariatorget, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Polishuset.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793033207
+},
+{
+"id": "14050001997147368",
+"fran": 1793031243,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793031228,
+1793039400
+]
+],
+"rubrik": "Förseningar på grund av hala spår",
+"text": "Tågen på tunnelbanans gröna linje 17, 18 och 19 kör med lägre hastighet på grund av hala spår, förseningar i alla riktningar upp till 9 minuter .\nEnstaka tåg kan få sin destination ändrad, var uppmärksam på information från föraren.\n\nRäkna med att din resa kan ta längre tid än vanligt.",
+"till": 1793033329
+},
+{
+"id": "14050001997170082",
+"fran": 1793033389,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793033313,
+1793041200
+]
+],
+"rubrik": "Förseningar på grund av hala spår",
+"text": "Tågen på tunnelbanans gröna linje 17, 18 och 19 kör med lägre hastighet på grund av hala spår vilket medför förseningar på upp till 10 minuter .\nEnstaka tåg kan få sin destination ändrad, var uppmärksam på tågens skyltar och information från föraren.\n\nRäkna med att din resa kan ta längre tid än vanligt.",
+"till": 1793033455
+},
+{
+"id": "14050001997174588",
+"fran": 1793033520,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793033470,
+1793041200
+]
+],
+"rubrik": "Förseningar på grund av hala spår",
+"text": "Tågen på tunnelbanans gröna linje 17, 18 och 19 kör med lägre hastighet på grund av hala spår vilket medför förseningar på upp till 10 minuter .\nEnstaka tåg kan få sin destination ändrad, var uppmärksam på tågens skyltar och information från föraren.\n\nRäkna med att din resa kan ta längre tid än vanligt.",
+"till": 1793035216
+},
+{
+"id": "14050001997190833",
+"fran": 1793035276,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793034924,
+1793048400
+]
+],
+"rubrik": "Förseningar på grund av hala spår",
+"text": "Tågen på tunnelbanans gröna linje 17, 18 och 19 kör med lägre hastighet på grund av hala spår vilket medför förseningar på upp till 10 minuter .\n\nEnstaka tåg kan få sin destination ändrad, var uppmärksam på tågens skyltar och information från föraren.\n\nRäkna med att din resa kan ta längre tid än vanligt.",
+"till": 1793038649
+},
+{
+"id": "14050001997216980",
+"fran": 1793038711,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793038520,
+1793048400
+]
+],
+"rubrik": "Förseningar på grund av hala spår",
+"text": "Tågen på tunnelbanans gröna linje 17, 18 och 19 kör med lägre hastighet på grund av hala spår vilket medför förseningar på upp till 5 minuter .\n\nEnstaka tåg kan få sin destination ändrad, var uppmärksam på tågens skyltar och information från föraren.\n\nRäkna med att din resa kan ta längre tid än vanligt.",
+"till": 1793047040
+},
+{
+"id": "14050001997225910",
+"fran": 1793039938,
+"linjer": [
+"11"
+],
+"stopp": [],
+"orsak": 11,
+"effekt": 8,
+"giltig": [
+[
+1793039892,
+1793043478
+]
+],
+"rubrik": "Trafikstörning på Blå linjen",
+"text": "En trafikstörning har nyss inträffat på tunnelbanans blå linje.\n\nOm du befinner dig på en station eller ombord på ett tåg: Var uppmärksam på högtalarutrop.\n\nVid behov kommer mer information att publiceras i SL-appen, på SL.se och de digitala skyltarna på station.",
+"till": 1793040129
+},
+{
+"id": "14050001997226623",
+"fran": 1793040070,
+"linjer": [
+"11"
+],
+"stopp": [],
+"orsak": 11,
+"effekt": 8,
+"giltig": [
+[
+1793040031,
+1793043553
+]
+],
+"rubrik": "Stopp mellan Akalla och Hallonbergen",
+"text": "Stopp mellan Akalla och Hallonbergen i båda riktningarna för tunnelbanans blå linje 11 på grund av ordningsproblem. I övrigt kan förseningar och inställda avgångar förekomma.\n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\nTrafiken beräknas åter vara igång cirka kl. 19:50",
+"till": 1793040184
+},
+{
+"id": "14050001997227655",
+"fran": 1793040239,
+"linjer": [
+"11"
+],
+"stopp": [],
+"orsak": 11,
+"effekt": 8,
+"giltig": [
+[
+1793040205,
+1793043540
+]
+],
+"rubrik": "Stopp mellan Akalla och Hallonbergen",
+"text": "Stopp mellan Akalla och Hallonbergen i båda riktningarna för tunnelbanans blå linje 11 på grund av ordningsproblem. I övrigt kan förseningar och inställda avgångar förekomma.\n\nBussar är beställda och beräknas preliminärt vara i trafik cirka kl. 20:00 \nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\nTrafiken beräknas åter vara igång cirka kl. 20:00",
+"till": 1793041033
+},
+{
+"id": "14050001997230662",
+"fran": 1793041091,
+"linjer": [
+"11"
+],
+"stopp": [],
+"orsak": 11,
+"effekt": 8,
+"giltig": [
+[
+1793041074,
+1793043540
+]
+],
+"rubrik": "Stopp mellan Akalla och Hallonbergen",
+"text": "Stopp mellan Akalla och Hallonbergen i båda riktningarna för tunnelbanans blå linje 11 på grund av ordningsproblem. I övrigt kan förseningar och inställda avgångar förekomma.\n\nBussar är beställda och beräknas preliminärt vara i trafik cirka kl. 20:30\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\nTrafiken beräknas åter vara igång cirka kl. 20:10",
+"till": 1793041277
+},
+{
+"id": "14050001997231270",
+"fran": 1793041332,
+"linjer": [
+"11"
+],
+"stopp": [],
+"orsak": 11,
+"effekt": 8,
+"giltig": [
+[
+1793041266,
+1793044844
+]
+],
+"rubrik": "Oregelbunden trafik och inställda avgångar",
+"text": "Oregelbunden trafik och inställda avgångar för tunnelbanans blå linje 11 på grund av ordningsproblem.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1793041940
+},
+{
+"id": "14050001997296314",
+"fran": 1793054128,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [
+"1051000",
+"1151000",
+"3031000",
+"3131000",
+"3161000",
+"3201000",
+"3211000",
+"3221000",
+"3231000",
+"3251000",
+"3261000",
+"3271000",
+"3411000",
+"3421000",
+"3431000",
+"3441000",
+"3451000",
+"3461000",
+"3471000",
+"3481000"
+],
+"orsak": 6,
+"effekt": 8,
+"giltig": [
+[
+1793054077,
+1793062800
+]
+],
+"rubrik": "Stopp mellan Huvudsta och Fridhemsplan samt Hallonbergen och Fridhemsplan",
+"text": "Stopp mellan Huvudsta och Fridhemsplan samt Hallonbergen och Fridhemsplan i båda riktningarna för tunnelbanans blå linje 10 och 11 på grund av olyckshändelse. I övrigt kan förseningar och inställda avgångar förekomma.\n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\n Prognos för när trafiken kan vara igång saknas.",
+"till": 1793055538
+}
+]
