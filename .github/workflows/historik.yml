@@ -1,0 +1,89 @@
+name: Hämta historik
+
+on:
+  workflow_dispatch:
+    inputs:
+      fran:
+        description: "Första datum (ÅÅÅÅ-MM-DD)"
+        required: true
+        default: "2026-12-22"
+      till:
+        description: "Sista datum (ÅÅÅÅ-MM-DD)"
+        required: true
+        default: "2026-12-22"
+  push:
+    branches: [main]
+    paths: [korning.txt]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: historik
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      grupper: ${{ steps.p.outputs.grupper }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Förbered datagrenen
+        run: |
+          if ! git ls-remote --exit-code origin data >/dev/null; then
+            git switch -q --orphan data
+            echo "Tunnelbanedata från KoDa (Trafiklab, CC0)." > LAS.md
+            git add LAS.md
+            git -c user.name="tunnelbanekollen" -c user.email="actions@users.noreply.github.com" commit -qm "Start"
+            git push -q origin data
+            git switch -q main
+          fi
+      - id: p
+        env:
+          FRAN: ${{ inputs.fran }}
+          TILL: ${{ inputs.till }}
+        run: |
+          python3 - <<'P'
+          import datetime as d, json, os
+          a, b = os.environ["FRAN"].strip(), os.environ["TILL"].strip()
+          if not a:
+              a, b = open("korning.txt").read().split()[:2]
+          a, b = d.date.fromisoformat(a), d.date.fromisoformat(b)
+          assert a <= b and (b - a).days < 200, "Orimligt intervall"
+          l = [(b - d.timedelta(i)).isoformat() for i in range((b - a).days + 1)]
+          # Trafiklab ber om högst 2-3 hämtningar samtidigt
+          g = [" ".join(l[i:i + 8]) for i in range(0, len(l), 8)]
+          open(os.environ["GITHUB_OUTPUT"], "a").write("grupper=" + json.dumps(g) + "\n")
+          P
+
+  hamta:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        dagar: ${{ fromJson(needs.plan.outputs.grupper) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data
+      - run: |
+          pip install -q gtfs-realtime-bindings
+          command -v 7z >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq p7zip-full)
+      - name: Hämta och spara dag för dag
+        env:
+          KODA_KEY: ${{ secrets.KODA_KEY }}
+          DAGAR: ${{ matrix.dagar }}
+        run: |
+          fel=0
+          for dag in $DAGAR; do
+            python3 skript/hamta.py data/dagar "$dag" || fel=1
+            bash skript/spara.sh data "$dag" || fel=1
+          done
+          exit $fel
