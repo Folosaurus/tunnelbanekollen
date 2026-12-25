@@ -1,0 +1,246 @@
+[
+{
+"id": "14050002018455858",
+"fran": 1797634788,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1797495077,
+1798756200
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med våren 2027. ",
+"till": 1797721153
+},
+{
+"id": "14050002018695044",
+"fran": 1797634788,
+"linjer": [
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797530123,
+1798151400
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan Gröna och Röda linjens plattformar och biljetthallen vid entrén mot Centralstationen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797660709
+},
+{
+"id": "14050002016295255",
+"fran": 1797654335,
+"linjer": [
+"14"
+],
+"stopp": [
+"1011000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797654300,
+1798328100
+]
+],
+"rubrik": "Ombord B2 SLU bussterminal",
+"text": "Bussar mot Nacka och Värmdö avgår från Slussens nya bussterminal",
+"till": 1797721153
+},
+{
+"id": "14050002019211805",
+"fran": 1797667060,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797667027,
+1798324200
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan mellanplanet och Klarabergsgatan vid entrén mot Vasagatan, är avstängd på grund av tekniskt fel. \n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797670866
+},
+{
+"id": "14050002019238513",
+"fran": 1797678059,
+"linjer": [
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797678006,
+1798199972
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan Gröna och Röda linjens plattformar och biljetthallen vid entrén mot Centralstationen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797688497
+},
+{
+"id": "14050002019309495",
+"fran": 1797699454,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [
+"3161000"
+],
+"orsak": 11,
+"effekt": 8,
+"giltig": [
+[
+1797699042,
+1797702600
+]
+],
+"rubrik": "Tågen stannar inte vid Stadshagen",
+"text": "Tunnelbanans blå linje 10 och 11 stannar inte vid Stadshagen efter beslut av polisen. Hänvisning till närliggande stationer och alternativa resvägar.\n\nI övrigt kan förseningar och inställda avgångar förekomma.\n\nPrognos saknas.\n",
+"till": 1797700429
+},
+{
+"id": "14050002019313446",
+"fran": 1797700298,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1797699920,
+1797703357
+]
+],
+"rubrik": "Stopp mellan Västra skogen och Fridhemsplan",
+"text": "Stopp mellan Västra skogen  och Fridhemsplan i båda riktningarna för tunnelbanans blå linje 10 och 11 på grund av trafikhändelse. I övrigt kan förseningar och inställda avgångar förekomma.\n\nHänvisning till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\nTrafiken beräknas åter vara igång cirka kl. 18:10",
+"till": 1797700429
+},
+{
+"id": "14050002019315721",
+"fran": 1797700500,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1797700339,
+1797703320
+]
+],
+"rubrik": "Stopp mellan Västra skogen och Fridhemsplan",
+"text": "Stopp mellan Västra skogen  och Fridhemsplan i båda riktningarna för tunnelbanans blå linje 10 och 11 på grund av trafikhändelse. I övrigt kan förseningar och inställda avgångar förekomma.\n\nHänvisning till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\nTrafiken beräknas åter vara igång cirka kl. 18:20",
+"till": 1797701325
+},
+{
+"id": "14050002019317795",
+"fran": 1797701325,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [
+"3161000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1797700958,
+1797704499
+]
+],
+"rubrik": "Oregelbunden trafik och inställda avgångar",
+"text": "Oregelbunden trafik och inställda avgångar för tunnelbanans blå linje 10 och 11 på grund av trafikhändelse.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1797701465
+},
+{
+"id": "14050002019319877",
+"fran": 1797701540,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1797701479,
+1797704460
+]
+],
+"rubrik": "Oregelbunden trafik och inställda avgångar",
+"text": "Oregelbunden trafik och inställda avgångar för tunnelbanans blå linje 10 och 11 på grund av trafikhändelse.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1797702186
+},
+{
+"id": "14050002019322576",
+"fran": 1797702249,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1797702211,
+1797704460
+]
+],
+"rubrik": "Oregelbunden trafik och inställda avgångar",
+"text": "Oregelbunden trafik och inställda avgångar för tunnelbanans blå linje 10 och 11 på grund av en tidiagare trafikhändelse.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1797703951
+}
+]
