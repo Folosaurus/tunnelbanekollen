@@ -1,0 +1,200 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1792274385,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1792360767
+},
+{
+"id": "14050001990913774",
+"fran": 1792274385,
+"linjer": [
+"11"
+],
+"stopp": [
+"3231000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1791734365,
+1792359000
+]
+],
+"rubrik": "Avstängd hiss vid Hallonbergen",
+"text": "Hallonbergen: Hissen mellan plattformen för tåg mot Akalla och mellanplanet är avstängd pga tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer eller hissen vid den andra plattformen vid Hallonbergen, som nås genom tågbyte.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792324477
+},
+{
+"id": "14050001991751497",
+"fran": 1792274385,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2521000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1791894240,
+1792531800
+]
+],
+"rubrik": "Avstängd hiss vid Zinkensdamm",
+"text": "En av hissarna vid Zinkensdamm är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792319585
+},
+{
+"id": "14050001991761700",
+"fran": 1792274385,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2601000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1791895604,
+1792366200
+]
+],
+"rubrik": "Pågående Sölves asvt. RP",
+"text": "Liljeholmen: Utgången samt hissen mot Trekanten är avstängd pga arbeten med tunnelbanans nya gula linje. Läs mer på sl.se under trafikläget.",
+"till": 1792360767
+},
+{
+"id": "14050001993076533",
+"fran": 1792274385,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1131000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792146916,
+1792755240
+]
+],
+"rubrik": "Avstängd hiss vid Odenplan",
+"text": "Hissen vid Odenplan, mellan plattformen och biljetthallen vid entrén mot Odenplan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Västmannagatan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22. ",
+"till": 1792360767
+},
+{
+"id": "14050001993492246",
+"fran": 1792274385,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1201000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792236141,
+1792791000
+]
+],
+"rubrik": "Stn.medd. Avstängd hiss Alvik",
+"text": "Alvik: En av hissarna mot Tranebergsvägen är avstängd. Hänvisning till den andra entrén.",
+"till": 1792360767
+},
+{
+"id": "14050001993649228",
+"fran": 1792274385,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2601000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792265712,
+1792366200
+]
+],
+"rubrik": "Utgången vid Liljeholmen mot Trekanten är avstängd",
+"text": "Utgången samt hissen vid Liljeholmen mot Trekanten är avstängd sedan måndag den 12 oktober på grund av arbeten med tunnelbanans nya gula linje. Även utomhustrappan från Liljeholmstorget mot Trekanten är avstängd. \n\nUtgången från tunnelbanan och utomhustrappan kommer att vara avstängda under hela arbetets gång. För passage mot Trekanten hänvisar vi till utgången mot Nybohovshissen alternativt utgången mot Tvärbanan. \n\nLäs mer om den nya gula linjen på nyatunnelbanan.se/gul-linje.",
+"till": 1792360767
+},
+{
+"id": "14050001993821692",
+"fran": 1792319641,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2521000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792319623,
+1792791000
+]
+],
+"rubrik": "Avstängd hiss vid Zinkensdamm",
+"text": "En av hissarna vid Zinkensdamm är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nHissen beräknas åter vara i drift fredag den 23 oktober. \n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792360767
+},
+{
+"id": "14050001993837941",
+"fran": 1792324535,
+"linjer": [
+"11"
+],
+"stopp": [
+"3231000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792324502,
+1792967400
+]
+],
+"rubrik": "Avstängd hiss vid Hallonbergen",
+"text": "Hallonbergen: Hissen mellan plattformen för tåg mot Akalla och mellanplanet är avstängd pga tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer eller hissen vid den andra plattformen vid Hallonbergen, som nås genom tågbyte.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792360767
+}
+]
