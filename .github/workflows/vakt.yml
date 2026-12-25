@@ -1,8 +1,9 @@
 name: Bevaka tågen
 
+# Godkänt av Olof 25 december 2026: jobbet startar om sig självt, eftersom GitHubs schema inte startar i det här projektet.
+# Det går i fem och en halv timme, tittar var femte minut och startar sedan nästa.
+# Stäng av: Actions, Bevaka tågen, Disable workflow.
 on:
-  schedule:
-    - cron: "3-58/5 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -10,15 +11,16 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: vakt
-  cancel-in-progress: true   # nästa körning tar över, den gamla fyller bara ut om nästa dröjer
+  cancel-in-progress: true
 
 jobs:
   titta:
     runs-on: ubuntu-latest
-    timeout-minutes: 16
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
         with:
@@ -27,20 +29,41 @@ jobs:
             app/bas.json.gz
           sparse-checkout-cone-mode: false
       - run: pip install -q gtfs-realtime-bindings
-      - name: Titta och spara
+      - name: Titta var femte minut
         env:
           REALTIME_KEY: ${{ secrets.REALTIME_KEY }}
+          TOKEN: ${{ github.token }}
           URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}
+          API: https://api.github.com/repos/${{ github.repository }}/actions/workflows
         run: |
           mkdir lage && cd lage
           git init -q -b vakt
-          git fetch -q --depth 1 "$URL" vakt && git show FETCH_HEAD:nu.json > nu.json || rm -f nu.json
           git config user.name "tunnelbanekollen"
           git config user.email "actions@users.noreply.github.com"
-          for i in 1 2; do
-            [ $i = 2 ] && sleep 285
-            python3 ../skript/vakt.py nu.json
-            git add nu.json
-            git commit -q --amend -m "Läge" 2>/dev/null || git commit -qm "Läge"
-            git push -qf "$URL" vakt
+          if git fetch -q --depth 1 "$URL" vakt; then
+            git show FETCH_HEAD:nu.json > nu.json || rm -f nu.json
+            git show FETCH_HEAD:natt.txt > natt.txt 2>/dev/null || rm -f natt.txt
+          fi
+          slut=$(( $(date +%s) + 19800 ))
+          while [ "$(date +%s)" -lt $slut ]; do
+            python3 ../skript/vakt.py nu.json || echo "Det gick inte den här gången, nytt försök om fem minuter"
+            # nattens uppdatering: efter 03.23 och ett nytt försök efter 09.41 (UTC)
+            hm=$(date -u +%H%M); pass=""
+            [ "$hm" \> "0322" ] && pass="$(date -u +%F)a"
+            [ "$hm" \> "0940" ] && pass="$(date -u +%F)b"
+            if [ -n "$pass" ] && [ "$(cat natt.txt 2>/dev/null)" != "$pass" ]; then
+              if curl -sf -X POST -H "Authorization: Bearer $TOKEN" -d '{"ref":"main"}' "$API/natt.yml/dispatches"; then
+                echo "$pass" > natt.txt; echo "Startade uppdateringen $pass"
+              fi
+            fi
+            git add -A
+            git commit -q --amend -m "Läge" 2>/dev/null || git commit -qm "Läge" || true
+            git push -qf "$URL" vakt || true
+            sleep $(( 300 - $(date +%s) % 300 ))
           done
+  nasta:
+    needs: titta
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl -sf --retry 5 --retry-all-errors -X POST -H "Authorization: Bearer ${{ github.token }}" -d '{"ref":"main"}' "https://api.github.com/repos/${{ github.repository }}/actions/workflows/vakt.yml/dispatches"
