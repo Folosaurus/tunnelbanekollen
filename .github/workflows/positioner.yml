@@ -1,4 +1,4 @@
-name: Testa fordonspositioner
+name: Hämta positioner
 
 on:
   push:
@@ -15,7 +15,12 @@ concurrency:
 jobs:
   hamta:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        del: [0, 1]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
@@ -30,9 +35,9 @@ jobs:
           KODA_KEY: ${{ secrets.KODA_KEY }}
         run: |
           fel=0
-          for dag in $(grep -Eo '^[0-9]{4}-[0-9]{2}-[0-9]{2}' positioner.txt); do
+          for dag in $(grep -Eo '^[0-9]{4}-[0-9]{2}-[0-9]{2}' positioner.txt | awk 'NR%2==${{ matrix.del }}'); do
             echo "$dag"
-            python3 skript/positioner.py data/positioner "$dag" || fel=1
-            bash skript/spara.sh data "positioner $dag" || fel=1
+            python3 skript/positioner.py data/perioder "$dag" || fel=1
+            bash skript/spara.sh data "perioder $dag" || fel=1
           done
           exit $fel

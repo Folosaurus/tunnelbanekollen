@@ -1,17 +1,20 @@
-"""Hämtar alla tunnelbanetågs positioner för en dag ur KoDa, även tåg som rapporterar utan tur.
+"""Hämtar tunnelbanetågens positioner för en dag ur KoDa, även tåg som rapporterar utan tur.
 
-En rad per ny rapport från tåget. Nyckeln läses från KODA_KEY och skrivs aldrig ut.
+Sparar bara sammanhängande sändningar: var och när varje tåg började och slutade sända. Nyckeln läses från KODA_KEY och skrivs aldrig ut.
 Användning: python positioner.py <utmapp> <datum>
 """
-import gzip, pathlib, subprocess, sys, tempfile
+import csv, gzip, pathlib, subprocess, sys, tempfile
 from google.transit import gtfs_realtime_pb2 as rt
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "app/analys"))
+import sido
 from hamta import FORDON, Fel, ladda, skriv
 
 def main():
     ut, datum = pathlib.Path(sys.argv[1]), sys.argv[2]
-    mal = ut / f"{datum}.alla.csv.gz"
+    mal = ut / f"{datum}.per.csv.gz"
     if mal.exists():
         return
+    ut.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as d:
         tmp = pathlib.Path(d)
         arkiv, mapp = tmp / "vp.7z", tmp / "vp"
@@ -53,7 +56,7 @@ def main():
                 rader.append((fid[-6:], v.timestamp or nu, tur, f"{la:.5f}", f"{lo:.5f}", f"{v.position.bearing:.0f}", nu))
         if not lasta:
             raise Fel("Inga läsbara filer i arkivet")
-        skriv(mal, ["omlopp", "tid", "tur", "lat", "lon", "riktning", "sedd"], sorted(rader))
+        skriv(mal, sido.FALT, sido.perioder(r[:5] for r in rader))
         print(f"  {lasta} lästa, {trasiga} trasiga, {len(tb)} tåg, {len(utan)} av dem någon gång utan tur, {len(rader)} rader", flush=True)
 
 
