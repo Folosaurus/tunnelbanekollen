@@ -1,0 +1,248 @@
+[
+{
+"id": "14050002011773783",
+"fran": 1797375595,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1796127529,
+1804717800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med våren 2027. ",
+"till": 1797461971
+},
+{
+"id": "14050002016894541",
+"fran": 1797375595,
+"linjer": [
+"18"
+],
+"stopp": [
+"1871000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797170658,
+1797779040
+]
+],
+"rubrik": "Avstängd hiss vid Farsta",
+"text": "Hissen vid Farsta är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797417074
+},
+{
+"id": "14050002017542566",
+"fran": 1797375595,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2531000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797334467,
+1797978600
+]
+],
+"rubrik": "Avstängd hiss vid Hornstull",
+"text": "Hissen vid Hornstull, mellan plattformen och biljetthallen vid entrén mot Hornstull och bussar, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Högalidsparken.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797446260
+},
+{
+"id": "14050002017877090",
+"fran": 1797375595,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2601000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797375189,
+1797978600
+]
+],
+"rubrik": "Nybohovshissen vid Liljeholmen avstängd",
+"text": "Nybohovshissen vid Liljeholmen är avstängd på grund av tekniskt fel. Taxibil ersätter mellan Nybohovsbacken och hållplats U, vid flygbussarna.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797400668
+},
+{
+"id": "14050002017940216",
+"fran": 1797401482,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2521000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797401444,
+1798065000
+]
+],
+"rubrik": "Avstängd hiss vid Zinkensdamm",
+"text": "En av hissarna vid Zinkensdamm är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797446260
+},
+{
+"id": "14050002017952020",
+"fran": 1797403567,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797403506,
+1798065000
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan mellanplanet och Klarabergsgatan vid entrén mot Vasagatan, är avstängd på grund av tekniskt fel. \n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797412100
+},
+{
+"id": "14050002017972926",
+"fran": 1797411665,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2601000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1797406378,
+1797419400
+]
+],
+"rubrik": "Nybohovshissen vid Liljeholmen avstängd",
+"text": "Nybohovshissen vid Liljeholmen är avstängd i 2 timmar på grund av underhållsarbete. Taxibil kommer inte ersätta mellan Nybohovsbacken och hållplats U, Vi hänvisar till alternativa vägar.\n \nHissen beräknas vara åter i drift igen från ca. kl 12:00.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797417414
+},
+{
+"id": "14050002018112329",
+"fran": 1797432815,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797432746,
+1797436320
+]
+],
+"rubrik": "Enstaka förseningar och inställda avgångar",
+"text": "Enstaka förseningar och inställda avgångar kan förekomma för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare vagnfel.",
+"till": 1797435639
+},
+{
+"id": "14050002018138389",
+"fran": 1797435697,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797435654,
+1797440400
+]
+],
+"rubrik": "Enstaka förseningar och inställda avgångar",
+"text": "Enstaka förseningar och inställda avgångar kan förekomma för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare vagnfel.",
+"till": 1797440255
+},
+{
+"id": "14050002018146915",
+"fran": 1797436251,
+"linjer": [
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797436177,
+1798065000
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan Gröna och Röda linjens plattformar och biljetthallen vid entrén mot Centralstationen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797437212
+},
+{
+"id": "14050002018180697",
+"fran": 1797440321,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797439832,
+1797447600
+]
+],
+"rubrik": "Enstaka förseningar och inställda avgångar",
+"text": "Enstaka förseningar och inställda avgångar kan förekomma för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare vagnfel.",
+"till": 1797444711
+}
+]
