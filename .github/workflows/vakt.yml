@@ -1,0 +1,43 @@
+name: Bevaka tågen
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["skript/vakt.py", ".github/workflows/vakt.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vakt
+  cancel-in-progress: false
+
+jobs:
+  titta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            skript
+            app/bas.json.gz
+          sparse-checkout-cone-mode: false
+      - run: pip install -q gtfs-realtime-bindings
+      - name: Titta och spara
+        env:
+          REALTIME_KEY: ${{ secrets.REALTIME_KEY }}
+          URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}
+        run: |
+          mkdir lage && cd lage
+          git init -q -b vakt
+          git fetch -q --depth 1 "$URL" vakt && git show FETCH_HEAD:nu.json > nu.json || rm -f nu.json
+          python3 ../skript/vakt.py nu.json
+          git config user.name "tunnelbanekollen"
+          git config user.email "actions@users.noreply.github.com"
+          git add nu.json
+          git commit -qm "Läge"
+          git push -qf "$URL" vakt
