@@ -1,0 +1,124 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1793401192,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1793487587
+},
+{
+"id": "14050001997909790",
+"fran": 1793401192,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1231000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1793180708,
+1794868200
+]
+],
+"rubrik": "Avstängd hiss vid Brommaplan",
+"text": "Hissen vid Brommaplan är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nHissen beräknas åter vara i drift den 15 november.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793487587
+},
+{
+"id": "14050001998967074",
+"fran": 1793431829,
+"linjer": [
+"18"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793431800,
+1793465820
+]
+],
+"rubrik": "Extrainsatta avgångar till och från Skogskyrkogården",
+"text": "Extrainsatta avgångar den 31 oktober mellan Vällingby och Skogskyrkogården ca kl. 14:00-18:00 med anledning av Alla helgons dag.",
+"till": 1793448944
+},
+{
+"id": "14050001999146039",
+"fran": 1793446749,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793446712,
+1793451600
+]
+],
+"rubrik": "Trafikstörning på Röda linjen",
+"text": "En trafikstörning har nyss inträffat på tunnelbanans röda linje.\n\nOm du befinner dig på en station eller ombord på ett tåg: Var uppmärksam på högtalarutrop.\n\nVid behov kommer mer information att publiceras i SL-appen, på SL.se och de digitala skyltarna på station.",
+"till": 1793446939
+},
+{
+"id": "14050001999155766",
+"fran": 1793449008,
+"linjer": [
+"18"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793448976,
+1793465820
+]
+],
+"rubrik": "Extrainsatta avgångar till och från Skogskyrkogården",
+"text": "Extrainsatta avgångar den 31 oktober mellan Vällingby och Skogskyrkogården ca kl. 14:00-18:00 med anledning av Alla helgons dag. \nTidvis kan viss risk för trängsel förekomma vid Skogskyrkogården. Besökare till Skogskyrkogården hänvisas också till Sandsborg.",
+"till": 1793451554
+},
+{
+"id": "14050001999168415",
+"fran": 1793451619,
+"linjer": [
+"18"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793451566,
+1793465820
+]
+],
+"rubrik": "Extrainsatta avgångar till och från Skogskyrkogården",
+"text": "Extrainsatta avgångar den 31 oktober mellan Vällingby och Skogskyrkogården ca kl. 14:00-18:00 med anledning av Alla helgons dag. \n\nDet kan bli trångt vid station Skogskyrkogården. Besökare till kyrkogården rekommenderas att gå av vid Sandsborg (stationen före om du åker från stan), där går det smidigare att komma ut från stationen.",
+"till": 1793465807
+}
+]
