@@ -1,0 +1,35 @@
+name: Hämta störningsmeddelanden
+
+on:
+  push:
+    branches: [main]
+    paths: [larm.txt]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: larm
+  cancel-in-progress: false
+
+jobs:
+  hamta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data
+      - run: |
+          pip install -q gtfs-realtime-bindings
+          command -v 7z >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq p7zip-full)
+      - env:
+          KODA_KEY: ${{ secrets.KODA_KEY }}
+        run: |
+          for dag in $(grep -Eo '^[0-9]{4}-[0-9]{2}-[0-9]{2}' larm.txt); do
+            echo "$dag"
+            timeout 40m python3 skript/larm.py data/larm "$dag" || echo "$dag misslyckades"
+            bash skript/spara.sh data "larm $dag" || true
+          done
