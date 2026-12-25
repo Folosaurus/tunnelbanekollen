@@ -1,0 +1,512 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1792101608,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1792187978
+},
+{
+"id": "14050001989914136",
+"fran": 1792101608,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1791761400,
+1792366200
+]
+],
+"rubrik": "Utgången vid Liljeholmen mot Trekanten är avstängd",
+"text": "Utgången samt hissen vid Liljeholmen mot Trekanten är avstängd sedan måndag den 12 oktober på grund av arbeten med tunnelbanans nya gula linje. Även utomhustrappan från Liljeholmstorget mot Trekanten är avstängd. \n\nUtgången från tunnelbanan och utomhustrappan kommer att vara avstängda under hela arbetets gång. För passage mot Trekanten hänvisar vi till utgången mot Nybohovshissen alternativt utgången mot Tvärbanan. \n\nLäs mer om den nya gula linjen på nyatunnelbanan.se/gul-linje.",
+"till": 1792187978
+},
+{
+"id": "14050001990913774",
+"fran": 1792101608,
+"linjer": [
+"11"
+],
+"stopp": [
+"3231000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1791734365,
+1792359000
+]
+],
+"rubrik": "Avstängd hiss vid Hallonbergen",
+"text": "Hallonbergen: Hissen mellan plattformen för tåg mot Akalla och mellanplanet är avstängd pga tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer eller hissen vid den andra plattformen vid Hallonbergen, som nås genom tågbyte.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792187978
+},
+{
+"id": "14050001991751497",
+"fran": 1792101608,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2521000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1791894240,
+1792531800
+]
+],
+"rubrik": "Avstängd hiss vid Zinkensdamm",
+"text": "En av hissarna vid Zinkensdamm är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792187978
+},
+{
+"id": "14050001991761700",
+"fran": 1792101608,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2601000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1791895604,
+1792366200
+]
+],
+"rubrik": "Pågående Sölves asvt. RP",
+"text": "Liljeholmen: Utgången samt hissen mot Trekanten är avstängd pga arbeten med tunnelbanans nya gula linje. Läs mer på sl.se under trafikläget.",
+"till": 1792187978
+},
+{
+"id": "14050001992383656",
+"fran": 1792101608,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1301000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792003201,
+1792618200
+]
+],
+"rubrik": "Avstängd hiss vid Vällingby",
+"text": "Hissen vid Vällingby, mellan plattfomen för tåg mot Hässelby strand och entrén mot Lyckselevägen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Vällingbyplan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792150963
+},
+{
+"id": "14050001992581986",
+"fran": 1792101608,
+"linjer": [
+"18"
+],
+"stopp": [
+"1821000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792047813,
+1792704600
+]
+],
+"rubrik": "Avstängd hiss vid Sandsborg",
+"text": "Hissen vid Sandsborg är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792129386
+},
+{
+"id": "14050001992965227",
+"fran": 1792127901,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1201000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792127868,
+1792791000
+]
+],
+"rubrik": "Avstängd hiss vid Alvik",
+"text": "En av hissarna vid Alvik, entrén mot Tranebergsvägen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Alviks torg.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792187978
+},
+{
+"id": "14050001992996747",
+"fran": 1792131618,
+"linjer": [
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792131600,
+1792773000
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan Gröna och Röda linjens plattformar och biljetthallen vid entrén mot Centralstationen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792182530
+},
+{
+"id": "14050001993001917",
+"fran": 1792131978,
+"linjer": [
+"18"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792131906,
+1792135466
+]
+],
+"rubrik": "Enstaka förseningar och inställda avgångar",
+"text": "Enstaka förseningar och inställda avgångar kan förekomma för tunnelbanans gröna linje 18 på grund av tidigare tekniskt fel på banan och vagnfel.",
+"till": 1792133636
+},
+{
+"id": "14050001993013109",
+"fran": 1792133695,
+"linjer": [
+"18"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792133650,
+1792135466
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans gröna linje 18 på grund av tidigare tekniskt fel på banan.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1792135408
+},
+{
+"id": "14050001993041559",
+"fran": 1792138924,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1121000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792138891,
+1792791000
+]
+],
+"rubrik": "Avstängd hiss vid Rådmansgatan",
+"text": "En av hissarna vid Rådmansgatan, entrén mot Tegnérgatan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Handelshögskolan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792146011
+},
+{
+"id": "14050001993076533",
+"fran": 1792147000,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1131000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792146916,
+1792755240
+]
+],
+"rubrik": "Avstängd hiss vid Odenplan",
+"text": "Hissen vid Odenplan, mellan plattformen och biljetthallen vid entrén mot Odenplan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Västmannagatan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22. ",
+"till": 1792187978
+},
+{
+"id": "14050001993201070",
+"fran": 1792164691,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792164635,
+1792168218
+]
+],
+"rubrik": "Förseningar för tunnelbanans röda linje 13 och 14",
+"text": "Förseningar upp till 8 minuter för tunnelbanans röda linje 13 och 14 på grund av trafikhändelse. Inställda avgångar förekommer.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1792165746
+},
+{
+"id": "14050001993212220",
+"fran": 1792165808,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792165601,
+1792168200
+]
+],
+"rubrik": "Förseningar och enstaka inställda avgångar för tunnelbanans röda linje 13 och 14",
+"text": "Förseningar på som mest 9 minuter för tunnelbanans röda linje 13 och 14 på grund av trafikhändelse. Inställda avgångar förekommer.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1792167287
+},
+{
+"id": "14050001993222411",
+"fran": 1792166588,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792166314,
+1792173600
+]
+],
+"rubrik": "Förlängd restid, förseningar och inställda avgångar p g a tekniskt fel på banan",
+"text": "Förlängda restider för tunnelbanans gröna linje 17, 18 och 19 samt tågbyten vid Odenplan och Fridhemsplan på grund av tekniskt fel på banan vid S:t Eriksplan.  I övrigt kan förseningar och inställda avgångar förekomma. ",
+"till": 1792166726
+},
+{
+"id": "14050001993233126",
+"fran": 1792166790,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792166727,
+1792173600
+]
+],
+"rubrik": "Oregelbunden trafik och inställda avgångar",
+"text": "Oregelbunden trafik i alla riktningar och inställda avgångar för tunnelbanans gröna linje 17, 18 och 19 efter tidigare tekniskt fel på banan.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1792167219
+},
+{
+"id": "14050001993242269",
+"fran": 1792167287,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792167200,
+1792173600
+]
+],
+"rubrik": "Oregelbunden trafik och förseningar ",
+"text": "Oregelbunden trafik i alla riktningar och märkbara förseningar för tunnelbanans gröna linje 17, 18 och 19 efter tidigare tekniskt fel på banan.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1792167355
+},
+{
+"id": "14050001993247361",
+"fran": 1792167355,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792167307,
+1792168200
+]
+],
+"rubrik": "Förseningar och enstaka inställda avgångar för tunnelbanans röda linje 13 och 14",
+"text": "Förseningar på som mest 6 minuter för tunnelbanans röda linje 13 och 14 på grund av trafikhändelse. Inställda avgångar förekommer.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1792167560
+},
+{
+"id": "14050001993249352",
+"fran": 1792167420,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792167408,
+1792173600
+]
+],
+"rubrik": "Oregelbunden trafik och förseningar på hela Gröna linjen",
+"text": "Oregelbunden trafik i alla riktningar och märkbara förseningar för tunnelbanans gröna linje 17, 18 och 19 efter tidigare tekniskt fel på banan.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1792169707
+},
+{
+"id": "14050001993254097",
+"fran": 1792167628,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1792167609,
+1792168206
+]
+],
+"rubrik": "Enstaka förseningar för tunnelbanans röda linje 13 och 14",
+"text": "Enstaka förseningar på som mest 6 minuter för tunnelbanans röda linje 13 och 14 på grund av trafikhändelse.",
+"till": 1792167942
+},
+{
+"id": "14050001993270824",
+"fran": 1792169771,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792169583,
+1792173600
+]
+],
+"rubrik": "Oregelbunden trafik och förseningar på hela Gröna linjen",
+"text": "Oregelbunden trafik och förseningar för tunnelbanans gröna linje 17, 18 och 19 efter tidigare tekniskt fel på banan.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1792171244
+},
+{
+"id": "14050001993286595",
+"fran": 1792171314,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792171288,
+1792174500
+]
+],
+"rubrik": "Förseningar efter tidigare tekniskt fel",
+"text": "Förseningar för tunnelbanans gröna linje 17, 18 och 19 efter tidigare tekniskt fel på banan.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1792172647
+},
+{
+"id": "14050001993294525",
+"fran": 1792172716,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792172680,
+1792175400
+]
+],
+"rubrik": "Förseningar efter tidigare tekniskt fel",
+"text": "Förseningar för tunnelbanans gröna linje 17, 18 och 19 efter tidigare tekniskt fel på banan.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1792175019
+}
+]
