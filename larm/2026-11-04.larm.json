@@ -1,0 +1,308 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1793746800,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1793833161
+},
+{
+"id": "14050001997909790",
+"fran": 1793746800,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1231000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1793180708,
+1794868200
+]
+],
+"rubrik": "Avstängd hiss vid Brommaplan",
+"text": "Hissen vid Brommaplan är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nHissen beräknas åter vara i drift den 15 november.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793833161
+},
+{
+"id": "14050001999235496",
+"fran": 1793746913,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1131000",
+"1151000",
+"1171000",
+"1241000",
+"1301000",
+"1551000",
+"1601000",
+"1951000",
+"2101000",
+"2241000",
+"2511000",
+"2601000",
+"2821000",
+"2851000",
+"3211000",
+"3251000",
+"3431000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793660460,
+1794787200
+]
+],
+"rubrik": "Trygghetssutrop ombord B1 kväll vardag",
+"text": "Om du känner dig otrygg eller ser någon som behöver hjälp, chatta med vår trygghetscentral i SL-appen eller ring 020-120 25 25. Med oss reser du aldrig ensam.",
+"till": 1793750354
+},
+{
+"id": "14050001999245858",
+"fran": 1793775608,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1011000",
+"1151000",
+"2211000",
+"2521000",
+"2651000",
+"2751000",
+"3221000",
+"3421000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793602800,
+1794733200
+]
+],
+"rubrik": "C30-namngivning ombord 08-10",
+"text": "Nu kan du nominera nya namn på tunnelbanevagnar. Gå in på sl.se/nominera.",
+"till": 1793782768
+},
+{
+"id": "14050001999249334",
+"fran": 1793790064,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1011000",
+"1151000",
+"2211000",
+"2521000",
+"2651000",
+"2751000",
+"3221000",
+"3421000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793617200,
+1794747600
+]
+],
+"rubrik": "C30-namngivning ombord 12-14",
+"text": "Nu kan du nominera nya namn på tunnelbanevagnar. Gå in på sl.se/nominera.",
+"till": 1793797194
+},
+{
+"id": "14050002000660257",
+"fran": 1793800455,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793800101,
+1793804400
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans röda linje 13 och 14 på grund av tidigare vagnfel.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1793800922
+},
+{
+"id": "14050001999229600",
+"fran": 1793800857,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1131000",
+"1151000",
+"1171000",
+"1241000",
+"1301000",
+"1551000",
+"1601000",
+"1951000",
+"2101000",
+"2241000",
+"2511000",
+"2601000",
+"2821000",
+"2851000",
+"3211000",
+"3251000",
+"3431000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793628000,
+1794783300
+]
+],
+"rubrik": "Trygghetsutrop ombord. Dagtid varje dag",
+"text": "Om du känner dig otrygg eller ser någon som behöver hjälp, chatta med vår trygghetscentral i SL-appen eller ring 020-120 25 25. Med oss reser du aldrig ensam.",
+"till": 1793832851
+},
+{
+"id": "14050002000666282",
+"fran": 1793800989,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793800954,
+1793804400
+]
+],
+"rubrik": "Enstaka förseningar och enstaka inställda avgångar",
+"text": "Enstaka förseningar och enstaka inställda avgångar för tunnelbanans röda linje 13 och 14 på grund av tidigare vagnfel samt ordningsproblem.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1793801257
+},
+{
+"id": "14050001999251078",
+"fran": 1793804452,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1011000",
+"1151000",
+"2211000",
+"2521000",
+"2651000",
+"2751000",
+"3221000",
+"3421000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793631600,
+1794762000
+]
+],
+"rubrik": "C30-namngivning ombord 16-18",
+"text": "Nu kan du nominera nya namn på tunnelbanevagnar. Gå in på sl.se/nominera.",
+"till": 1793811573
+},
+{
+"id": "14050001999254345",
+"fran": 1793818809,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"18",
+"19"
+],
+"stopp": [
+"1011000",
+"1151000",
+"2211000",
+"2521000",
+"2651000",
+"2751000",
+"3221000",
+"3421000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793646000,
+1794776400
+]
+],
+"rubrik": "C30-namngivning ombord 20-22",
+"text": "Nu kan du nominera nya namn på tunnelbanevagnar. Gå in på sl.se/nominera.",
+"till": 1793825959
+}
+]
