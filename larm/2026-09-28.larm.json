@@ -1,0 +1,131 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1790546395,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1790632743
+},
+{
+"id": "14050001982647039",
+"fran": 1790546395,
+"linjer": [
+"13"
+],
+"stopp": [
+"2771000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1789729072,
+1792272600
+]
+],
+"rubrik": "Avstängd hiss vid Hallunda",
+"text": "Hissen vid Hallunda, mot Eriksberg, är avstängd på grund av tekniskt fel. Resenärer hänvisas till hissen mot Eriksberg vid Norsborg. \n\nHissen beräknas åter vara i drift den 16 oktober.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1790632743
+},
+{
+"id": "14050001985157121",
+"fran": 1790546395,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [
+"3161000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790343197,
+1790976600
+]
+],
+"rubrik": "Avstängd hiss vid Stadshagen",
+"text": "En av hissarna vid Stadshagen, entrén mot Mariedalsvägen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot S:t Görans sjukhus.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1790617171
+},
+{
+"id": "14050001986170382",
+"fran": 1790598969,
+"linjer": [
+"13"
+],
+"stopp": [],
+"orsak": 12,
+"effekt": 8,
+"giltig": [
+[
+1790598939,
+1790602465
+]
+],
+"rubrik": "Reducerad trafik och tågbyte",
+"text": "Reducerad trafik för tunnelbanans röda linje 13 mellan Sätra och Axelsberg  på grund av sjukdomsfall. Det kan bli trångt ombord på tågen. I övrigt kan förseningar och inställda avgångar förekomma. \n\nSamtliga resenärer behöver byta tåg vid Sätra och Axelsberg.\n\nTåg kan avgå från annat spår än ordinarie, uppmärksamma utrop från förare angående tågets destination.\n\nPrognos för när trafiken åter kan bedrivas med normal kapacitet saknas.",
+"till": 1790599084
+},
+{
+"id": "14050001986172564",
+"fran": 1790599200,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 12,
+"effekt": 8,
+"giltig": [
+[
+1790599167,
+1790602756
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans röda linje 13 och 14 på grund av tidigare sjukdomsfall.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1790601174
+},
+{
+"id": "14050001986298617",
+"fran": 1790617171,
+"linjer": [
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790617126,
+1791063000
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan biljetthallen vid entrén mot Sergels torg och plattformarna för tåg mot Hässelby strand, Norsborg och Fruängen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer eller Blå linjens hiss mot Sergels torg, som nås via Blå linjens plattform.\n \nHissen beräknas åter vara i drift fredag den 2 oktober.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1790632743
+}
+]
