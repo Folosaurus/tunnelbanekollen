@@ -1,0 +1,173 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1793487604,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1793573977
+},
+{
+"id": "14050001997909790",
+"fran": 1793487604,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1231000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1793180708,
+1794868200
+]
+],
+"rubrik": "Avstängd hiss vid Brommaplan",
+"text": "Hissen vid Brommaplan är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nHissen beräknas åter vara i drift den 15 november.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793573977
+},
+{
+"id": "14050001999410789",
+"fran": 1793521751,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 12,
+"effekt": 8,
+"giltig": [
+[
+1793521728,
+1793525321
+]
+],
+"rubrik": "Trafikstörning på Röda linjen",
+"text": "En trafikstörning har nyss inträffat på tunnelbanans röda linje.\n\nOm du befinner dig på en station eller ombord på ett tåg: Var uppmärksam på högtalarutrop.\n\nVid behov kommer mer information att publiceras i SL-appen, på SL.se och de digitala skyltarna på station.",
+"till": 1793522689
+},
+{
+"id": "14050001999443924",
+"fran": 1793533329,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [
+"3161000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793533262,
+1794141645
+]
+],
+"rubrik": "Avstängd hiss vid Stadshagen",
+"text": "En av hissarna vid Stadshagen, entrén mot Mariedalsvägen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot S:t Görans sjukhus.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793536817
+},
+{
+"id": "14050001999482475",
+"fran": 1793543146,
+"linjer": [
+"13"
+],
+"stopp": [
+"2641000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793543134,
+1794177000
+]
+],
+"rubrik": "Avstängd hiss vid Mälarhöjden",
+"text": "Hissen vid Mälarhöjden är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793573977
+},
+{
+"id": "14050001999518330",
+"fran": 1793549717,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793549706,
+1793559600
+]
+],
+"rubrik": "Förseningar pga hala spår",
+"text": "Förseningar på hela Gröna linjen på grund av hala spår.\nRäkna med att din restid kan förlängas.",
+"till": 1793549981
+},
+{
+"id": "14050001999522129",
+"fran": 1793550049,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793550026,
+1793559600
+]
+],
+"rubrik": "Förseningar på grund av hala spår",
+"text": "Förseningar på hela Gröna linjen på grund av hala spår.\nRäkna med att din restid kan förlängas.",
+"till": 1793552696
+},
+{
+"id": "14050001999536459",
+"fran": 1793552753,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793552731,
+1793559600
+]
+],
+"rubrik": "Enstaka förseningar på grund av hala spår",
+"text": "Enstaka förseningar på grund av hala spår.\n",
+"till": 1793559551
+}
+]
