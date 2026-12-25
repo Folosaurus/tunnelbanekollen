@@ -101,6 +101,11 @@ def bygg(mapp, ut):
     import dag, stn
     J = dag.build(); bas["dag"] = dict(e=J["e"][:1], d={d: x for d, x in J["d"].items() if x["i"] == 0})
     bas["stn"] = stn.build(); print("dagar:", len(bas["stn"]["d"]), "till", bas["stn"]["d"][-1], "tidtabell från", bas["stn"]["t0"])
+    import sido
+    try:
+        bas["sido"] = sido.build(str(mapp.parent / "perioder")); print("sidospår:", len(bas["sido"]["e"]), "fall ur", len(bas["sido"]["d"]), "dygn med positioner")
+    except Exception as e:
+        print("Sidospåren kunde inte räknas:", type(e).__name__, str(e)[:200])
     assert len(bas["stn"]["d"]) >= 85 and len(bas["stn"]["s"]) >= 20, "För lite data, sidan byts inte ut"
     h = (ROT / "app/skal.html").read_text(); assert h.count("/*DATA*/") == 1
     h = h.replace("/*DATA*/", json.dumps(bas, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))

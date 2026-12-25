@@ -37,6 +37,14 @@ jobs:
             timeout 80m python3 skript/hamta.py data/dagar "$dag" || echo "$dag blev inte klar, nytt försök nästa gång"
             bash skript/spara.sh data "$dag" || true
           done
+      - name: Hämta positioner som saknas
+        run: |
+          for i in 1 2 3 4; do
+            dag=$(date -d "-$i day" +%F)
+            [ -f "data/perioder/$dag.per.csv.gz" ] && continue
+            timeout 60m python3 skript/positioner.py data/perioder "$dag" || echo "$dag blev inte klar, nytt försök nästa gång"
+            bash skript/spara.sh data "perioder $dag" || true
+          done
       - name: Bygg sidan
         run: python3 skript/natt.py bygg data/dagar sida
       - name: Publicera
