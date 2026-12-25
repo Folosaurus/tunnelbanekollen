@@ -1,0 +1,446 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1793573996,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1793660336
+},
+{
+"id": "14050001997909790",
+"fran": 1793573996,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1231000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1793180708,
+1794868200
+]
+],
+"rubrik": "Avstängd hiss vid Brommaplan",
+"text": "Hissen vid Brommaplan är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nHissen beräknas åter vara i drift den 15 november.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793660336
+},
+{
+"id": "14050001999482475",
+"fran": 1793573996,
+"linjer": [
+"13"
+],
+"stopp": [
+"2641000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793543134,
+1794177000
+]
+],
+"rubrik": "Avstängd hiss vid Mälarhöjden",
+"text": "Hissen vid Mälarhöjden är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793611448
+},
+{
+"id": "14050001999689232",
+"fran": 1793598457,
+"linjer": [
+"14"
+],
+"stopp": [
+"2211000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793598419,
+1794263400
+]
+],
+"rubrik": "Avstängd hiss vid Stadion",
+"text": "En av hissarna vid Stadion, entrén mot Nybrogatan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Valhallavägen.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793618289
+},
+{
+"id": "14050001999245858",
+"fran": 1793602926,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1011000",
+"1151000",
+"2211000",
+"2521000",
+"2651000",
+"2751000",
+"3221000",
+"3421000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793602800,
+1794733200
+]
+],
+"rubrik": "C30-namngivning ombord 08-10",
+"text": "Nu kan du nominera nya namn på tunnelbanevagnar. Gå in på sl.se/nominera.",
+"till": 1793609967
+},
+{
+"id": "14050001999249334",
+"fran": 1793617206,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1011000",
+"1151000",
+"2211000",
+"2521000",
+"2651000",
+"2751000",
+"3221000",
+"3421000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793617200,
+1794747600
+]
+],
+"rubrik": "C30-namngivning ombord 12-14",
+"text": "Nu kan du nominera nya namn på tunnelbanevagnar. Gå in på sl.se/nominera.",
+"till": 1793624393
+},
+{
+"id": "14050001999229600",
+"fran": 1793628062,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1131000",
+"1151000",
+"1171000",
+"1241000",
+"1301000",
+"1551000",
+"1601000",
+"1951000",
+"2101000",
+"2241000",
+"2511000",
+"2601000",
+"2821000",
+"2851000",
+"3211000",
+"3251000",
+"3431000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793628000,
+1794783300
+]
+],
+"rubrik": "Trygghetsutrop ombord. Dagtid varje dag",
+"text": "Om du känner dig otrygg eller ser någon som behöver hjälp, chatta med vår trygghetscentral i SL-appen eller ring 020-120 25 25. Med oss reser du aldrig ensam.",
+"till": 1793660070
+},
+{
+"id": "14050001999251078",
+"fran": 1793631649,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1011000",
+"1151000",
+"2211000",
+"2521000",
+"2651000",
+"2751000",
+"3221000",
+"3421000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793631600,
+1794762000
+]
+],
+"rubrik": "C30-namngivning ombord 16-18",
+"text": "Nu kan du nominera nya namn på tunnelbanevagnar. Gå in på sl.se/nominera.",
+"till": 1793638767
+},
+{
+"id": "14050001999922679",
+"fran": 1793635445,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1011000",
+"1021000",
+"1051000",
+"1511000",
+"1521000",
+"1551000",
+"1601000",
+"1611000",
+"1621000",
+"1631000",
+"1641000",
+"1651000",
+"1661000",
+"1701000",
+"1711000",
+"1721000",
+"1811000",
+"1821000",
+"1831000",
+"1841000",
+"1851000",
+"1861000",
+"1871000",
+"1881000",
+"1911000",
+"1921000",
+"1931000",
+"1941000",
+"1951000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793635428,
+1793639022
+]
+],
+"rubrik": "Enstaka förseningar och inställda avgångar",
+"text": "Enstaka förseningar och inställda avgångar kan förekomma för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare trafikhändelse.",
+"till": 1793637534
+},
+{
+"id": "14050001999943362",
+"fran": 1793637597,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793637571,
+1793639700
+]
+],
+"rubrik": "Enstaka förseningar och inställda avgångar",
+"text": "Enstaka förseningar och inställda avgångar kan förekomma för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare trafikhändelse.",
+"till": 1793639698
+},
+{
+"id": "14050001999971338",
+"fran": 1793641044,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793640892,
+1793644455
+]
+],
+"rubrik": "Stopp vid Rådmansgatan",
+"text": "Stopp vid Rådmansgatan för tunnelbanans gröna linje 17, 18 och 19 på grund av vagnfel.\n\nI övrigt kan förseningar och inställda avgångar förekomma.\n\n",
+"till": 1793641160
+},
+{
+"id": "14050001999974534",
+"fran": 1793641215,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1651000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793641206,
+1793644796
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare vagnfel.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1793641473
+},
+{
+"id": "14050001999978433",
+"fran": 1793641473,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793641463,
+1793645058
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare vagnfel.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1793644376
+},
+{
+"id": "14050001999995341",
+"fran": 1793644434,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793644196,
+1793647800
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare vagnfel.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1793644434
+},
+{
+"id": "14050001999997723",
+"fran": 1793644492,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793644394,
+1793647800
+]
+],
+"rubrik": "Enstaka förseningar och inställda avgångar",
+"text": "Enstaka förseningar och inställda avgångar kan förekomma för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare vagnfel.",
+"till": 1793645294
+},
+{
+"id": "14050001999254345",
+"fran": 1793646029,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"18",
+"19"
+],
+"stopp": [
+"1011000",
+"1151000",
+"2211000",
+"2521000",
+"2651000",
+"2751000",
+"3221000",
+"3421000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793646000,
+1794776400
+]
+],
+"rubrik": "C30-namngivning ombord 20-22",
+"text": "Nu kan du nominera nya namn på tunnelbanevagnar. Gå in på sl.se/nominera.",
+"till": 1793653169
+}
+]
