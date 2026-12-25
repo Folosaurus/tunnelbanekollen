@@ -1,0 +1,263 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1793314793,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1793401147
+},
+{
+"id": "14050001997909790",
+"fran": 1793314793,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1231000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1793180708,
+1794868200
+]
+],
+"rubrik": "Avstängd hiss vid Brommaplan",
+"text": "Hissen vid Brommaplan är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nHissen beräknas åter vara i drift den 15 november.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793401147
+},
+{
+"id": "14050001998466101",
+"fran": 1793314793,
+"linjer": [
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793290199,
+1793917800
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan Gröna och Röda linjens plattformar och biljetthallen vid entrén mot Centralstationen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793340634
+},
+{
+"id": "14050001998484558",
+"fran": 1793314793,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1141000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793291841,
+1793900160
+]
+],
+"rubrik": "Avstängd hiss vid S:t Eriksplan",
+"text": "En av hissarna vid S:t Eriksplan, entrén mot Torsgatan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot S:t Eriksplan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793368812
+},
+{
+"id": "14050001998538144",
+"fran": 1793314793,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [
+"3201000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793301059,
+1793917800
+]
+],
+"rubrik": "Avstängda hissar vid Västra skogen",
+"text": "Flera hissar vid Västra skogen är avstängda på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissarna åter kan vara i drift.\n\nHissarna omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793367507
+},
+{
+"id": "14050001998653784",
+"fran": 1793332621,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1793332570,
+1793335966
+]
+],
+"rubrik": "Stopp mellan Stora mossen och Kristineberg",
+"text": "Stopp mellan Stora mossen och Kristineberg i båda riktningarna för tunnelbanans gröna linje 17, 18 och 19 på grund av underhållsarbete. I övrigt kan förseningar och inställda avgångar förekomma.\n\n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\nTrafiken beräknas åter vara igång cirka kl. 05:00",
+"till": 1793332676
+},
+{
+"id": "14050001998696843",
+"fran": 1793341810,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793341739,
+1793345331
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare vagnfel.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1793342274
+},
+{
+"id": "14050001998701910",
+"fran": 1793342340,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793342300,
+1793345331
+]
+],
+"rubrik": "Enstaka förseningar och inställda avgångar",
+"text": "Enstaka förseningar och inställda avgångar kan förekomma för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare vagnfel.",
+"till": 1793342340
+},
+{
+"id": "14050001998703552",
+"fran": 1793342403,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793342357,
+1793345331
+]
+],
+"rubrik": "Enstaka förseningar och inställda avgångar",
+"text": "Enstaka förseningar och inställda avgångar kan förekomma för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare vagnfel.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1793344842
+},
+{
+"id": "14050001998750722",
+"fran": 1793350240,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 6,
+"effekt": 8,
+"giltig": [
+[
+1793350190,
+1793353778
+]
+],
+"rubrik": "Oregelbunden trafik och inställda avgångar",
+"text": "Oregelbunden trafik och inställda avgångar för tunnelbanans röda linje 13 och 14 på grund av olyckshändelse.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1793352074
+},
+{
+"id": "14050001998763865",
+"fran": 1793352139,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 6,
+"effekt": 8,
+"giltig": [
+[
+1793352104,
+1793356200
+]
+],
+"rubrik": "Oregelbunden trafik och inställda avgångar",
+"text": "Oregelbunden trafik och inställda avgångar för tunnelbanans röda linje 13 och 14 på grund av olyckshändelse.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1793352876
+},
+{
+"id": "14050001998961108",
+"fran": 1793382848,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793382544,
+1793990933
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan Gröna och Röda linjens plattformar och biljetthallen vid entrén mot Centralstationen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793386082
+}
+]
