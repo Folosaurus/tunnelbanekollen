@@ -1,0 +1,312 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1794610800,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1794697168
+},
+{
+"id": "14050002001108915",
+"fran": 1794610800,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2601000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793875454,
+1795998600
+]
+],
+"rubrik": "Utgången vid Liljeholmen mot Trekanten är avstängd",
+"text": "Utgången samt hissen vid Liljeholmen mot Trekanten är avstängd sedan måndag den 12 oktober på grund av arbeten med tunnelbanans nya gula linje. Även utomhustrappan från Liljeholmstorget mot Trekanten är avstängd. \n\nUtgången från tunnelbanan och utomhustrappan kommer att vara avstängda under hela arbetets gång. För passage mot Trekanten hänvisar vi till utgången mot Nybohovshissen alternativt utgången mot Tvärbanan. \n\nLäs mer om den nya gula linjen på nyatunnelbanan.se/gul-linje.",
+"till": 1794697168
+},
+{
+"id": "14050002001110448",
+"fran": 1794610800,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2601000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793875562,
+1795998600
+]
+],
+"rubrik": "Pågående Sölves asvt. RP",
+"text": "Liljeholmen: Utgången samt hissen mot Trekanten är avstängd pga arbeten med tunnelbanans nya gula linje. Läs mer på sl.se under trafikläget.",
+"till": 1794697168
+},
+{
+"id": "14050002001117079",
+"fran": 1794610800,
+"linjer": [
+"13"
+],
+"stopp": [
+"2781000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793876872,
+1794781800
+]
+],
+"rubrik": "Avstängd hiss vid Norsborg",
+"text": "Hissen vid Norsborg, mot Eriksberg, avstängd på grund av tekniskt fel. Resenärer hänvisas till hissen mot Eriksberg vid Hallunda. \n\nHissen beräknas åter vara i drift den 15 november.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1794697168
+},
+{
+"id": "14050002002649076",
+"fran": 1794610800,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1231000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1794224864,
+1795127400
+]
+],
+"rubrik": "Avstängd hiss vid Brommaplan",
+"text": "Hissen vid Brommaplan är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1794697168
+},
+{
+"id": "14050002002680815",
+"fran": 1794610800,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1301000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794231279,
+1794852000
+]
+],
+"rubrik": "Avstängd hiss vid Vällingby",
+"text": "Hissen vid Vällingby, mellan plattfomen för tåg mot Skarpnäck, Farsta strand och Hagsätra och entrén mot Vällingbyplan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Lyckselevägen.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1794697168
+},
+{
+"id": "14050002003990163",
+"fran": 1794610800,
+"linjer": [
+"14"
+],
+"stopp": [
+"2241000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794480628,
+1795127400
+]
+],
+"rubrik": "Avstängd hiss vid Bergshamra",
+"text": "Hissen vid Bergshamra, mellan biljetthallen och gatuplan vid entrén mot Bergshamra centrum, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Södra Bergshamra.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1794697168
+},
+{
+"id": "14050001999228025",
+"fran": 1794610873,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1131000",
+"1151000",
+"1171000",
+"1241000",
+"1301000",
+"1551000",
+"1601000",
+"1951000",
+"2101000",
+"2241000",
+"2511000",
+"2601000",
+"2821000",
+"2851000",
+"3211000",
+"3251000",
+"3431000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1794006060,
+1794718800
+]
+],
+"rubrik": "Trygghetsutrop ombord helgnatt",
+"text": "Om du känner dig otrygg eller ser någon som behöver hjälp, chatta med vår trygghetscentral i SL-appen eller ring 020-120 25 25. Med oss reser du aldrig ensam",
+"till": 1794632355
+},
+{
+"id": "14050002004789359",
+"fran": 1794641729,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2521000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794641688,
+1795300200
+]
+],
+"rubrik": "Avstängd hiss vid Zinkensdamm",
+"text": "En av hissarna vid Zinkensdamm är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1794697168
+},
+{
+"id": "14050002004886952",
+"fran": 1794662973,
+"linjer": [
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794662908,
+1795271220
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan Gröna och Röda linjens plattformar och biljetthallen vid entrén mot Centralstationen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1794664895
+},
+{
+"id": "14050001999229600",
+"fran": 1794664822,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1131000",
+"1151000",
+"1171000",
+"1241000",
+"1301000",
+"1551000",
+"1601000",
+"1951000",
+"2101000",
+"2241000",
+"2511000",
+"2601000",
+"2821000",
+"2851000",
+"3211000",
+"3251000",
+"3431000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793628000,
+1794783300
+]
+],
+"rubrik": "Trygghetsutrop ombord. Dagtid varje dag",
+"text": "Om du känner dig otrygg eller ser någon som behöver hjälp, chatta med vår trygghetscentral i SL-appen eller ring 020-120 25 25. Med oss reser du aldrig ensam.",
+"till": 1794696854
+},
+{
+"id": "14050002004930244",
+"fran": 1794671243,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1241000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794671173,
+1795197600
+]
+],
+"rubrik": "Avstängd hiss vid Åkeshov",
+"text": "Åkeshov: Hissen mellan biljetthallen och plattformen för tåg mot Skarpnäck, Farsta strand och Hagsätra är avstängd pga tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer eller hissen vid den andra plattformen vid Åkeshov, som nås genom tågbyte.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1794697168
+}
+]
