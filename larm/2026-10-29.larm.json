@@ -1,0 +1,447 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1793228399,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1793314744
+},
+{
+"id": "14050001996376180",
+"fran": 1793228399,
+"linjer": [
+"13"
+],
+"stopp": [
+"2771000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792847678,
+1793459663
+]
+],
+"rubrik": "Avstängd hiss vid Hallunda",
+"text": "Hissen vid Hallunda, mot Eriksberg, är avstängd på grund av tekniskt fel. Resenärer hänvisas till hissen mot Eriksberg vid Norsborg. \n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793259958
+},
+{
+"id": "14050001997518475",
+"fran": 1793228399,
+"linjer": [
+"11"
+],
+"stopp": [
+"3231000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793100734,
+1793745000
+]
+],
+"rubrik": "Avstängd hiss vid Hallonbergen",
+"text": "Hallonbergen: Hissen mellan plattformen för tåg mot Akalla och mellanplanet är avstängd pga tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer eller hissen vid den andra plattformen vid Hallonbergen, som nås genom tågbyte.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793258671
+},
+{
+"id": "14050001997909790",
+"fran": 1793228399,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1231000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1793180708,
+1794868200
+]
+],
+"rubrik": "Avstängd hiss vid Brommaplan",
+"text": "Hissen vid Brommaplan är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nHissen beräknas åter vara i drift den 15 november.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793314744
+},
+{
+"id": "14050001998088921",
+"fran": 1793228399,
+"linjer": [
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793210491,
+1793831400
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan Gröna och Röda linjens plattformar och biljetthallen vid entrén mot Centralstationen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793254954
+},
+{
+"id": "14050001998368562",
+"fran": 1793275237,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [
+"3201000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793275210,
+1793278791
+]
+],
+"rubrik": "Avstängda hissar vid Västra Skogen",
+"text": "Flera hissar vid Västra Skogen är avstängda på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissarna åter kan vara i drift.\n\nHissarna omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793278773
+},
+{
+"id": "14050001998427204",
+"fran": 1793285878,
+"linjer": [
+"11"
+],
+"stopp": [
+"3231000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793285820,
+1793894194
+]
+],
+"rubrik": "Avstängd hiss vid Hallonbergen",
+"text": "Hallonbergen: Hissen mellan plattformen för tåg mot Akalla och mellanplanet är avstängd pga tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer eller hissen vid den andra plattformen vid Hallonbergen, som nås genom tågbyte.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793301960
+},
+{
+"id": "14050001998466101",
+"fran": 1793290273,
+"linjer": [
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793290199,
+1793917800
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan Gröna och Röda linjens plattformar och biljetthallen vid entrén mot Centralstationen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793314744
+},
+{
+"id": "14050001998473234",
+"fran": 1793290799,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [
+"1051000",
+"3031000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793290711,
+1793294160
+]
+],
+"rubrik": "Ombordinfo namngivning test 2:1",
+"text": "Nu ska fler tunnelbanevagnar få namn. Gå in på sl.se/nominera.",
+"till": 1793294032
+},
+{
+"id": "14050001998484558",
+"fran": 1793291865,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1141000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793291841,
+1793900160
+]
+],
+"rubrik": "Avstängd hiss vid S:t Eriksplan",
+"text": "En av hissarna vid S:t Eriksplan, entrén mot Torsgatan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot S:t Eriksplan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793314744
+},
+{
+"id": "14050001998504976",
+"fran": 1793294536,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2531000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793294192,
+1793296800
+]
+],
+"rubrik": "Test namn",
+"text": "Test. Nu ska fler tunnelbanevagnar få namn och du kan vara med och nominera. Gå in på sl.se/nominera.",
+"till": 1793296799
+},
+{
+"id": "14050001998506137",
+"fran": 1793294536,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2521000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793294357,
+1793296800
+]
+],
+"rubrik": "Test namn 2",
+"text": "Test. Nu ska fler tunnelbanevagnar få namn och du kan vara med och nominera. Gå in på sl.se nominera.",
+"till": 1793296799
+},
+{
+"id": "14050001998507097",
+"fran": 1793294671,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2511000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793294479,
+1793296800
+]
+],
+"rubrik": "Test namn 3",
+"text": "Test. Nominera namn. Gå in på sl.se.",
+"till": 1793296799
+},
+{
+"id": "14050001998518386",
+"fran": 1793296873,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2531000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793296569,
+1793298600
+]
+],
+"rubrik": "Test namn",
+"text": "Test. Nu ska fler tunnelbanevagnar få namn och du kan vara med och nominera. Gå in på sl.se/nominera.",
+"till": 1793298535
+},
+{
+"id": "14050001998518733",
+"fran": 1793296948,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2521000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793296622,
+1793298600
+]
+],
+"rubrik": "Test namn 2",
+"text": "Test. Nu ska fler tunnelbanevagnar få namn och du kan vara med och nominera. Gå in på sl.se nominera.",
+"till": 1793298535
+},
+{
+"id": "14050001998519192",
+"fran": 1793296948,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2511000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793296654,
+1793298600
+]
+],
+"rubrik": "Test namn 3",
+"text": "Test. Nominera namn. Gå in på sl.se.",
+"till": 1793298535
+},
+{
+"id": "14050001998535222",
+"fran": 1793300378,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [
+"3201000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793300360,
+1793303820
+]
+],
+"rubrik": "Avstängda hissar vid Västra skogen",
+"text": "Västra skogen: Hissarna mellan mellanplanet och plattformen för tåg mot Hjulsta och Akalla är avstängd pga tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer eller hissen vid den andra plattformen vid Västra skogen, som nås genom tågbyte.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793300662
+},
+{
+"id": "14050001998536367",
+"fran": 1793300734,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [
+"3201000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793300693,
+1793917800
+]
+],
+"rubrik": "Avstängda hissar vid Västra skogen",
+"text": "Västra skogen: Hissarna mellan mellanplanet och plattformen för tåg mot Hjulsta och Akalla är avstängd pga tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer eller hissen vid den andra plattformen vid Västra skogen, som nås genom tågbyte.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793301021
+},
+{
+"id": "14050001998538144",
+"fran": 1793301093,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [
+"3201000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793301059,
+1793917800
+]
+],
+"rubrik": "Avstängda hissar vid Västra skogen",
+"text": "Flera hissar vid Västra skogen är avstängda på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissarna åter kan vara i drift.\n\nHissarna omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793314744
+},
+{
+"id": "14050001998541498",
+"fran": 1793302031,
+"linjer": [
+"11"
+],
+"stopp": [
+"3231000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793301996,
+1793917800
+]
+],
+"rubrik": "Avstängd hiss vid Hallonbergen",
+"text": "Hallonbergen: Hissen mellan plattformen för tåg mot Akalla och mellanplanet är avstängd pga tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer eller hissen vid den andra plattformen vid Hallonbergen, som nås genom tågbyte.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793306637
+}
+]
