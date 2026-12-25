@@ -1,0 +1,292 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1791842405,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1791928734
+},
+{
+"id": "14050001989914136",
+"fran": 1791842405,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1791761400,
+1792366200
+]
+],
+"rubrik": "Utgången vid Liljeholmen mot Trekanten är avstängd",
+"text": "Utgången samt hissen vid Liljeholmen mot Trekanten är avstängd sedan måndag den 12 oktober på grund av arbeten med tunnelbanans nya gula linje. Även utomhustrappan från Liljeholmstorget mot Trekanten är avstängd. \n\nUtgången från tunnelbanan och utomhustrappan kommer att vara avstängda under hela arbetets gång. För passage mot Trekanten hänvisar vi till utgången mot Nybohovshissen alternativt utgången mot Tvärbanan. \n\nLäs mer om den nya gula linjen på nyatunnelbanan.se/gul-linje.",
+"till": 1791928734
+},
+{
+"id": "14050001989936167",
+"fran": 1791842405,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2601000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1791772200,
+1792366200
+]
+],
+"rubrik": "Pågående Sölves asvt. RP",
+"text": "Liljeholmen: Utgången samt hissen mot Trekanten är avstängd pga arbeten med tunnelbanans nya gula linje. Läs mer på sl.se under trafikläget.",
+"till": 1791895600
+},
+{
+"id": "14050001990376660",
+"fran": 1791842405,
+"linjer": [
+"14"
+],
+"stopp": [
+"2251000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1791561917,
+1792186200
+]
+],
+"rubrik": "Avstängd hiss vid Danderyds sjukhus",
+"text": "Hissen vid Danderyds sjukhus, mellan biljetthallen och busshållplats A-E, är avstängd på grund av tekniskt fel.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1791928734
+},
+{
+"id": "14050001990913774",
+"fran": 1791842405,
+"linjer": [
+"11"
+],
+"stopp": [
+"3231000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1791734365,
+1792359000
+]
+],
+"rubrik": "Avstängd hiss vid Hallonbergen",
+"text": "Hallonbergen: Hissen mellan plattformen för tåg mot Akalla och mellanplanet är avstängd pga tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer eller hissen vid den andra plattformen vid Hallonbergen, som nås genom tågbyte.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1791928734
+},
+{
+"id": "14050001991570897",
+"fran": 1791862084,
+"linjer": [
+"11"
+],
+"stopp": [
+"3201000",
+"3231000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1791862051,
+1791887400
+]
+],
+"rubrik": "Förseningar, inställda avgångar och förlängd restid",
+"text": "Förseningar och inställda avgångar för tunnelbanans blå linje 11 på grund av tekniskt fel på banan. Alla tåg samsas på ett spår mellan Västra Skogen  och Hallonbergen vilket medför förlängd restid på upp till 25 minuter. Det kan bli trångt ombord på tågen.\n\nSamtliga resenärer behöver byta tåg vid Hallonbergen samt Västra Skogen.\n\nTåg kan avgå från annat spår än ordinarie, uppmärksamma utrop från förare angående tågets destination.\n\nPrognos för när trafiken åter kan bedrivas med normal kapacitet saknas.",
+"till": 1791863403
+},
+{
+"id": "14050001991575979",
+"fran": 1791863462,
+"linjer": [
+"10"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1791863401,
+1791891000
+]
+],
+"rubrik": "Linje 10 går mellan HJU-FHP",
+"text": "Tåg på linje 10 går enbart mellan Hjulsta och Fridhemsplan, var god medfölj tåg på linje line 11 mellan Kungsträdgården och Fridhemsplan.",
+"till": 1791863521
+},
+{
+"id": "14050001991578079",
+"fran": 1791863582,
+"linjer": [
+"10"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1791863515,
+1791891000
+]
+],
+"rubrik": "Linje 10 går mellan HJU-VÄS",
+"text": "Tåg på linje 10 går enbart mellan Hjulsta och Västra Skogen, var god medfölj tåg på linje line 11 mellan Kungsträdgården och Fridhemsplan.",
+"till": 1791866022
+},
+{
+"id": "14050001991582605",
+"fran": 1791864248,
+"linjer": [
+"10"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1791864234,
+1791898200
+]
+],
+"rubrik": "Reducerad trafik",
+"text": "Reducerad trafik för tunnelbanans blå linje 10 mellan Västra Skogen och Kungsträdgården  på grund av tekniskt fel på banan. I övrigt kan förseningar och inställda avgångar förekomma.  Det kan bli trångt ombord på tågen.\n\nTåg på linje 10 går enbart mellan Hjulsta och Västra Skogen, resenärer på linje 10 ombedds medfölja linje 11 mellan Kungsträdgården och Västra Skogen. \n\nPrognos för när trafiken åter kan bedrivas med normal kapacitet saknas.",
+"till": 1791865836
+},
+{
+"id": "14050001991594960",
+"fran": 1791865897,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1791865869,
+1791898200
+]
+],
+"rubrik": "Reducerad trafik",
+"text": "Reducerad trafik för tunnelbanans blå linje 10 och 11 mellan Västra Skogen och Kungsträdgården  på grund av tekniskt fel på banan. I övrigt kan förseningar och inställda avgångar förekomma.  Det kan bli trångt ombord på tågen.\n\nTåg på linje 10 går enbart mellan Hjulsta och Västra Skogen, resenärer på linje 10 ombedds medfölja linje 11 mellan Kungsträdgården och Västra Skogen. \n\nPrognos för när trafiken åter kan bedrivas med normal kapacitet saknas.",
+"till": 1791866022
+},
+{
+"id": "14050001991598343",
+"fran": 1791866087,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1791866065,
+1791869594
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans blå linje 10 och 11 på grund av tidigare tekniskt fel på banan.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1791869517
+},
+{
+"id": "14050001991751497",
+"fran": 1791894295,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2521000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1791894240,
+1792531800
+]
+],
+"rubrik": "Avstängd hiss vid Zinkensdamm",
+"text": "En av hissarna vid Zinkensdamm är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1791928734
+},
+{
+"id": "14050001991761700",
+"fran": 1791895659,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2601000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1791895604,
+1792366200
+]
+],
+"rubrik": "Pågående Sölves asvt. RP",
+"text": "Liljeholmen: Utgången samt hissen mot Trekanten är avstängd pga arbeten med tunnelbanans nya gula linje. Läs mer på sl.se under trafikläget.",
+"till": 1791928734
+},
+{
+"id": "14050001991860220",
+"fran": 1791911416,
+"linjer": [
+"13"
+],
+"stopp": [
+"2651000"
+],
+"orsak": 11,
+"effekt": 8,
+"giltig": [
+[
+1791911274,
+1791914867
+]
+],
+"rubrik": "Tågen stannar inte vid Bredäng",
+"text": "Tunnelbanans röda linje 13 stannar inte vid Bredäng efter beslut av polisen. Hänvisning till närliggande stationer och alternativa resvägar.\n\nI övrigt kan förseningar och inställda avgångar förekomma.\n\nPrognos saknas.\n",
+"till": 1791912628
+}
+]
