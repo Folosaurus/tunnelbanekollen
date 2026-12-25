@@ -1,0 +1,140 @@
+[
+{
+"id": "14050002011773783",
+"fran": 1797461993,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1796127529,
+1804717800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med våren 2027. ",
+"till": 1797495063
+},
+{
+"id": "14050002018455858",
+"fran": 1797495121,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1797495077,
+1798756200
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med våren 2027. ",
+"till": 1797548346
+},
+{
+"id": "14050002018599524",
+"fran": 1797515711,
+"linjer": [
+"14"
+],
+"stopp": [
+"2221000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797515670,
+1798151400
+]
+],
+"rubrik": "Avstängd hiss vid Tekniska högskolan",
+"text": "Hissen vid Tekniska högskolan, mellan plattformen och biljetthallen vid entrén mot Roslagsbanan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Odengatan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797522408
+},
+{
+"id": "14050002018642266",
+"fran": 1797521571,
+"linjer": [
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797521518,
+1798151400
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissarna vid T-Centralen, mellan biljetthallen vid både entrén mot Sergels torg och entrén mot Centralstationen och plattformarna för Gröna och Röda linjen, är avstängda på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer eller Blå linjens hiss mot Sergels torg, som nås via Blå linjens plattform.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797530419
+},
+{
+"id": "14050002018680258",
+"fran": 1797526740,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1321000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797526666,
+1798151400
+]
+],
+"rubrik": "Avstängd hiss vid Hässelby gård",
+"text": "Hissen vid Hässelby gård är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797548346
+},
+{
+"id": "14050002018695044",
+"fran": 1797530483,
+"linjer": [
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797530123,
+1798151400
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan Gröna och Röda linjens plattformar och biljetthallen vid entrén mot Centralstationen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797548346
+}
+]
