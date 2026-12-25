@@ -56,6 +56,12 @@ def las(vp, tu, sa):
     return nu, V, T, A
 
 
+def las_vp(vp):
+    """bara positionerna"""
+    from google.transit import gtfs_realtime_pb2 as rt
+    h = rt.FeedMessage(); h.header.gtfs_realtime_version = "2.0"; return las(vp, h.SerializeToString(), None)
+
+
 def steg(L, nu, V, T, A, st, pl):
     """uppdaterar läget L. st: station -> (lat, lon), pl: hållplats -> stationsnamn"""
     forra = L.get("t", 0); glapp = nu - forra > 600; G = L.setdefault("tag", {})
@@ -129,5 +135,10 @@ if __name__ == "__main__":
     n = L.get("n", 0); L["n"] = n + 1
     nu, V, T, A = las(hamta("VehiclePositions"), hamta("TripUpdates"), hamta("ServiceAlerts") if n % 3 == 0 else None)
     steg(L, nu, V, T, A, {s[0]: (s[1], s[2]) for s in bas["st"]}, {k: v[0] for k, v in bas["pl"].items()})
+    # extra koll: vid en störning tittar vi två gånger till innan nästa körning
+    if any(nu - s["sist"] < 1200 for s in L.get("stor", [])) and not os.environ.get("KORT"):
+        for _ in range(2):
+            time.sleep(80); nu, V, T, _a = las_vp(hamta("VehiclePositions"))
+            steg(L, nu, V, T, None, {s[0]: (s[1], s[2]) for s in bas["st"]}, {})
     fil.write_text(json.dumps(L, ensure_ascii=False, separators=(",", ":")))
     G = L["tag"].values(); print(time.strftime("%H:%M", time.localtime(nu)), len(V), "tåg i flödet,", sum(bool(f.get("tyst")) for f in G), "tysta,", sum(bool(f["u"]) for f in G), "utan tur,", len(L.get("stor", [])), "störningar,", fil.stat().st_size, "byte")
