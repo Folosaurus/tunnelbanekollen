@@ -1,0 +1,389 @@
+[
+{
+"id": "14050002005511238",
+"fran": 1796165990,
+"linjer": [
+"17",
+"18"
+],
+"stopp": [
+"1601000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1794835448,
+1796344200
+]
+],
+"rubrik": "Avstängd hiss vid Skärmarbrink",
+"text": "Skärmarbrink: Hissen mellan biljetthallen och plattformen för tåg mot Hässelby strand är avstängd pga tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer eller hissen vid den andra plattformen vid Skärmarbrink, som nås genom tågbyte.\n\nHissen beräknas åter vara i drift den 4 december.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1796252360
+},
+{
+"id": "14050002008058626",
+"fran": 1796165990,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1231000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1795334018,
+1796382000
+]
+],
+"rubrik": "Avstängd hiss vid Brommaplan",
+"text": "Hissen vid Brommaplan är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1796252360
+},
+{
+"id": "14050002008985944",
+"fran": 1796165990,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2511000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1795529226,
+1796400000
+]
+],
+"rubrik": "Begränsad framkomlighet vid Mariatorget",
+"text": "Begränsad framkomlighet vid entrén mot Mariatorget på grund av underhållsarbeten. Om möjligt välj annan väg.\n\nArbetet beräknas pågå till den 4 december.",
+"till": 1796252360
+},
+{
+"id": "14050002011064593",
+"fran": 1796165990,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2601000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1795986964,
+1796776200
+]
+],
+"rubrik": "Underhållsarbete vid Liljeholmen",
+"text": "Mellan den 29 november och 8 december kommer tågen mot Fruängen och Norsborg under kvällstid att avgå från spår 3 pga underhållsarbete. \n\nDessa dagar gäller ändrat avgångsspår:\n\nSöndag 29 nov från kl 21:30\nTisdag 01 dec från kl 21:30\nTorsdag 03 dec från kl 21:30\nSöndag 06 dec från kl 21:30\nTisdag 08 dec från kl 21:30\n\nVar uppmärksamma på utrop från förare angående tågets destination.",
+"till": 1796252360
+},
+{
+"id": "14050002011772155",
+"fran": 1796165990,
+"linjer": [
+"10"
+],
+"stopp": [
+"3451000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796127269,
+1796769000
+]
+],
+"rubrik": "Avstängd hiss vid Rissne",
+"text": "Hissen vid Rissne är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1796201576
+},
+{
+"id": "14050002011773783",
+"fran": 1796165990,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1796127529,
+1804717800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med våren 2027. ",
+"till": 1796252360
+},
+{
+"id": "14050002011974339",
+"fran": 1796165990,
+"linjer": [
+"13"
+],
+"stopp": [
+"2621000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796156624,
+1796769000
+]
+],
+"rubrik": "Avstängd hiss vid Örnsberg",
+"text": "Hissen vid Örnsberg är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1796252360
+},
+{
+"id": "14050002012094041",
+"fran": 1796190497,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796190431,
+1796192040
+]
+],
+"rubrik": "Stopp mellan Kristineberg och Brommaplan",
+"text": "Stopp mellan Kristineberg och Brommaplan i båda riktningarna för tunnelbanans gröna linje 17, 18 och 19 på grund av strömavbrott. I övrigt kan förseningar och inställda avgångar förekomma.\n\nHänvisning till alternativa resvägar eller till ersättningsbussen som åker mellan Brommaplan - Fridhemsplan. \n\n\nTrafiken beräknas åter vara igång cirka kl. 07:15",
+"till": 1796190497
+},
+{
+"id": "14050002012095677",
+"fran": 1796190554,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796190524,
+1796192040
+]
+],
+"rubrik": "Stopp mellan Kristineberg och Brommaplan",
+"text": "Stopp mellan Kristineberg och Brommaplan i båda riktningarna för tunnelbanans gröna linje 17, 18 och 19 på grund av strömavbrott. I övrigt kan förseningar och inställda avgångar förekomma.\n\nHänvisning till alternativa resvägar eller till ersättningsbussar som åker mellan Brommaplan - Fridhemsplan. \n\n\nTrafiken beräknas åter vara igång cirka kl. 07:15",
+"till": 1796190790
+},
+{
+"id": "14050002012099173",
+"fran": 1796190849,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796190794,
+1796193000
+]
+],
+"rubrik": "Stopp mellan Kristineberg och Brommaplan",
+"text": "Stopp mellan Kristineberg och Brommaplan i båda riktningarna för tunnelbanans gröna linje 17, 18 och 19 på grund av strömavbrott. I övrigt kan förseningar och inställda avgångar förekomma.\n\nHänvisning till alternativa resvägar eller till ersättningsbussar som åker mellan Brommaplan - Fridhemsplan. \n\n\nTrafiken beräknas åter vara igång cirka kl. 07:15",
+"till": 1796191849
+},
+{
+"id": "14050002012112349",
+"fran": 1796191906,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796191868,
+1796193000
+]
+],
+"rubrik": "Stopp mellan Kristineberg och Brommaplan",
+"text": "Stopp mellan Kristineberg och Brommaplan i båda riktningarna för tunnelbanans gröna linje 17, 18 och 19 på grund av strömavbrott. I övrigt kan förseningar och inställda avgångar förekomma.\n\nHänvisning till alternativa resvägar eller till ersättningsbussar som åker mellan Brommaplan - Fridhemsplan. \n\n\nTrafiken beräknas åter vara igång cirka kl. 07:45",
+"till": 1796192974
+},
+{
+"id": "14050002012135503",
+"fran": 1796193157,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796193137,
+1796194800
+]
+],
+"rubrik": "Stopp mellan Kristineberg och Brommaplan",
+"text": "Stopp mellan Kristineberg och Brommaplan i båda riktningarna för tunnelbanans gröna linje 17, 18 och 19 på grund av strömavbrott. I övrigt kan förseningar och inställda avgångar förekomma.\n\nHänvisning till alternativa resvägar eller till ersättningsbussar som åker mellan Brommaplan - Fridhemsplan. \n\n\nTrafiken beräknas åter vara igång cirka kl. 07:45",
+"till": 1796193865
+},
+{
+"id": "14050002012147107",
+"fran": 1796193983,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796193939,
+1796197531
+]
+],
+"rubrik": "Oregelbunden trafik och inställda avgångar",
+"text": "Oregelbunden trafik och inställda avgångar för tunnelbanans gröna linje 17, 18 och 19 på grund av strömavbrott.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1796197088
+},
+{
+"id": "14050002012187845",
+"fran": 1796197152,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796197124,
+1796202000
+]
+],
+"rubrik": "Oregelbunden trafik och inställda avgångar",
+"text": "Oregelbunden trafik och inställda avgångar för tunnelbanans gröna linje 17, 18 och 19 på grund av strömavbrott.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1796200445
+},
+{
+"id": "14050002012229894",
+"fran": 1796200507,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796200471,
+1796205600
+]
+],
+"rubrik": "Oregelbunden trafik och inställda avgångar",
+"text": "Oregelbunden trafik och inställda avgångar för tunnelbanans gröna linje 17, 18 och 19 på grund av strömavbrott.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1796204852
+},
+{
+"id": "14050002012393501",
+"fran": 1796226396,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1021000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796226319,
+1796229912
+]
+],
+"rubrik": "Trafikstörning på Gröna linjen",
+"text": "En trafikstörning har nyss inträffat på tunnelbanans gröna linje.\n\nOm du befinner dig på en station eller ombord på ett tåg: Var uppmärksam på högtalarutrop.\n\nVid behov kommer mer information att publiceras i SL-appen, på SL.se och de digitala skyltarna på station.",
+"till": 1796226396
+},
+{
+"id": "14050002012432508",
+"fran": 1796230259,
+"linjer": [
+"17",
+"19"
+],
+"stopp": [
+"1221000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796230229,
+1796838617
+]
+],
+"rubrik": "Avstängd hiss vid Abrahamsberg",
+"text": "Hissen vid Abrahamsberg är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1796233751
+},
+{
+"id": "14050002012476106",
+"fran": 1796237515,
+"linjer": [
+"18"
+],
+"stopp": [
+"1821000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796237449,
+1796855400
+]
+],
+"rubrik": "Avstängd hiss vid Sandsborg",
+"text": "Hissen vid Sandsborg är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1796252360
+}
+]
