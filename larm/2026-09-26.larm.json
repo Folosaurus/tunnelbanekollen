@@ -1,0 +1,387 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1790373588,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1790459981
+},
+{
+"id": "14050001982647039",
+"fran": 1790373588,
+"linjer": [
+"13"
+],
+"stopp": [
+"2771000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1789729072,
+1792272600
+]
+],
+"rubrik": "Avstängd hiss vid Hallunda",
+"text": "Hissen vid Hallunda, mot Eriksberg, är avstängd på grund av tekniskt fel. Resenärer hänvisas till hissen mot Eriksberg vid Norsborg. \n\nHissen beräknas åter vara i drift den 16 oktober.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1790459981
+},
+{
+"id": "14050001985086545",
+"fran": 1790373588,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [
+"3201000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790328548,
+1790956800
+]
+],
+"rubrik": "Avstängd hiss vid Västra skogen",
+"text": "Västra skogen: Hissen mellan mellanplanet och plattformen för tåg mot Hjulsta och Akalla är avstängd pga tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer eller hissen vid den andra plattformen vid Västra skogen, som nås genom tågbyte.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1790422209
+},
+{
+"id": "14050001985157121",
+"fran": 1790373588,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [
+"3161000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790343197,
+1790976600
+]
+],
+"rubrik": "Avstängd hiss vid Stadshagen",
+"text": "En av hissarna vid Stadshagen, entrén mot Mariedalsvägen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot S:t Görans sjukhus.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1790459981
+},
+{
+"id": "14050001985323026",
+"fran": 1790373588,
+"linjer": [
+"13"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790365850,
+1790391600
+]
+],
+"rubrik": "Stopp mellan Karlaplan och Östermalmstorg",
+"text": "Stopp mellan Karlaplan och Östermalmstorg i båda riktningarna för tunnelbanans röda linje 13 på grund av växelfel. I övrigt kan förseningar och inställda avgångar förekomma.\n\nResenärer mellan Karlaplan och Östermalmstorg hänvisas till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\nVi har ingen prognos för när trafiken kan återupptas.",
+"till": 1790384140
+},
+{
+"id": "14050001985386415",
+"fran": 1790386576,
+"linjer": [
+"13"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790386503,
+1790557200
+]
+],
+"rubrik": "Stopp mellan Karlaplan och Östermalmstorg",
+"text": "Stopp mellan Karlaplan och Östermalmstorg i båda riktningarna för tunnelbanans röda linje 13 på grund av växelfel. I övrigt kan förseningar och inställda avgångar förekomma.\n\nResenärer mellan Karlaplan och Östermalmstorg hänvisas till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\nVi har ingen prognos för när trafiken kan återupptas.",
+"till": 1790386576
+},
+{
+"id": "14050001985397589",
+"fran": 1790386631,
+"linjer": [
+"13"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790386565,
+1790557200
+]
+],
+"rubrik": "Stopp mellan Karlaplan och Östermalmstorg",
+"text": "Stopp mellan Karlaplan och Östermalmstorg i båda riktningarna för tunnelbanans röda linje 13 på grund av växelfel. I övrigt kan förseningar och inställda avgångar förekomma.\n\nResenärer mellan Karlaplan och Östermalmstorg hänvisas till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\nStörningen kommer förmodligen att kvarstå resten av helgen.",
+"till": 1790390913
+},
+{
+"id": "14050001985410572",
+"fran": 1790388642,
+"linjer": [
+"11"
+],
+"stopp": [],
+"orsak": 11,
+"effekt": 8,
+"giltig": [
+[
+1790388577,
+1790402400
+]
+],
+"rubrik": "Stopp mellan Akalla  och Hallonbergen",
+"text": "Stopp mellan Akalla och Hallonbergen i båda riktningarna för tunnelbanans blå linje 11 på grund av ordningsproblem. I övrigt kan förseningar och inställda avgångar förekomma.\n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\n",
+"till": 1790388713
+},
+{
+"id": "14050001985411199",
+"fran": 1790388782,
+"linjer": [
+"11"
+],
+"stopp": [],
+"orsak": 11,
+"effekt": 8,
+"giltig": [
+[
+1790388732,
+1790402400
+]
+],
+"rubrik": "Stopp mellan Akalla  och Kista",
+"text": "Stopp mellan Akalla och Kista i båda riktningarna för tunnelbanans blå linje 11 på grund av ordningsproblem. I övrigt kan förseningar och inställda avgångar förekomma.\n\nTåg mot Akalla går endast till Kista och vänder mot Kungsträdgården. \n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\n",
+"till": 1790388851
+},
+{
+"id": "14050001985525976",
+"fran": 1790413559,
+"linjer": [
+"13"
+],
+"stopp": [
+"2101000",
+"2111000",
+"2121000",
+"2131000",
+"2211000",
+"2221000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790413535,
+1790431200
+]
+],
+"rubrik": "Reducerad trafik",
+"text": "Reducerad trafik för tunnelbanans röda linje 13 mellan Östermalmstorg Ropsten på grund av växelfel.\n\nFör resor till och från Ropsten: Tågbyte krävs vid Östermalmstorg spår 1.\n\nI övrigt kan förseningar och inställda avgångar förekomma. Det kan bli trångt ombord på tågen.\n\nPrognos för när trafiken åter kan bedrivas med normal kapacitet saknas.",
+"till": 1790413749
+},
+{
+"id": "14050001985527055",
+"fran": 1790413806,
+"linjer": [
+"13"
+],
+"stopp": [
+"2101000",
+"2111000",
+"2121000",
+"2131000",
+"2211000",
+"2221000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790413735,
+1790431200
+]
+],
+"rubrik": "Reducerad trafik",
+"text": "Reducerad trafik för tunnelbanans röda linje 13 mellan Östermalmstorg Ropsten på grund av växelfel.\n\nFör resor till och från Ropsten: Tågbyte krävs vid Östermalmstorg spår 1.\n\nI övrigt kan förseningar och inställda avgångar förekomma. Det kan bli trångt ombord på tågen.\n\nTrafiken beräknas vara åter igång igen 27/9.",
+"till": 1790420767
+},
+{
+"id": "14050001985552385",
+"fran": 1790420828,
+"linjer": [
+"13"
+],
+"stopp": [
+"2101000",
+"2111000",
+"2121000",
+"2131000",
+"2211000",
+"2221000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790420793,
+1790431200
+]
+],
+"rubrik": "Reducerad trafik",
+"text": "Reducerad trafik för tunnelbanans röda linje 13 mellan Östermalmstorg och Ropsten på grund av växelfel.\n\nFör resor till och från Ropsten: Tågbyte krävs vid Östermalmstorg spår 1.\n\nI övrigt kan förseningar och inställda avgångar förekomma. Det kan bli trångt ombord på tågen.\n\nTrafiken beräknas vara åter igång igen 27/9.",
+"till": 1790422029
+},
+{
+"id": "14050001985557670",
+"fran": 1790422087,
+"linjer": [
+"13"
+],
+"stopp": [
+"2101000",
+"2111000",
+"2121000",
+"2131000",
+"2211000",
+"2221000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790422048,
+1790551800
+]
+],
+"rubrik": "Reducerad trafik",
+"text": "Reducerad trafik för tunnelbanans röda linje 13 mellan Östermalmstorg och Ropsten på grund av växelfel.\n\nFör resor till och från Ropsten: Tågbyte krävs vid Östermalmstorg spår 1.\n\nI övrigt kan förseningar och inställda avgångar förekomma. Det kan bli trångt ombord på tågen.\n\nTrafiken beräknas vara åter igång igen 27/9.",
+"till": 1790423289
+},
+{
+"id": "14050001985559685",
+"fran": 1790422209,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"1011000",
+"1021000",
+"1051000",
+"2511000",
+"2521000",
+"2531000",
+"2601000",
+"2611000",
+"2621000",
+"2631000",
+"2641000",
+"2651000",
+"2701000",
+"2711000",
+"2721000",
+"2731000",
+"2741000",
+"2751000",
+"2761000",
+"2771000",
+"2781000",
+"2811000",
+"2821000",
+"2831000",
+"2841000",
+"2851000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790422191,
+1790449200
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans röda linje 13 och 14 på grund av tidigare växelfel.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1790449145
+},
+{
+"id": "14050001985565782",
+"fran": 1790423348,
+"linjer": [
+"13"
+],
+"stopp": [
+"2101000",
+"2111000",
+"2121000",
+"2131000",
+"2211000",
+"2221000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790423283,
+1790551800
+]
+],
+"rubrik": "Reducerad trafik",
+"text": "Reducerad trafik för tunnelbanans röda linje 13 mellan Östermalmstorg och Ropsten på grund av växelfel.\n\nFör resor till och från Ropsten: Tågbyte krävs vid Östermalmstorg samt Karlaplan.\n\nI övrigt kan förseningar och inställda avgångar förekomma. Det kan bli trångt ombord på tågen.\n\nTrafiken beräknas vara åter igång igen 27/9.",
+"till": 1790423469
+},
+{
+"id": "14050001985568051",
+"fran": 1790423528,
+"linjer": [
+"13"
+],
+"stopp": [
+"2101000",
+"2111000",
+"2121000",
+"2131000",
+"2211000",
+"2221000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790423500,
+1790551800
+]
+],
+"rubrik": "Reducerad trafik",
+"text": "Reducerad trafik för tunnelbanans röda linje 13 mellan Östermalmstorg och Ropsten på grund av växelfel.\n\nFör resor till och från Ropsten: Tågbyte krävs vid Östermalmstorg spår 1.\n\nI övrigt kan förseningar och inställda avgångar förekomma. Det kan bli trångt ombord på tågen.\n\nTrafiken beräknas vara åter igång igen 27/9.",
+"till": 1790450640
+}
+]
