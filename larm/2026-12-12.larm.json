@@ -1,0 +1,158 @@
+[
+{
+"id": "14050002011773783",
+"fran": 1797030000,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1796127529,
+1804717800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med våren 2027. ",
+"till": 1797116354
+},
+{
+"id": "14050002013840942",
+"fran": 1797030000,
+"linjer": [
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1021000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796562539,
+1797201000
+]
+],
+"rubrik": "Avstängd hiss vid Gamla stan",
+"text": "Hissen vid Gamla stan, mellan biljetthallen och plattformen för tåg mot Skarpnäck, Farsta strand, Hagsätra, Fruängen och Norsborg, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer eller hissen vid den andra plattformen, för tåg mot T-Centralen, som nås genom tågbyte.\n\nVi saknar prognos för när hissen åter kan vara i drift. \n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797075874
+},
+{
+"id": "14050002014753851",
+"fran": 1797030000,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1231000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1796737951,
+1797346320
+]
+],
+"rubrik": "Avstängd hiss vid Brommaplan",
+"text": "Hissen vid Brommaplan är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797116354
+},
+{
+"id": "14050002016577842",
+"fran": 1797055635,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 6,
+"effekt": 8,
+"giltig": [
+[
+1797055599,
+1797062400
+]
+],
+"rubrik": "Enstaka förseningar och inställda avgångar",
+"text": "Enstaka förseningar och inställda avgångar kan förekomma för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare olyckshändelse.",
+"till": 1797057765
+},
+{
+"id": "14050002016591520",
+"fran": 1797061106,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2521000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797061091,
+1797080400
+]
+],
+"rubrik": "Tekniskt fel på skyltsystemet vid Zinkensdamm",
+"text": "Tekniskt fel på skyltsystemet vid Zinkensdamm för tunnelbanans röda linje 13 och 14, felsökning pågår. För exakta avgångstider, använd reseplaneraren i SL-appen eller på sl.se.\n\nVid trafikstörningar kan skyltarna inte uppdateras. Var uppmärksam på stationsutrop eller fråga stationspersonalen.",
+"till": 1797066131
+},
+{
+"id": "14050002016604830",
+"fran": 1797066189,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2521000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797066164,
+1797114600
+]
+],
+"rubrik": "Tekniskt fel på skyltsystemet vid Zinkensdamm",
+"text": "Tekniskt fel på skyltsystemet vid Zinkensdamm för tunnelbanans röda linje 13 och 14, felsökning pågår. För exakta avgångstider, använd reseplaneraren i SL-appen eller på sl.se.\n\nVid trafikstörningar kan skyltarna inte uppdateras. Var uppmärksam på stationsutrop eller fråga stationspersonalen.",
+"till": 1797114565
+},
+{
+"id": "14050002016608772",
+"fran": 1797067271,
+"linjer": [
+"13"
+],
+"stopp": [
+"2621000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797067233,
+1797719400
+]
+],
+"rubrik": "Avstängd hiss vid Örnsberg",
+"text": "Hissen vid Örnsberg är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797116354
+}
+]
