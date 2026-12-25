@@ -45,7 +45,7 @@ def las(mapp):
             if not p[6]: p[6]=x[6]
         else: U.append(list(x))
     return U,[os.path.basename(f)[:10] for f in sorted(glob.glob(mapp+'/*.per.csv.gz'))]
-ANTAL=[0]
+LANGA=[]
 def build(mapp,t0='',spec=(),larm='',app='/tmp/rt/app.json',ev='/tmp/kth/e26.pkl'):
     A=json.load(open(app)); ST=[(s[0],s[1],s[2]) for s in A['st']]; near=lambda la,lo:min((ds((la,lo),s[1:]),s[0]) for s in ST)
     SPL={s['n'] for s in A['sid'] if s['k'] in('Vändspår','Uppställningsspår')}-TERM-DEPA
@@ -92,7 +92,16 @@ def build(mapp,t0='',spec=(),larm='',app='/tmp/rt/app.json',ev='/tmp/kth/e26.pkl
             reg,h,v=_reg({x[1] for x in c},tot)
             if reg: T.append([s,ty,(c[len(c)//2][0]+240)%1440,reg,h,v,collections.Counter(x[2]['fr'] for x in c).most_common(1)[0][0]])
     M=monster(A,ev,t0,spec,U,ST) if ev else []
-    return dict(m=M,t=T,p=len(ok),h=handelser(A,ev,larm,t0,M) if ev else [],n=ANTAL[0] if ev else 0)
+    H=handelser(A,ev,larm,'',M) if ev else []; LR,ld=lasalarm(larm); S={}
+    # tomma tåg som släckts ner eller dykt upp vid ett sidospår: hur ofta fanns en störning samtidigt?
+    for e in E:
+        if e['ty'] not in('in','ut') or dt.datetime.fromtimestamp(e['a']).date().isoformat() not in ld: continue
+        k=samtidigt(LR,e['o'],e['a']); r=S.setdefault(e['s'],{}).setdefault(e['ty'],[0,0,0,[]]); r[0]+=1; r[1]+=bool(k)
+        if e['ty']=='in' and e['b'] and e['b']-e['a']<=5400: r[2]+=1; r[3].append(round((e['b']-e['a'])/60))
+        if k and (e['ty']=='ut' or e['b'] and e['b']-e['a']<=7200): H.append([e['s'],int(e['a']),int(e['b'] or 0),'',e['ty'],'',e['fr'],k['rubrik'][:140],k['text'][:300],int(k['fran']),int(k['till'])])
+    for x in S.values():
+        for r in x.values(): r[3]=sorted(r[3])[len(r[3])//2] if r[3] else 0
+    return dict(m=M,t=T,p=len(ok),h=sorted(H,key=lambda x:-x[1])[:60],n=sum(1 for x in LANGA if dt.datetime.fromtimestamp(x).date().isoformat()>=t0),s=S,ld=[min(ld),len(ld)] if ld else ['',0])
 def _reg(dagar,tot):
     """vilka veckodagar gäller det? vardagar och helg slås ihop, enskild veckodag kräver tre veckor"""
     wd=collections.Counter(d.weekday() for d in dagar); W=[]
@@ -135,25 +144,32 @@ def monster(A,ev,t0,spec,U,ST):
                     [[int(e['a']),int(e['b']-e['a']),int(e['u'] or 0),int(e['i'] or 0)] for e in sorted(Y,key=lambda e:-e['a'])[:12]]])
     M.sort(key=lambda r:(r[0],r[1],(r[2]-180)%1440)); return M
 GRON,ROD,BLA={'17','18','19'},{'13','14'},{'10','11'}
+def lasalarm(larm):
+    L=[]; F=sorted(glob.glob(larm+'/*.larm.json')) if larm else []
+    for f in F: L+=json.load(open(f))
+    return [r for r in L if AKUT(r)],{os.path.basename(f)[:10] for f in F}
+def samtidigt(L,o,t):
+    g={'0':GRON,'1':BLA,'2':ROD}.get(o[0],set()); K=[r for r in L if g&set(r['linjer']) and r['fran']-900<=t<=r['till']+2700]
+    return min(K,key=lambda r:abs(r['fran']-t)) if K else None
 def handelser(A,ev,larm,t0,M):
     """Ovanligt långa stopp (minst 25 min) på sidospår. Visas bara om SL hade ett meddelande om störning på linjen samtidigt."""
     import pickle
     E=pickle.load(open(ev,'rb'))[0]; SP={s['n'] for s in A['sid'] if s['k'] in('Vändspår','Uppställningsspår')}-TERM; L=[]
     for f in sorted(glob.glob(larm+'/*.larm.json')) if larm else []: L+=json.load(open(f))
-    X=[]; ANTAL[0]=0; mi=lambda a:(lambda x:x.hour*60+x.minute)(dt.datetime.fromtimestamp(a))
+    X=[]; LANGA.clear(); mi=lambda a:(lambda x:x.hour*60+x.minute)(dt.datetime.fromtimestamp(a))
     for e in E:
         if e['ty']!='vand' or e['st'] not in SP or e.get('pa')==e.get('pb') or not 1500<=e['b']-e['a']<43200: continue
         if dt.datetime.fromtimestamp(e['a']).date().isoformat()<t0: continue
         if any(m[1]==e['st'] and abs((m[2]-mi(e['a'])+720)%1440-720)<=8 for m in M): continue
         if e['st'] in DEPA and e['b']-e['a']>=3600: continue   # i depån, inte uppställt på linjen
-        ANTAL[0]+=1; g=next((g for g in(GRON,ROD,BLA) if e['l'] in g),GRON if e['o'][0]=='0' else BLA if e['o'][0]=='1' else ROD)
+        LANGA.append(e['a']); g=next((g for g in(GRON,ROD,BLA) if e['l'] in g),GRON if e['o'][0]=='0' else BLA if e['o'][0]=='1' else ROD)
         K=[r for r in L if g&set(r['linjer']) and r['fran']<=e['b'] and r['till']>=e['a']-1800 and AKUT(r)]
         if K: k=min(K,key=lambda r:abs(r['fran']-e['a'])); X.append([e['st'],int(e['a']),int(e['b']),e['l'],e['pa'],e['pb'],e.get('fr',''),k['rubrik'][:140],k['text'][:300],int(k['fran']),int(k['till'])])
     return sorted(X,key=lambda x:-x[1])
 def AKUT(r):
     """akuta störningar: meddelandet kom och försvann samma dygn, inte planerade arbeten, hissar eller rulltrappor"""
     s=(r['rubrik']+' '+r['text']).lower()
-    return r['till']-r['fran']<43200 and not any(w in s for w in('hiss','rulltrapp','entré','biljetthall','utgång'))
+    return r['till']-r['fran']<43200 and not any(w in s for w in('hiss','rulltrapp','entré','biljetthall','utgång','trygghet','väntetid','skyltsystem','bussterminal'))
 if __name__=='__main__':
     import time; os.environ['TZ']='Europe/Stockholm'; time.tzset()
-    J=build('/tmp/dw/perioder','2026-12-13',{'2026-12-22','2026-12-23','2026-12-24','2026-12-25'},'/tmp/dw/larm'); print(len(J['m']),collections.Counter((m[0],m[1]) for m in J['m']),'långa utanför mönster',J['n'],'med störning',len(J['h']),'upprepade tecken',J['t'],J['p']); print(J['h'][:3])
+    J=build('/tmp/dw/perioder','2026-12-13',{'2026-12-22','2026-12-23','2026-12-24','2026-12-25'},'/tmp/dw/larm'); print(len(J['m']),collections.Counter((m[0],m[1]) for m in J['m']),'långa utanför mönster',J['n'],'med störning',len(J['h']),J['s'],J['ld'],'upprepade tecken',J['t'],J['p']); print(J['h'][:3])
