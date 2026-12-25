@@ -1,0 +1,577 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1793833185,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1793919536
+},
+{
+"id": "14050001997909790",
+"fran": 1793833185,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1231000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1793180708,
+1794868200
+]
+],
+"rubrik": "Avstängd hiss vid Brommaplan",
+"text": "Hissen vid Brommaplan är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nHissen beräknas åter vara i drift den 15 november.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793919536
+},
+{
+"id": "14050001999235496",
+"fran": 1793833329,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1131000",
+"1151000",
+"1171000",
+"1241000",
+"1301000",
+"1551000",
+"1601000",
+"1951000",
+"2101000",
+"2241000",
+"2511000",
+"2601000",
+"2821000",
+"2851000",
+"3211000",
+"3251000",
+"3431000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793660460,
+1794787200
+]
+],
+"rubrik": "Trygghetssutrop ombord B1 kväll vardag",
+"text": "Om du känner dig otrygg eller ser någon som behöver hjälp, chatta med vår trygghetscentral i SL-appen eller ring 020-120 25 25. Med oss reser du aldrig ensam.",
+"till": 1793836731
+},
+{
+"id": "14050002000949901",
+"fran": 1793860459,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793860360,
+1794522600
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan Gröna och Röda linjens plattformar och biljetthallen vid entrén mot Centralstationen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793863800
+},
+{
+"id": "14050001999245858",
+"fran": 1793862045,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1011000",
+"1151000",
+"2211000",
+"2521000",
+"2651000",
+"2751000",
+"3221000",
+"3421000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793602800,
+1794733200
+]
+],
+"rubrik": "C30-namngivning ombord 08-10",
+"text": "Nu kan du nominera nya namn på tunnelbanevagnar. Gå in på sl.se/nominera.",
+"till": 1793869138
+},
+{
+"id": "14050002001108915",
+"fran": 1793875468,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2601000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793875454,
+1795998600
+]
+],
+"rubrik": "Utgången vid Liljeholmen mot Trekanten är avstängd",
+"text": "Utgången samt hissen vid Liljeholmen mot Trekanten är avstängd sedan måndag den 12 oktober på grund av arbeten med tunnelbanans nya gula linje. Även utomhustrappan från Liljeholmstorget mot Trekanten är avstängd. \n\nUtgången från tunnelbanan och utomhustrappan kommer att vara avstängda under hela arbetets gång. För passage mot Trekanten hänvisar vi till utgången mot Nybohovshissen alternativt utgången mot Tvärbanan. \n\nLäs mer om den nya gula linjen på nyatunnelbanan.se/gul-linje.",
+"till": 1793919536
+},
+{
+"id": "14050002001110448",
+"fran": 1793875599,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2601000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793875562,
+1795998600
+]
+],
+"rubrik": "Pågående Sölves asvt. RP",
+"text": "Liljeholmen: Utgången samt hissen mot Trekanten är avstängd pga arbeten med tunnelbanans nya gula linje. Läs mer på sl.se under trafikläget.",
+"till": 1793919536
+},
+{
+"id": "14050001999249334",
+"fran": 1793876424,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1011000",
+"1151000",
+"2211000",
+"2521000",
+"2651000",
+"2751000",
+"3221000",
+"3421000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793617200,
+1794747600
+]
+],
+"rubrik": "C30-namngivning ombord 12-14",
+"text": "Nu kan du nominera nya namn på tunnelbanevagnar. Gå in på sl.se/nominera.",
+"till": 1793883543
+},
+{
+"id": "14050002001117079",
+"fran": 1793876946,
+"linjer": [
+"13"
+],
+"stopp": [
+"2781000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793876872,
+1794781800
+]
+],
+"rubrik": "Avstängd hiss vid Norsborg",
+"text": "Hissen vid Norsborg, mot Eriksberg, avstängd på grund av tekniskt fel. Resenärer hänvisas till hissen mot Eriksberg vid Hallunda. \n\nHissen beräknas åter vara i drift den 15 november.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793919536
+},
+{
+"id": "14050002001148600",
+"fran": 1793884062,
+"linjer": [
+"14"
+],
+"stopp": [
+"2211000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793884010,
+1794522600
+]
+],
+"rubrik": "Avstängd hiss vid Stadion",
+"text": "En av hissarna vid Stadion, entrén mot Nybrogatan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Valhallavägen.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793919536
+},
+{
+"id": "14050001999229600",
+"fran": 1793887262,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1131000",
+"1151000",
+"1171000",
+"1241000",
+"1301000",
+"1551000",
+"1601000",
+"1951000",
+"2101000",
+"2241000",
+"2511000",
+"2601000",
+"2821000",
+"2851000",
+"3211000",
+"3251000",
+"3431000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793628000,
+1794783300
+]
+],
+"rubrik": "Trygghetsutrop ombord. Dagtid varje dag",
+"text": "Om du känner dig otrygg eller ser någon som behöver hjälp, chatta med vår trygghetscentral i SL-appen eller ring 020-120 25 25. Med oss reser du aldrig ensam.",
+"till": 1793919253
+},
+{
+"id": "14050002001179486",
+"fran": 1793889058,
+"linjer": [
+"11"
+],
+"stopp": [
+"3251000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793888996,
+1794522600
+]
+],
+"rubrik": "Avstängd hiss vid Kista",
+"text": "Hissen vid Kista, mellan biljetthallen och Kista Galleria vid entrén mot Kista Galleria, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Köpenhamnsgatan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793919536
+},
+{
+"id": "14050002001195174",
+"fran": 1793890630,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1551000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793890607,
+1793894160
+]
+],
+"rubrik": "Felaktiga väntetider vid Gullmarsplan",
+"text": "Felaktiga väntetider förekommer på de elektroniska skyltarna vid Gullmarsplan på grund av tekniskt fel. Tågen går enligt tidtabell eller utan större störningar.\n\nVid trafikstörningar kan skyltarna inte uppdateras. Var uppmärksam på stationsutrop eller fråga stationspersonalen.",
+"till": 1793890630
+},
+{
+"id": "14050001999251078",
+"fran": 1793890837,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1011000",
+"1151000",
+"2211000",
+"2521000",
+"2651000",
+"2751000",
+"3221000",
+"3421000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793631600,
+1794762000
+]
+],
+"rubrik": "C30-namngivning ombord 16-18",
+"text": "Nu kan du nominera nya namn på tunnelbanevagnar. Gå in på sl.se/nominera.",
+"till": 1793897991
+},
+{
+"id": "14050002001233479",
+"fran": 1793893755,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000",
+"1111000",
+"1121000",
+"1131000",
+"1141000",
+"1151000",
+"1161000",
+"1171000",
+"1201000",
+"1211000",
+"1221000",
+"1231000",
+"1241000",
+"1251000",
+"1261000",
+"1271000",
+"1281000",
+"1301000",
+"1311000",
+"1321000",
+"1331000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793893572,
+1793897154
+]
+],
+"rubrik": "Enstaka förseningar ",
+"text": "Enstaka förseningar förekomma för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare vagnfel.",
+"till": 1793895634
+},
+{
+"id": "14050002001243442",
+"fran": 1793894649,
+"linjer": [
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793894186,
+1794522600
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan Gröna och Röda linjens plattformar och biljetthallen vid entrén mot Centralstationen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1793897777
+},
+{
+"id": "14050002001260149",
+"fran": 1793895707,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793895265,
+1793898845
+]
+],
+"rubrik": "Enstaka förseningar",
+"text": "Enstaka förseningar förekommer för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare vagnfel.",
+"till": 1793897634
+},
+{
+"id": "14050002001290520",
+"fran": 1793897707,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793897545,
+1793903400
+]
+],
+"rubrik": "Enstaka förseningar",
+"text": "Enstaka förseningar förekommer för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare vagnfel.",
+"till": 1793899224
+},
+{
+"id": "14050002001309328",
+"fran": 1793899099,
+"linjer": [
+"13"
+],
+"stopp": [
+"2761000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793898877,
+1794522600
+]
+],
+"rubrik": "Avstängda rulltrappor vid Alby",
+"text": "Alby: Rulltrapporna är avstängda på grund av tekniskt fel. Det finns en stillastående rulltrappa som kan användas som vanlig trappa uppåt och nedåt. Hissen som går upp till Albyberget fungerar fortsatt, men det finns risk för trängsel.\n\nBuss 702 och 708 trafikerar även mellan Alby centrum och hållplats Lagmansbacken, som ligger invid tunnelabneentrén till Albyberget.\n\nVi saknar prognos på när rulltrapporna åter kan tas i bruk.\n\n",
+"till": 1793919536
+},
+{
+"id": "14050002001312504",
+"fran": 1793899224,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1793899198,
+1793902793
+]
+],
+"rubrik": "Enstaka förseningar och inställda avgångar",
+"text": "Enstaka förseningar och inställda avgångar kan förekomma för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare vagnfel.",
+"till": 1793902234
+},
+{
+"id": "14050001999254345",
+"fran": 1793905223,
+"linjer": [
+"10",
+"11",
+"13",
+"14",
+"18",
+"19"
+],
+"stopp": [
+"1011000",
+"1151000",
+"2211000",
+"2521000",
+"2651000",
+"2751000",
+"3221000",
+"3421000"
+],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1793646000,
+1794776400
+]
+],
+"rubrik": "C30-namngivning ombord 20-22",
+"text": "Nu kan du nominera nya namn på tunnelbanevagnar. Gå in på sl.se/nominera.",
+"till": 1793912345
+}
+]
