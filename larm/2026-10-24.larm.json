@@ -1,0 +1,235 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1792792801,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1792879188
+},
+{
+"id": "14050001994693017",
+"fran": 1792792801,
+"linjer": [
+"11"
+],
+"stopp": [
+"3231000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792494356,
+1793140200
+]
+],
+"rubrik": "Avstängd hiss vid Hallonbergen",
+"text": "Hallonbergen: Hissen mellan plattformen för tåg mot Akalla och mellanplanet är avstängd pga tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer eller hissen vid den andra plattformen vid Hallonbergen, som nås genom tågbyte.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792879188
+},
+{
+"id": "14050001995528528",
+"fran": 1792792801,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1141000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792652734,
+1793264700
+]
+],
+"rubrik": "Avstängd hiss vid S:t Eriksplan",
+"text": "En av hissarna vid S:t Eriksplan, entrén mot Torsgatan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot S:t Eriksplan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792827388
+},
+{
+"id": "14050001995952376",
+"fran": 1792792801,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1111000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792737221,
+1793095200
+]
+],
+"rubrik": "Avstängd hiss vid Hötorget",
+"text": "En av hissarna vid Hötorget, entrén mot Olof Palmes gata, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Kungsgatan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792879188
+},
+{
+"id": "14050001996010987",
+"fran": 1792792801,
+"linjer": [
+"13"
+],
+"stopp": [
+"2121000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792750503,
+1793399400
+]
+],
+"rubrik": "Avstängd hiss vid Gärdet",
+"text": "Hissen vid Gärdet, mellan plattformen och biljetthallen vid entrén mot Askrikegatan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Furusundsgatan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792879188
+},
+{
+"id": "14050001996208908",
+"fran": 1792792801,
+"linjer": [
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792786814,
+1793399400
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan Gröna och Röda linjens plattformar och biljetthallen vid entrén mot Centralstationen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792838521
+},
+{
+"id": "14050001996262481",
+"fran": 1792810412,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1011000",
+"1021000",
+"1051000",
+"1111000",
+"1121000",
+"1131000",
+"1141000",
+"1151000",
+"1161000",
+"1171000",
+"1201000",
+"1511000",
+"1521000",
+"1551000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792810375,
+1792813860
+]
+],
+"rubrik": "Förseningar, inställda avgångar och förlängd restid",
+"text": "Förseningar och inställda avgångar för tunnelbanans gröna linje 17, 18 och 19 på grund av vagnfel. Alla tåg samsas på ett spår mellan Rådmansgatan och S:t Eriksplan. vilket medför förlängd restid på upp till 5 minuter. Det kan bli trångt ombord på tågen.\n\nTåg kan avgå från annat spår än ordinarie, uppmärksamma utrop från förare angående tågets destination.\n\nPrognos för när trafiken åter kan bedrivas med normal kapacitet saknas.",
+"till": 1792810412
+},
+{
+"id": "14050001996371221",
+"fran": 1792846592,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792846518,
+1792850100
+]
+],
+"rubrik": "Förseningar för tunnelbanans röda linje 13 och 14",
+"text": "Förseningar upp till 7 minuter för tunnelbanans röda linje 13 och 14 på grund av tekniskt fel på banan. Inställda avgångar förekommer.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1792847336
+},
+{
+"id": "14050001996376180",
+"fran": 1792847712,
+"linjer": [
+"13"
+],
+"stopp": [
+"2771000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792847678,
+1793459663
+]
+],
+"rubrik": "Avstängd hiss vid Hallunda",
+"text": "Hissen vid Hallunda, mot Eriksberg, är avstängd på grund av tekniskt fel. Resenärer hänvisas till hissen mot Eriksberg vid Norsborg. \n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792879188
+},
+{
+"id": "14050001996391571",
+"fran": 1792851785,
+"linjer": [
+"14"
+],
+"stopp": [
+"2251000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1792851746,
+1793463733
+]
+],
+"rubrik": "Avstängd hiss vid Danderyds sjukhus",
+"text": "Hissen vid Danderyds sjukhus, mellan plattformen och biljetthallen vid entrén mot bussterminalen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Mörbyskolan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1792879188
+}
+]
