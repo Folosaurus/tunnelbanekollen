@@ -1,0 +1,135 @@
+[
+{
+"id": "14050001978709403",
+"fran": 1790632787,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1788781322,
+1796077800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med november 2026. ",
+"till": 1790719133
+},
+{
+"id": "14050001982647039",
+"fran": 1790632787,
+"linjer": [
+"13"
+],
+"stopp": [
+"2771000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1789729072,
+1792272600
+]
+],
+"rubrik": "Avstängd hiss vid Hallunda",
+"text": "Hissen vid Hallunda, mot Eriksberg, är avstängd på grund av tekniskt fel. Resenärer hänvisas till hissen mot Eriksberg vid Norsborg. \n\nHissen beräknas åter vara i drift den 16 oktober.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1790719133
+},
+{
+"id": "14050001986298617",
+"fran": 1790632787,
+"linjer": [
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790617126,
+1791063000
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan biljetthallen vid entrén mot Sergels torg och plattformarna för tåg mot Hässelby strand, Norsborg och Fruängen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer eller Blå linjens hiss mot Sergels torg, som nås via Blå linjens plattform.\n \nHissen beräknas åter vara i drift fredag den 2 oktober.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1790658769
+},
+{
+"id": "14050001986510724",
+"fran": 1790670962,
+"linjer": [
+"14"
+],
+"stopp": [
+"2301000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790670907,
+1790717400
+]
+],
+"rubrik": "Avstängd hiss & rulltrappor vid Mörby centrum",
+"text": "Mörby centrum: Hissen och rulltrapporna är avstängda på grund av strömavbrott. Resenärer i behov av hiss hänvisas till angränsande stationer eller tillgänglighetsgarantin. \n\nVi saknar prognos på när hissen och rulltrappan åter kan tas i bruk.\n\n",
+"till": 1790674986
+},
+{
+"id": "14050001986529357",
+"fran": 1790675044,
+"linjer": [
+"14"
+],
+"stopp": [
+"2301000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790675005,
+1790717400
+]
+],
+"rubrik": "Avstängd hiss vid Mörby centrum",
+"text": "Hissen vid Mörby centrum är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1790682448
+},
+{
+"id": "14050001986534511",
+"fran": 1790676479,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1121000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1790676438,
+1790902800
+]
+],
+"rubrik": "Avstängd hiss vid Rådmansgatan",
+"text": "En av hissarna vid Rådmansgatan, entrén mot Handelshögskolan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Tegnérgatan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1790719133
+}
+]
