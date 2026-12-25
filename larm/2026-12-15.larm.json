@@ -1,0 +1,157 @@
+[
+{
+"id": "14050002011773783",
+"fran": 1797289187,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1796127529,
+1804717800
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med våren 2027. ",
+"till": 1797375595
+},
+{
+"id": "14050002016894541",
+"fran": 1797289187,
+"linjer": [
+"18"
+],
+"stopp": [
+"1871000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797170658,
+1797779040
+]
+],
+"rubrik": "Avstängd hiss vid Farsta",
+"text": "Hissen vid Farsta är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797375595
+},
+{
+"id": "14050002017417035",
+"fran": 1797309759,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2601000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797309710,
+1797978600
+]
+],
+"rubrik": "Nybohovshissen vid Liljeholmen avstängd",
+"text": "Nybohovshissen vid Liljeholmen är avstängd på grund av tekniskt fel. Taxibil ersätter mellan Nybohovsbacken och hållplats U, vid flygbussarna.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797315771
+},
+{
+"id": "14050002017507778",
+"fran": 1797325932,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797325643,
+1797329235
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare vagnfel.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1797327441
+},
+{
+"id": "14050002017516378",
+"fran": 1797327510,
+"linjer": [
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797327299,
+1797339600
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan Gröna och Röda linjens plattformar och biljetthallen vid entrén mot Centralstationen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797339571
+},
+{
+"id": "14050002017542566",
+"fran": 1797334515,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2531000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797334467,
+1797978600
+]
+],
+"rubrik": "Avstängd hiss vid Hornstull",
+"text": "Hissen vid Hornstull, mellan plattformen och biljetthallen vid entrén mot Hornstull och bussar, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Högalidsparken.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797375595
+},
+{
+"id": "14050002017877090",
+"fran": 1797375239,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2601000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797375189,
+1797978600
+]
+],
+"rubrik": "Nybohovshissen vid Liljeholmen avstängd",
+"text": "Nybohovshissen vid Liljeholmen är avstängd på grund av tekniskt fel. Taxibil ersätter mellan Nybohovsbacken och hållplats U, vid flygbussarna.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1797375595
+}
+]
