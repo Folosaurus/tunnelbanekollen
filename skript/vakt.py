@@ -157,7 +157,18 @@ def steg(L, nu, V, T, A, st, pl):
             x = f[2] or f[3]
             if f[0] <= 1 and x and x <= nu and x >= R[i]["a"] - 60: R[i]["ut"] = dict(t=x, s=f[1])
             elif f[0] > 1 and x and x <= nu and "ut" in R[i] and x >= R[i]["ut"]["t"]: R[i]["inn"] = dict(t=x, s=f[1])
-    for i in [i for i, r in R.items() if nu - r["a"] > 7200]: del R[i]
+    # vändningar under dygnet: sista ankomst och nästa avgång från samma station. Slutstationer bara när det tog lång tid
+    W = L.setdefault("vand", []); finns = {(w[0], w[1]) for w in W}
+    for i, tur, rel, S in T:
+        if not S or not tur or S[0][0] != 1 or len(S) < 2 or i not in R or (i, R[i]["a"]) in finns: continue
+        d = S[0][3] or S[0][2]; a, s = R[i]["a"], R[i]["s"]
+        if not (a <= d <= nu and tur != R[i]["tur"] and pl.get(s) and pl.get(s) == pl.get(S[0][1])): continue
+        Z = L.setdefault("vsist", {}); n = pl[s]
+        if d - a < 3600 and Z.get(n, [0])[0] < a: Z[n] = [a, d]   # senaste vändningen på varje station
+        if n not in SLUT or d - a >= 900: W.append([i, a, d, s, S[0][1], R[i]["tur"], tur]); finns.add((i, a))
+    if T: L.setdefault("vfran", nu)
+    L["vand"] = [w for w in W if nu - w[1] < 100800]
+    for i in [i for i, r in R.items() if nu - r["a"] > 14400]: del R[i]
     return L
 
 

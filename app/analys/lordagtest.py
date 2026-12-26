@@ -13,5 +13,5 @@ J=prov([('2026-11-28',11,50),('2026-12-05',12,20),('2026-12-19',11,40)]); print(
 A=json.load(open('/tmp/app_ref.json')); A['sido']['w']=J['w']+[['Hötorget',2,2,2,[1797400000,1798004800]]]; json.dump(A,open('/tmp/rt/app.json','w'),ensure_ascii=False); subprocess.run(['python3','build.py'])
 from playwright.sync_api import sync_playwright as P
 with P() as p:
-    b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']); g=b.new_page(timezone_id='Europe/Stockholm'); g.on('pageerror',lambda e:print('ERR',e)); g.goto('file:///home/claude/Tunnelbanekollen.html'); g.wait_for_timeout(1200); g.click('nav [data-v=mer]'); g.click('[data-go=sido]'); t=g.evaluate("document.querySelector('#sheet').innerText"); i=t.index('Liljeholmen'); print(t[i:i+520]); b.close()
+    b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']); g=b.new_page(timezone_id='Europe/Stockholm'); g.on('pageerror',lambda e:print('ERR',e)); g.goto('file:///home/claude/Tunnelbanekollen.html'); g.wait_for_timeout(1200); g.click('nav [data-v=sido]'); t=g.evaluate("document.querySelector('#sheet').innerText"); i=t.index('Liljeholmen'); print(t[i:i+520]); b.close()
 shutil.copy('/tmp/app_ref.json','/tmp/rt/app.json'); subprocess.run(['python3','build.py'])

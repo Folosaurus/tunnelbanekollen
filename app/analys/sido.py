@@ -120,7 +120,13 @@ def build(mapp,t0='',spec=(),larm='',app='/tmp/rt/app.json',ev='/tmp/kth/e26.pkl
         if e['ty']=='in' and e['s']!='Alvik' and D(e['a']) in ok and e['st']<GR.get(e['o'][0],9): V[e['s'],D(e['a']).weekday()][D(e['a'])].append(int(e['a']))
     for (s,w),d in sorted(V.items()):
         if len(d)>=2 and len(d)/tot[w]>=.6: W.append([s,w,len(d),tot[w],sorted(min(x) for x in d.values())])
-    return dict(x=sorted(X,key=lambda x:-x[1]),w=W,m=M,t=T,p=len(ok),h=sorted(H,key=lambda x:-x[1])[:60],n=sum(1 for x in LANGA if dt.datetime.fromtimestamp(x).date().isoformat()>=t0),s=S,ld=[min(ld),len(ld)] if ld else ['',0])
+    # akuta störningar i den här tidtabellen, samma rubrik inom en timme slås ihop
+    Q=[]
+    for r in sorted((r for r in LR if dt.datetime.fromtimestamp(r['fran']).date().isoformat()>=t0),key=lambda r:r['fran']):
+        q=next((q for q in Q if q[0]==r['rubrik'][:140] and r['fran']-q[2]<3600),None)
+        if q: q[2]=max(q[2],int(r['till'])); q[4]=r['text'][:600]
+        else: Q.append([r['rubrik'][:140],int(r['fran']),int(r['till']),sorted(r['linjer']),r['text'][:600]])
+    return dict(a=Q,x=sorted(X,key=lambda x:-x[1]),w=W,m=M,t=T,p=len(ok),h=sorted(H,key=lambda x:-x[1])[:60],n=sum(1 for x in LANGA if dt.datetime.fromtimestamp(x).date().isoformat()>=t0),s=S,ld=[min(ld),len(ld)] if ld else ['',0])
 def _reg(dagar,tot):
     """vilka veckodagar gäller det? vardagar och helg slås ihop, enskild veckodag kräver tre veckor"""
     wd=collections.Counter(d.weekday() for d in dagar); W=[]
