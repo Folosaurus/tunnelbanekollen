@@ -105,10 +105,10 @@ def build(mapp,t0='',spec=(),larm='',app='/tmp/rt/app.json',ev='/tmp/kth/e26.pkl
         if k and (e['ty']=='ut' or e['b'] and e['b']-e['a']<=7200): H.append([e['s'],int(e['a']),int(e['b'] or 0),'',e['ty'],'',e['fr'],k['rubrik'][:140],k['text'][:300],int(k['fran']),int(k['till'])])
     for x in S.values():
         for r in x.values(): r[3]=sorted(r[3])[len(r[3])//2] if r[3] else 0
-    # särskilda händelser: ett tomt tåg släcktes ner vid ett sidospår och var borta minst 30 min. Alla sparas, med det SL skrev
+    # särskilda händelser: ett tomt tåg släcktes ner vid ett sidospår och tystnade. Alla sparas, med det SL skrev. Appen visar dem över 20 min först
     X=[]; nst=lambda s:{y[0] for y in ST if ds(y[1:],next(z[1:] for z in ST if z[0]==s))<1200}
     for e in E:
-        if e['ty']!='in' or e['s']=='Alvik' or e['b'] and e['b']-e['a']<1800: continue
+        if e['ty']!='in' or e['s']=='Alvik': continue
         k=samtidigt(LR,e['o'],e['a']); f=None if k else fore(LR,e['o'],e['a'],nst(e['s']))
         X.append([e['s'],int(e['a']),int(e['b'] or 0),e['fr'],e['o'],k['rubrik'][:140] if k else '',[f['rubrik'][:140],int(f['till'])] if f else 0])
     # samma plats och samma veckodag, oavsett klockslag. Två gånger: värt att hålla koll på. Tre: mönster

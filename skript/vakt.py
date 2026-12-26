@@ -72,14 +72,16 @@ SLUT = {"Kungsträdgården", "Hjulsta", "Akalla", "Norsborg", "Ropsten", "Fruän
 
 
 def spara(L, nu, st, spar):
-    """skriver ner särskilda händelser: ett tomt tåg tystnade vid ett sidospår för minst 30 min sedan medan andra tåg rullade förbi.
+    """skriver ner särskilda händelser: ett tomt tåg tystnade vid ett sidospår för minst 10 min sedan medan andra tåg rullade förbi.
+    Appen räknar det som en särskild händelse efter 20 min, kortare gånger sparas som underlag.
     De ligger kvar i fyra dygn. Då finns de också i nattens arkiv, som är det beständiga."""
     H = L.setdefault("hand", {})
     for i, f in L["tag"].items():
         d, s = min((ds(f["p"], q), n) for n, q in st.items())
+        if f.get("tog"): H.pop(f"{i}|{f['t']}", None)   # ett annat nummer tog vid: bara ett nummerbyte
         if not f.get("tyst") or f.get("os") or f.get("tog") or not f["u"] or f["m"] <= 700 or d > 700 or s not in spar: continue
         k = f"{i}|{f['t']}"; igen = f.get("igen", {}).get("t", 0)
-        if k not in H and (len(f["pass"]) < 3 or (igen or nu) - f["t"] < 1800): continue
+        if k not in H and (len(f["pass"]) < 3 or (igen or nu) - f["t"] < 600): continue
         h = H.setdefault(k, dict(s=s, a=f["t"], o=i, fr=min((ds(f["u"]["p"], q), n) for n, q in st.items())[1], st=f.get("D", {}).get("rubrik", "")))
         h.update(b=igen, n=len(f["pass"]))
         if not h["st"] and "fore" not in h:
