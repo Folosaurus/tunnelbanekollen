@@ -96,6 +96,39 @@ def spara(L, nu, st, spar):
     for k in [k for k, h in H.items() if nu - h["a"] > 345600]: del H[k]
 
 
+def vandningar(L, nu, T, pl, glapp):
+    """dygnets vändningar: sista ankomst och nästa avgång från samma station.
+    SL tar bort en tur några sekunder efter att den är klar. Därför sparas väntad ankomst och väntad nästa avgång vid varje titt,
+    och vändningen skrivs in när tiden har passerat. Efter ett längre uppehåll börjar allt om, så att fel turer aldrig paras ihop."""
+    if L.get("vver") != 2: L.update(vver=2, vand=[], vsist={}, vfran=nu, ank={}, nasta={}, kom={})
+    if glapp: L.update(ank={}, nasta={}, kom={}, vfran=nu)
+    K, N, C, W, Z = L["ank"], L["nasta"], L["kom"], L["vand"], L["vsist"]; tag = {}
+    for i, tur, rel, S in T:
+        if tur and rel != 1 and len(S) > 1: tag.setdefault(i, []).append((S[0][3] or S[0][2], S[-1][2] or S[-1][3], S, tur))
+    def in_(i, d, s, tur):
+        """tåget har gått på turen tur från hållplats s klockan d"""
+        c = C.pop(i, None)
+        if not c or c[2] == tur or not c[0] <= d or not pl.get(s) or pl.get(c[1]) != pl.get(s): return
+        n = pl[s]
+        if d - c[0] < 3600: Z[n] = [c[0], d]   # senaste vändningen på varje station
+        if n not in SLUT or d - c[0] >= 900: W.append([i, c[0], d, c[1], s, c[2], tur])
+    for i in set(K) | set(N) | set(tag):
+        X = sorted(tag.get(i, []), key=lambda x: x[0]); gar = next((x for x in X if (x[2][0][0] > 1 or x[0] <= nu) and x[1] > nu), None)
+        # väntad ankomst som har passerat, och turen är inte längre igång
+        if i in K and K[i][0] <= nu and not (gar and gar[3] == K[i][2]): C[i] = K.pop(i)
+        if i in N and N[i][0] <= nu and i in C and (not gar or gar[3] == N[i][2]) and C[i][2] != N[i][2]:
+            d, s, t = N.pop(i); d = gar[0] if gar and gar[2][0][0] == 1 else d; in_(i, d, s, t)
+        if gar:
+            if i in C and C[i][2] != gar[3]: in_(i, gar[0], gar[2][0][1], gar[3]) if gar[2][0][0] == 1 else C.pop(i)
+            K[i] = [gar[1], gar[2][-1][1], gar[3]]
+        n = next((x for x in X if x[0] > nu and x[2][0][0] == 1), None)
+        if n: N[i] = [n[0], n[2][0][1], n[3]]
+        elif i in N and N[i][0] < nu - 1200: del N[i]
+        if i in C and nu - C[i][0] > 14400: del C[i]
+        if i in K and nu - K[i][0] > 3600: del K[i]
+    L["vand"] = [w for w in W if nu - w[1] < 100800]
+
+
 def steg(L, nu, V, T, A, st, pl):
     """uppdaterar läget L. st: station -> (lat, lon), pl: hållplats -> stationsnamn"""
     forra = L.get("t", 0); glapp = nu - forra > 600; G = L.setdefault("tag", {})
@@ -157,17 +190,7 @@ def steg(L, nu, V, T, A, st, pl):
             x = f[2] or f[3]
             if f[0] <= 1 and x and x <= nu and x >= R[i]["a"] - 60: R[i]["ut"] = dict(t=x, s=f[1])
             elif f[0] > 1 and x and x <= nu and "ut" in R[i] and x >= R[i]["ut"]["t"]: R[i]["inn"] = dict(t=x, s=f[1])
-    # vändningar under dygnet: sista ankomst och nästa avgång från samma station. Slutstationer bara när det tog lång tid
-    W = L.setdefault("vand", []); finns = {(w[0], w[1]) for w in W}
-    for i, tur, rel, S in T:
-        if not S or not tur or S[0][0] != 1 or len(S) < 2 or i not in R or (i, R[i]["a"]) in finns: continue
-        d = S[0][3] or S[0][2]; a, s = R[i]["a"], R[i]["s"]
-        if not (a <= d <= nu and tur != R[i]["tur"] and pl.get(s) and pl.get(s) == pl.get(S[0][1])): continue
-        Z = L.setdefault("vsist", {}); n = pl[s]
-        if d - a < 3600 and Z.get(n, [0])[0] < a: Z[n] = [a, d]   # senaste vändningen på varje station
-        if n not in SLUT or d - a >= 900: W.append([i, a, d, s, S[0][1], R[i]["tur"], tur]); finns.add((i, a))
-    if T: L.setdefault("vfran", nu)
-    L["vand"] = [w for w in W if nu - w[1] < 100800]
+    if T: vandningar(L, nu, T, pl, glapp)
     for i in [i for i, r in R.items() if nu - r["a"] > 14400]: del R[i]
     return L
 
