@@ -1,0 +1,8 @@
+from playwright.sync_api import sync_playwright as P
+with P() as p:
+    b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']); g=b.new_context(viewport={'width':390,'height':844},device_scale_factor=1.3,timezone_id='Europe/Stockholm').new_page(); g.on('pageerror',lambda e:print('ERR',e)); g.route('**/*',lambda r:r.abort() if r.request.url.startswith('http') else r.continue_()); g.goto('file:///home/claude/Tunnelbanekollen.html'); g.wait_for_timeout(1700)
+    L=lambda:g.evaluate("[...document.querySelectorAll('.xt.lg')].map(e=>e.querySelector('summary').innerText.replace(/\\n+/g,' ')).join(' | ')+' || '+document.querySelector('#grs').selectedOptions[0].text")
+    def oppna(s): g.click('nav [data-v=stnr]'); g.click(f'[data-sv="{s}"]'); g.wait_for_timeout(150)
+    oppna('Ropsten'); print('auto:',L()); g.select_option('#grs','15'); g.wait_for_timeout(200); print('15:',L()); g.locator('.xt.lg > summary').nth(0).click(); g.locator('.xt.lg > summary').nth(1).click(); g.wait_for_timeout(150); print(g.evaluate("[...document.querySelectorAll('.lv summary')].map(x=>x.innerText.replace(/\\n+/g,' ')).join(' | ')")); g.screenshot(path='/tmp/gr.png')
+    g.select_option('#grs','40'); g.wait_for_timeout(150); print('40:',L(),g.evaluate("[...document.querySelectorAll('#sheet h4')].map(h=>h.innerText+' '+h.nextElementSibling.innerText).join(' ')")); g.select_option('#grs','15'); g.wait_for_timeout(100)
+    oppna('Alvik'); print('Alvik orörd:',L()); g.reload(); g.wait_for_timeout(1700); print('ruta om nytt mönster dold:',g.evaluate("document.querySelector('#nym').hidden")); oppna('Ropsten'); print('kvar efter omladdning:',L()); g.select_option('#grs',''); g.wait_for_timeout(100); print('åter auto:',L()); b.close()
