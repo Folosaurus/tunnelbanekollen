@@ -62,6 +62,33 @@ def las_vp(vp):
     h = rt.FeedMessage(); h.header.gtfs_realtime_version = "2.0"; return las(vp, h.SerializeToString(), None)
 
 
+# vid eller nära depå, slutstationer och Alvik: där är det vardag att tomma tåg försvinner
+VARDAG = {"Högdalen", "Vällingby", "Liljeholmen", "Gullmarsplan", "Skärmarbrink", "Rissne", "Midsommarkransen", "Hökarängen", "Åkeshov", "Globen",
+          "Axelsberg", "Telefonplan", "Alby", "Alvik", "Kungsträdgården", "Hjulsta", "Akalla", "Norsborg", "Ropsten", "Fruängen", "Mörby centrum",
+          "Skarpnäck", "Farsta strand", "Hagsätra", "Hässelby strand"}
+
+
+SLUT = {"Kungsträdgården", "Hjulsta", "Akalla", "Norsborg", "Ropsten", "Fruängen", "Mörby centrum", "Skarpnäck", "Farsta strand", "Hagsätra", "Hässelby strand"}
+
+
+def spara(L, nu, st, spar):
+    """skriver ner särskilda händelser: ett tomt tåg tystnade vid ett sidospår för minst 30 min sedan medan andra tåg rullade förbi.
+    De ligger kvar i fyra dygn. Då finns de också i nattens arkiv, som är det beständiga."""
+    H = L.setdefault("hand", {})
+    for i, f in L["tag"].items():
+        d, s = min((ds(f["p"], q), n) for n, q in st.items())
+        if not f.get("tyst") or f.get("os") or f.get("tog") or not f["u"] or f["m"] <= 700 or d > 700 or s not in spar: continue
+        k = f"{i}|{f['t']}"; igen = f.get("igen", {}).get("t", 0)
+        if k not in H and (len(f["pass"]) < 3 or (igen or nu) - f["t"] < 1800): continue
+        h = H.setdefault(k, dict(s=s, a=f["t"], o=i, fr=min((ds(f["u"]["p"], q), n) for n, q in st.items())[1], st=f.get("D", {}).get("rubrik", "")))
+        h.update(b=igen, n=len(f["pass"]))
+        if not h["st"] and "fore" not in h:
+            nara = [n.lower() for n, q in st.items() if ds(q, st[s]) < 1200]
+            F = [x for x in L.get("stor", []) if i[0] in x["farg"] and 0 < f["t"] - x["sist"] < 21600 and any(n in (x["rubrik"] + " " + x["text"]).lower() for n in nara)]
+            h["fore"] = (lambda x: [x["rubrik"], x["sist"]])(max(F, key=lambda x: x["sist"])) if F else 0
+    for k in [k for k, h in H.items() if nu - h["a"] > 345600]: del H[k]
+
+
 def steg(L, nu, V, T, A, st, pl):
     """uppdaterar läget L. st: station -> (lat, lon), pl: hållplats -> stationsnamn"""
     forra = L.get("t", 0); glapp = nu - forra > 600; G = L.setdefault("tag", {})
@@ -106,7 +133,7 @@ def steg(L, nu, V, T, A, st, pl):
             for j, g in G.items():
                 if j == i or g.get("tyst") or j[0] != i[0]: continue
                 w = g["t0"] - f["t"]
-                if -120 < w < 900 and ds(g["p0"], f["p"]) < 3500: f["tog"] = 1
+                if -120 < w < 900 and ds(g["p0"], f["p"]) < 3500 and not any(ds(g["p0"], st[n]) < 400 and ds(f["p"], st[n]) > 1000 for n in SLUT if n in st): f["tog"] = 1   # start vid en slutstation längre bort är ett annat tåg
                 elif w >= 900 and ds(g["p0"], f["p"]) < 1200: f.setdefault("igen", dict(id=j, t=g["t0"]))
             if "D" not in f:
                 D = [s for s in L.get("stor", []) if i[0] in s["farg"] and s["fran"] - 900 <= f["t"] <= s["sist"] + 2700]
@@ -140,5 +167,6 @@ if __name__ == "__main__":
         for _ in range(2):
             time.sleep(80); nu, V, T, _a = las_vp(hamta("VehiclePositions"))
             steg(L, nu, V, T, None, {s[0]: (s[1], s[2]) for s in bas["st"]}, {})
+    spara(L, nu, {s[0]: (s[1], s[2]) for s in bas["st"]}, {x["n"] for x in bas["sid"] if x["k"] in ("Vändspår", "Uppställningsspår")} - VARDAG)
     fil.write_text(json.dumps(L, ensure_ascii=False, separators=(",", ":")))
     G = L["tag"].values(); print(time.strftime("%H:%M", time.localtime(nu)), len(V), "tåg i flödet,", sum(bool(f.get("tyst")) for f in G), "tysta,", sum(bool(f["u"]) for f in G), "utan tur,", len(L.get("stor", [])), "störningar,", fil.stat().st_size, "byte")

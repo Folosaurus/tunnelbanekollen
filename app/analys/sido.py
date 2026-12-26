@@ -61,8 +61,10 @@ def build(mapp,t0='',spec=(),larm='',app='/tmp/rt/app.json',ev='/tmp/kth/e26.pkl
     for l in allin.values(): l.sort()
     stor=lambda o,t:bisect.bisect(allin[o[0]],t+2700)-bisect.bisect_left(allin[o[0]],t-2700)
     if dagar: lo,hi=min(bt)+1800,max(zt)-1800
-    # många tåg som tystnar i samma ögonblick: avbrott i själva datan
-    tyst=lambda t:bisect.bisect_right(zt,t+45)-bisect.bisect_left(zt,t-45)>=5
+    # minst nio tåg som tystnar inom 90 sekunder är ett avbrott i själva datan. Upp till åtta händer hela tiden, när turer tar slut
+    tyst=lambda t:any(bisect.bisect_right(zt,t+45+d)-bisect.bisect_left(zt,t-45+d)>=9 for d in(-60,0,60))
+    # ett tåg som börjar sin tur vid en slutstation längre bort har inte tagit vid här
+    SL=[y[1:] for y in ST if y[0] in TERM]; egen=lambda y,p:any(ds((y[2],y[3]),q)<400 and ds(p,q)>1000 for q in SL)
     # störning: klart fler tåg än vanligt tystnar mitt på linjen
     niva={g:sorted(stor(g,t) for t in l) for g,l in allin.items()}; GR={g:max(5,v[int(len(v)*.85)]) for g,v in niva.items() if v}
     if __name__=='__main__': print('störningsgräns',GR,{g:(v[len(v)//2],v[-1]) for g,v in niva.items()})
@@ -70,7 +72,7 @@ def build(mapp,t0='',spec=(),larm='',app='/tmp/rt/app.json',ev='/tmp/kth/e26.pkl
         o=x[0]
         if not x[10] and x[11]>700 and x[7]<hi and not tyst(x[7]):
             p=(x[8],x[9]); d,s=near(*p)
-            if s in SPL and d<700 and not [y for y in borjar(o,p,x[7]-120,x[7]+900,2500) if y is not x]:
+            if s in SPL and d<700 and not [y for y in borjar(o,p,x[7]-120,x[7]+900,2500) if y is not x and not egen(y,p)]:
                 nx=next((y for y in borjar(o,p,x[7]+900,x[7]+129600,600)),None)
                 E.append(dict(s=s,ty='in',a=x[7],b=nx[1] if nx else 0,o=o,o2=nx[0] if nx else '',k=x[12],fr=near(x[13],x[14])[1],st=stor(o,x[7]),m=round(d)))
         if not x[4] and x[1]>lo and (x[5]>700 or x[6]):
@@ -78,6 +80,8 @@ def build(mapp,t0='',spec=(),larm='',app='/tmp/rt/app.json',ev='/tmp/kth/e26.pkl
             if s in SPL and d<700 and not slutar(o,p,x[1]-1800,x[1]+120,2500): E.append(dict(s=s,ty='ut',a=x[1],b=0,o=o,o2='',k=x[6],fr='',st=stor(o,x[1]),m=round(d)))
     # pendling: samma nummer på samma plats flera gånger samma dygn
     c=collections.Counter((e['s'],e['o'],D(e['a'])) for e in E); E=[e for e in E if c[e['s'],e['o'],D(e['a'])]<3]
+    # flera tomma tåg på samma linje som tystnar samtidigt är också ett avbrott i datan
+    E=[e for e in E if not(e['ty']=='in' and any(g is not e and g['ty']=='in' and g['o']!=e['o'] and g['o'][0]==e['o'][0] and abs(g['a']-e['a'])<150 for g in E))]
     # ut som redan är slutet på ett in räknas en gång
     par={(e['s'],e['b']) for e in E if e['ty']=='in' and e['b']}; E=[e for e in E if not(e['ty']=='ut' and (e['s'],e['a']) in par)]
     ok=[dt.date.fromisoformat(d) for d in dagar if d>=t0 and d not in spec]; tot=collections.Counter(d.weekday() for d in ok); C=collections.defaultdict(list); T=[]
@@ -101,7 +105,19 @@ def build(mapp,t0='',spec=(),larm='',app='/tmp/rt/app.json',ev='/tmp/kth/e26.pkl
         if k and (e['ty']=='ut' or e['b'] and e['b']-e['a']<=7200): H.append([e['s'],int(e['a']),int(e['b'] or 0),'',e['ty'],'',e['fr'],k['rubrik'][:140],k['text'][:300],int(k['fran']),int(k['till'])])
     for x in S.values():
         for r in x.values(): r[3]=sorted(r[3])[len(r[3])//2] if r[3] else 0
-    return dict(m=M,t=T,p=len(ok),h=sorted(H,key=lambda x:-x[1])[:60],n=sum(1 for x in LANGA if dt.datetime.fromtimestamp(x).date().isoformat()>=t0),s=S,ld=[min(ld),len(ld)] if ld else ['',0])
+    # särskilda händelser: ett tomt tåg släcktes ner vid ett sidospår och var borta minst 30 min. Alla sparas, med det SL skrev
+    X=[]; nst=lambda s:{y[0] for y in ST if ds(y[1:],next(z[1:] for z in ST if z[0]==s))<1200}
+    for e in E:
+        if e['ty']!='in' or e['s']=='Alvik' or e['b'] and e['b']-e['a']<1800: continue
+        k=samtidigt(LR,e['o'],e['a']); f=None if k else fore(LR,e['o'],e['a'],nst(e['s']))
+        X.append([e['s'],int(e['a']),int(e['b'] or 0),e['fr'],e['o'],k['rubrik'][:140] if k else '',[f['rubrik'][:140],int(f['till'])] if f else 0])
+    # samma plats och samma veckodag, oavsett klockslag. Två gånger: värt att hålla koll på. Tre: mönster
+    V=collections.defaultdict(lambda:collections.defaultdict(list)); W=[]
+    for e in E:
+        if e['ty']=='in' and e['s']!='Alvik' and D(e['a']) in ok and e['st']<GR.get(e['o'][0],9): V[e['s'],D(e['a']).weekday()][D(e['a'])].append(int(e['a']))
+    for (s,w),d in sorted(V.items()):
+        if len(d)>=2 and len(d)/tot[w]>=.6: W.append([s,w,len(d),tot[w],sorted(min(x) for x in d.values())])
+    return dict(x=sorted(X,key=lambda x:-x[1]),w=W,m=M,t=T,p=len(ok),h=sorted(H,key=lambda x:-x[1])[:60],n=sum(1 for x in LANGA if dt.datetime.fromtimestamp(x).date().isoformat()>=t0),s=S,ld=[min(ld),len(ld)] if ld else ['',0])
 def _reg(dagar,tot):
     """vilka veckodagar gäller det? vardagar och helg slås ihop, enskild veckodag kräver tre veckor"""
     wd=collections.Counter(d.weekday() for d in dagar); W=[]
@@ -151,6 +167,10 @@ def lasalarm(larm):
 def samtidigt(L,o,t):
     g={'0':GRON,'1':BLA,'2':ROD}.get(o[0],set()); K=[r for r in L if g&set(r['linjer']) and r['fran']-900<=t<=r['till']+2700]
     return min(K,key=lambda r:abs(r['fran']-t)) if K else None
+def fore(L,o,t,namn):
+    """en störning på samma linje och samma plats som tog slut högst sex timmar tidigare"""
+    g={'0':GRON,'1':BLA,'2':ROD}.get(o[0],set()); K=[r for r in L if g&set(r['linjer']) and 0<t-r['till']<21600 and any(n.lower() in (r['rubrik']+' '+r['text']).lower() for n in namn)]
+    return max(K,key=lambda r:r['till']) if K else None
 def handelser(A,ev,larm,t0,M):
     """Ovanligt långa stopp (minst 25 min) på sidospår. Visas bara om SL hade ett meddelande om störning på linjen samtidigt."""
     import pickle
@@ -169,7 +189,7 @@ def handelser(A,ev,larm,t0,M):
 def AKUT(r):
     """akuta störningar: meddelandet kom och försvann samma dygn, inte planerade arbeten, hissar eller rulltrappor"""
     s=(r['rubrik']+' '+r['text']).lower()
-    return r['till']-r['fran']<43200 and not any(w in s for w in('hiss','rulltrapp','entré','biljetthall','utgång','trygghet','väntetid','skyltsystem','bussterminal'))
+    return r['till']-r['fran']<43200 and not any(w in s for w in('hiss','rulltrapp','entré','biljetthall','utgång','trygghet','väntetid','skyltsystem','bussterminal','namngivning'))
 if __name__=='__main__':
     import time; os.environ['TZ']='Europe/Stockholm'; time.tzset()
     J=build('/tmp/dw/perioder','2026-12-13',{'2026-12-22','2026-12-23','2026-12-24','2026-12-25'},'/tmp/dw/larm'); print(len(J['m']),collections.Counter((m[0],m[1]) for m in J['m']),'långa utanför mönster',J['n'],'med störning',len(J['h']),J['s'],J['ld'],'upprepade tecken',J['t'],J['p']); print(J['h'][:3])
