@@ -88,6 +88,11 @@ def spara(L, nu, st, spar):
             nara = [n.lower() for n, q in st.items() if ds(q, st[s]) < 1200]
             F = [x for x in L.get("stor", []) if i[0] in x["farg"] and 0 < f["t"] - x["sist"] < 21600 and any(n in (x["rubrik"] + " " + x["text"]).lower() for n in nara)]
             h["fore"] = (lambda x: [x["rubrik"], x["sist"]])(max(F, key=lambda x: x["sist"])) if F else 0
+    # samma nummer sänder igen: tåget är tillbaka
+    for h in H.values():
+        f = L["tag"].get(h["o"])
+        if f and not h.get("till") and f["t0"] > h["a"] + 60 and (not h["b"] or f["t0"] <= h["b"] + 60):
+            h.update(b=f["t0"], till=min((ds(f["p0"], q), n) for n, q in st.items())[1])
     for k in [k for k, h in H.items() if nu - h["a"] > 345600]: del H[k]
 
 

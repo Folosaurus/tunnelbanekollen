@@ -74,7 +74,10 @@ def build(mapp,t0='',spec=(),larm='',app='/tmp/rt/app.json',ev='/tmp/kth/e26.pkl
             p=(x[8],x[9]); d,s=near(*p)
             if s in SPL and d<700 and not [y for y in borjar(o,p,x[7]-120,x[7]+900,2500) if y is not x and not egen(y,p)]:
                 nx=next((y for y in borjar(o,p,x[7]+900,x[7]+129600,600)),None)
-                E.append(dict(s=s,ty='in',a=x[7],b=nx[1] if nx else 0,o=o,o2=nx[0] if nx else '',k=x[12],fr=near(x[13],x[14])[1],st=stor(o,x[7]),m=round(d)))
+                # samma nummer syns igen i närheten samma pass: då är tåget tillbaka, även om det dyker upp vid nästa station
+                sm=next((y for y in borjar(o,p,x[7]+900,x[7]+21600,1500) if y[0]==o),None); till=''
+                if sm and (not nx or sm[1]<=nx[1]): nx=sm; till=near(sm[2],sm[3])[1]
+                E.append(dict(s=s,ty='in',till=till,a=x[7],b=nx[1] if nx else 0,o=o,o2=nx[0] if nx else '',k=x[12],fr=near(x[13],x[14])[1],st=stor(o,x[7]),m=round(d)))
         if not x[4] and x[1]>lo and (x[5]>700 or x[6]):
             p=(x[2],x[3]); d,s=near(*p)
             if s in SPL and d<700 and not slutar(o,p,x[1]-1800,x[1]+120,2500): E.append(dict(s=s,ty='ut',a=x[1],b=0,o=o,o2='',k=x[6],fr='',st=stor(o,x[1]),m=round(d)))
@@ -110,7 +113,7 @@ def build(mapp,t0='',spec=(),larm='',app='/tmp/rt/app.json',ev='/tmp/kth/e26.pkl
     for e in E:
         if e['ty']!='in' or e['s']=='Alvik': continue
         k=samtidigt(LR,e['o'],e['a']); f=None if k else fore(LR,e['o'],e['a'],nst(e['s']))
-        X.append([e['s'],int(e['a']),int(e['b'] or 0),e['fr'],e['o'],k['rubrik'][:140] if k else '',[f['rubrik'][:140],int(f['till'])] if f else 0])
+        X.append([e['s'],int(e['a']),int(e['b'] or 0),e['fr'],e['o'],k['rubrik'][:140] if k else '',[f['rubrik'][:140],int(f['till'])] if f else 0,e['till']])
     # samma plats och samma veckodag, oavsett klockslag. Två gånger: värt att hålla koll på. Tre: mönster
     V=collections.defaultdict(lambda:collections.defaultdict(list)); W=[]
     for e in E:
