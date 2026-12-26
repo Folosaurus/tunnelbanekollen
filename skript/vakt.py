@@ -52,7 +52,7 @@ def las(vp, tu, sa):
             r, x = sv(a.header_text), sv(a.description_text); P = [p for p in a.active_period]
             f = min((p.start for p in P if p.start), default=nu); t = max((p.end for p in P), default=0)
             if any(w in (r + " " + x).lower() for w in EJ) or t - f > 43200 and t: continue
-            A.append(dict(id=e.id, rubrik=r[:160], text=x[:400], fran=f, linjer=[LINJE[k] for k in L], farg=sorted({FARG[k] for k in L})))
+            A.append(dict(id=e.id, rubrik=r[:160], text=x[:1200], fran=f, linjer=[LINJE[k] for k in L], farg=sorted({FARG[k] for k in L})))
     return nu, V, T, A
 
 
@@ -71,7 +71,7 @@ def steg(L, nu, V, T, A, st, pl):
     if A is not None:
         S = {s["id"]: s for s in L.get("stor", [])}
         for a in A: S[a["id"]] = {**a, "sist": nu}
-        L["stor"] = [s for s in S.values() if nu - s["sist"] < 14400]
+        L["stor"] = [s for s in S.values() if nu - s["sist"] < 86400]   # ett dygn, så att appen kan visa vad som hänt
     for i, (t, tur, la, lo) in V.items():
         if nu - t > 900: continue
         f, p = G.get(i), [la, lo]

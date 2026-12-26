@@ -15,7 +15,8 @@ permissions:
 
 concurrency:
   group: vakt
-  cancel-in-progress: true
+  # vid avlösning får det gamla jobbet avsluta sig självt, bara en ny version avbryter
+  cancel-in-progress: ${{ github.event_name == 'push' }}
 
 jobs:
   titta:
