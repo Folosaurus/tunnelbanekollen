@@ -191,6 +191,12 @@ def steg(L, nu, V, T, A, st, pl):
             if f[0] <= 1 and x and x <= nu and x >= R[i]["a"] - 60: R[i]["ut"] = dict(t=x, s=f[1])
             elif f[0] > 1 and x and x <= nu and "ut" in R[i] and x >= R[i]["ut"]["t"]: R[i]["inn"] = dict(t=x, s=f[1])
     if T: vandningar(L, nu, T, pl, glapp)
+    # bara ankomster som ännu inte följts av en avgång: annars paras de ihop med fel tur i appen
+    if T:
+        C = L["kom"]
+        for i in [i for i in R if i not in C or C[i][2] != R[i]["tur"]]: del R[i]
+        for i, (a, s, tur) in C.items():
+            if i not in R: R[i] = dict(a=a, s=s, tur=tur)
     for i in [i for i, r in R.items() if nu - r["a"] > 14400]: del R[i]
     return L
 
