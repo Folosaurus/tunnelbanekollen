@@ -1,0 +1,407 @@
+[
+{
+"id": "14050002016295255",
+"fran": 1798239612,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"1011000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797654300,
+1798328100
+]
+],
+"rubrik": "Ombord B2 SLU bussterminal",
+"text": "Bussar mot Nacka och Värmdö avgår från Slussens nya bussterminal",
+"till": 1798325947
+},
+{
+"id": "14050002018455858",
+"fran": 1798239612,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1797495077,
+1798756200
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med våren 2027. ",
+"till": 1798325947
+},
+{
+"id": "14050002019451018",
+"fran": 1798239612,
+"linjer": [
+"10"
+],
+"stopp": [
+"3431000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797769760,
+1798410600
+]
+],
+"rubrik": "Avstängd hiss vid Sundbybergs centrum",
+"text": "En av hissarna vid Sundbybergs centrum, entrén mot Sundbybergs station, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Prästgårdsgatan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798325947
+},
+{
+"id": "14050002020041168",
+"fran": 1798239612,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1121000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797956579,
+1798583400
+]
+],
+"rubrik": "Avstängd hiss vid Rådmansgatan",
+"text": "En av hissarna vid Rådmansgatan, entrén mot Handelshögskolan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Tegnérgatan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798325947
+},
+{
+"id": "14050002020227600",
+"fran": 1798239612,
+"linjer": [
+"11"
+],
+"stopp": [
+"3211000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798025008,
+1798633380
+]
+],
+"rubrik": "Avstängd hiss vid Solna centrum",
+"text": "En av hissarna vid Solna centrum, entrén mot Tvärbanan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot bussterminalen.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798325947
+},
+{
+"id": "14050002020624502",
+"fran": 1798239612,
+"linjer": [
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798227972,
+1798842600
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan Gröna och Röda linjens plattformar och biljetthallen vid entrén mot Centralstationen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798289752
+},
+{
+"id": "14050002020667744",
+"fran": 1798250085,
+"linjer": [
+"14"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798250064,
+1798253654
+]
+],
+"rubrik": "Trafikstörning på Röda linjen",
+"text": "En trafikstörning har nyss inträffat på tunnelbanans röda linje.\n\nOm du befinner dig på en station eller ombord på ett tåg: Var uppmärksam på högtalarutrop.\n\nVid behov kommer mer information att publiceras i SL-appen, på SL.se och de digitala skyltarna på station.",
+"till": 1798250350
+},
+{
+"id": "14050002020667974",
+"fran": 1798250350,
+"linjer": [
+"14"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798250285,
+1798253809
+]
+],
+"rubrik": "Stopp mellan Östermalmstorg och Tekniska högskolan",
+"text": "Stopp mellan Östermalmstorg och Tekniska högskolan i båda riktningarna för tunnelbanans röda linje 14 på grund av tekniskt fel på banan. I övrigt kan förseningar och inställda avgångar förekomma.\n\n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\n",
+"till": 1798251863
+},
+{
+"id": "14050002020670031",
+"fran": 1798251930,
+"linjer": [
+"14"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798251892,
+1798257600
+]
+],
+"rubrik": "Stopp mellan Östermalmstorg och Tekniska högskolan",
+"text": "Stopp mellan Östermalmstorg och Tekniska högskolan i båda riktningarna för tunnelbanans röda linje 14 på grund av tekniskt fel på banan. I övrigt kan förseningar och inställda avgångar förekomma.\n\n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\n",
+"till": 1798256300
+},
+{
+"id": "14050002020673938",
+"fran": 1798256365,
+"linjer": [
+"14"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798256310,
+1798263000
+]
+],
+"rubrik": "Stopp mellan Östermalmstorg och Tekniska högskolan",
+"text": "Stopp mellan Östermalmstorg och Tekniska högskolan i båda riktningarna för tunnelbanans röda linje 14 på grund av tekniskt fel på banan. I övrigt kan förseningar och inställda avgångar förekomma.\n\n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\n",
+"till": 1798261538
+},
+{
+"id": "14050002020676262",
+"fran": 1798257413,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798257369,
+1798260887
+]
+],
+"rubrik": "Stopp mellan Slussen och Gamla stan",
+"text": "Stopp mellan Slussen och Gamla stan i båda riktningarna för tunnelbanans röda linje 13 och 14 på grund av tekniskt fel på banan. I övrigt kan förseningar och inställda avgångar förekomma.\n\n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\n",
+"till": 1798257807
+},
+{
+"id": "14050002020687884",
+"fran": 1798261604,
+"linjer": [
+"14"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798261536,
+1798275600
+]
+],
+"rubrik": "Stopp mellan Östermalmstorg och Tekniska högskolan",
+"text": "Stopp mellan Östermalmstorg och Tekniska högskolan i båda riktningarna för tunnelbanans röda linje 14 på grund av tekniskt fel på banan. I övrigt kan förseningar och inställda avgångar förekomma.\n\n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\n",
+"till": 1798263234
+},
+{
+"id": "14050002020692207",
+"fran": 1798263300,
+"linjer": [
+"14"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798263243,
+1798275600
+]
+],
+"rubrik": "Stopp mellan Östermalmstorg och Tekniska högskolan",
+"text": "Stopp mellan Östermalmstorg och Tekniska högskolan i båda riktningarna för tunnelbanans röda linje 14 på grund av tekniskt fel på banan. I övrigt kan förseningar och inställda avgångar förekomma.\n\n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\n",
+"till": 1798263633
+},
+{
+"id": "14050002020693558",
+"fran": 1798263700,
+"linjer": [
+"14"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798263661,
+1798275600
+]
+],
+"rubrik": "Stopp mellan Östermalmstorg och Tekniska högskolan",
+"text": "Stopp mellan Östermalmstorg och Tekniska högskolan i båda riktningarna för tunnelbanans röda linje 14 på grund av tekniskt fel på banan. I övrigt kan förseningar och inställda avgångar förekomma.\n\nMellan Tekniska högskolan och Mörby centrum kör ett tåg i skytteltrafik. Vid Tekniska högskolan och Universitetet kör skytteltåget på motsatt spår, vilket leder till förlängd restid från Tekniska högskolan till Bergshamra. \n\nErsättningsbussar mellan Tekniska högskolan och Karlaplan är beställda, men ännu ej på plats.  \n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.",
+"till": 1798264375
+},
+{
+"id": "14050002020695243",
+"fran": 1798264441,
+"linjer": [
+"14"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798264381,
+1798275600
+]
+],
+"rubrik": "Stopp mellan Östermalmstorg och Tekniska högskolan",
+"text": "Stopp mellan Östermalmstorg och Tekniska högskolan i båda riktningarna för tunnelbanans röda linje 14 på grund av tekniskt fel på banan. I övrigt kan förseningar och inställda avgångar förekomma.\n\nMellan Tekniska högskolan och Mörby centrum kör ett tåg i skytteltrafik. Vid Tekniska högskolan och Universitetet kör skytteltåget på motsatt spår, vilket leder till förlängd restid från Tekniska högskolan till Bergshamra. \n\nErsättningsbussar mellan Tekniska högskolan och Karlaplan är beställda. Första bussen beräknas avgå från Karlaplan mot Tekniska högskolan kl. 7.00.\n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.",
+"till": 1798265496
+},
+{
+"id": "14050002020697011",
+"fran": 1798265562,
+"linjer": [
+"14"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798265507,
+1798275600
+]
+],
+"rubrik": "Stopp mellan Östermalmstorg och Tekniska högskolan",
+"text": "Stopp mellan Östermalmstorg och Tekniska högskolan i båda riktningarna för tunnelbanans röda linje 14 på grund av tekniskt fel på banan. I övrigt kan förseningar och inställda avgångar förekomma.\n\nMellan Tekniska högskolan och Mörby centrum kör ett tåg i skytteltrafik. Vid Tekniska högskolan och Universitetet kör skytteltåget på motsatt spår, vilket leder till förlängd restid från Tekniska högskolan till Bergshamra. \n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar. Ersättningsbussar kör mellan Karlaplan och Tekniska högskolan. ",
+"till": 1798265892
+},
+{
+"id": "14050002020697981",
+"fran": 1798265958,
+"linjer": [
+"14"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798265902,
+1798275600
+]
+],
+"rubrik": "Stopp mellan Östermalmstorg och Tekniska högskolan",
+"text": "Stopp mellan Östermalmstorg och Tekniska högskolan i båda riktningarna för tunnelbanans röda linje 14 på grund av tekniskt fel på banan. I övrigt kan förseningar och inställda avgångar förekomma. \n\nMellan Tekniska högskolan och Mörby centrum kör ett skytteltåg i cirka halvtimmestrafik. I riktningen från Tekniska högskolan mot Mörby centrum är restiden förlängd, då skytteltåget kör på det andra spåret vid Tekniska högskolan och Universitetet. \n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar. Ersättningsbussar stöttar mellan Karlaplan och Tekniska högskolan. ",
+"till": 1798266370
+},
+{
+"id": "14050002020699087",
+"fran": 1798266435,
+"linjer": [
+"14"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798266372,
+1798275600
+]
+],
+"rubrik": "Stopp mellan Östermalmstorg och Tekniska högskolan",
+"text": "Stopp mellan Östermalmstorg och Tekniska högskolan i båda riktningarna för tunnelbanans röda linje 14 på grund av tekniskt fel på banan. I övrigt kan förseningar och inställda avgångar förekomma. \n\nMellan Tekniska högskolan och Mörby centrum kör ett skytteltåg i cirka kvartstrafik. I riktningen från Tekniska högskolan mot Mörby centrum är restiden förlängd, då skytteltåget kör på det andra spåret vid Tekniska högskolan och Universitetet. \n\nHänvisning i första hand till alternativa resvägar. Använd reseplaneraren för alternativa resvägar. Ersättningsbussar stöttar mellan Karlaplan och Tekniska högskolan. ",
+"till": 1798267296
+},
+{
+"id": "14050002020700255",
+"fran": 1798266967,
+"linjer": [
+"14"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798266930,
+1798270521
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans röda linje 14 på grund av tidigare tekniskt fel på banan.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1798267561
+},
+{
+"id": "14050002020741771",
+"fran": 1798290690,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1301000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798290642,
+1798927200
+]
+],
+"rubrik": "Avstängd hiss vid Vällingby",
+"text": "Hissen vid Vällingby, mellan plattfomen för tåg mot Hässelby strand och entrén mot Vällingbyplan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Lyckselevägen.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798325947
+}
+]
