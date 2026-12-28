@@ -71,6 +71,19 @@ VARDAG = {"Högdalen", "Vällingby", "Liljeholmen", "Gullmarsplan", "Skärmarbri
 SLUT = {"Kungsträdgården", "Hjulsta", "Akalla", "Norsborg", "Ropsten", "Fruängen", "Mörby centrum", "Skarpnäck", "Farsta strand", "Hagsätra", "Hässelby strand"}
 
 
+DEPN = SLUT | {"Högdalen", "Vällingby", "Liljeholmen", "Gullmarsplan", "Skärmarbrink", "Blåsut", "Rissne", "Midsommarkransen", "Globen"}
+
+
+def delvis(L, nu, i, f, st):
+    """tåg i trafik som bara syns på en kort bit av banan, ofta varv efter varv. De dyker upp tomma mitt på linjen och har inte stått parkerade"""
+    u = f.get("u")
+    if not u or abs(u["t"] - f["t0"]) > 5: return 0
+    K = L.setdefault("bitar", {}); B = [b for b in K.get(i, []) if nu - b[0] < 43200 and b[0] != f["t0"]]
+    varv = any(ds(b[1], u["p"]) < 1700 and ds(b[2], f["p"]) < 1700 for b in B)
+    K[i] = (B + [[f["t0"], [round(x, 5) for x in u["p"]], [round(x, 5) for x in f["p"]]]])[-6:]
+    return int(varv or f["t"] - f["t0"] < 300 and not any(ds(u["p"], st[n]) < 1500 for n in DEPN if n in st))
+
+
 def spara(L, nu, st, spar):
     """skriver ner särskilda händelser: ett tomt tåg tystnade vid ett sidospår för minst 10 min sedan medan andra tåg rullade förbi.
     Appen räknar det som en särskild händelse efter 20 min, kortare gånger sparas som underlag.
@@ -78,8 +91,8 @@ def spara(L, nu, st, spar):
     H = L.setdefault("hand", {})
     for i, f in L["tag"].items():
         d, s = min((ds(f["p"], q), n) for n, q in st.items())
-        if f.get("tog"): H.pop(f"{i}|{f['t']}", None)   # ett annat nummer tog vid: bara ett nummerbyte
-        if not f.get("tyst") or f.get("os") or f.get("tog") or not f["u"] or f["m"] <= 700 or d > 700 or s not in spar: continue
+        if f.get("tog") or f.get("varv"): H.pop(f"{i}|{f['t']}", None)   # ett annat nummer tog vid: bara ett nummerbyte
+        if not f.get("tyst") or f.get("os") or f.get("tog") or f.get("varv") or not f["u"] or f["m"] <= 700 or d > 700 or s not in spar: continue
         k = f"{i}|{f['t']}"; igen = f.get("igen", {}).get("t", 0)
         if k not in H and (len(f["pass"]) < 3 or (igen or nu) - f["t"] < 600): continue
         h = H.setdefault(k, dict(s=s, a=f["t"], o=i, fr=min((ds(f["u"]["p"], q), n) for n, q in st.items())[1], st=f.get("D", {}).get("rubrik", "")))
@@ -89,11 +102,14 @@ def spara(L, nu, st, spar):
             F = [x for x in L.get("stor", []) if i[0] in x["farg"] and 0 < f["t"] - x["sist"] < 21600 and any(n in (x["rubrik"] + " " + x["text"]).lower() for n in nara)]
             h["fore"] = (lambda x: [x["rubrik"], x["sist"]])(max(F, key=lambda x: x["sist"])) if F else 0
     # samma nummer sänder igen: tåget är tillbaka
-    for h in H.values():
+    for k, h in list(H.items()):
         f = L["tag"].get(h["o"])
+        if f and f["t0"] > h["a"] + 60 and f["t0"] - h["a"] < 21600 and not h.get("till") and ds(f["p0"], st[h["s"]]) > 2000:
+            del H[k]; continue   # dök upp på en annan del av linjen: det stod aldrig parkerat
         if f and not h.get("till") and f["t0"] > h["a"] + 60 and (not h["b"] or f["t0"] <= h["b"] + 60):
             h.update(b=f["t0"], till=min((ds(f["p0"], q), n) for n, q in st.items())[1])
     for k in [k for k, h in H.items() if nu - h["a"] > 345600]: del H[k]
+    for i in [i for i, b in L.get("bitar", {}).items() if nu - b[-1][0] > 43200]: del L["bitar"][i]
 
 
 def vandningar(L, nu, T, pl, glapp):
@@ -163,6 +179,7 @@ def steg(L, nu, V, T, A, st, pl):
         if nu - f["t"] > 14400: del G[i]; continue
         if not f.get("tyst") and nu - f["t"] >= 480:
             f["tyst"] = 1; f["pass"] = []
+            if delvis(L, nu, i, f, st): f["varv"] = 1
             if glapp: f["os"] = 1   # för långt mellan titt och titt: sista platsen är osäker
         d, n = nara(f["p"])
         if d > 900: continue

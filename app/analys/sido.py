@@ -68,9 +68,16 @@ def build(mapp,t0='',spec=(),larm='',app='/tmp/rt/app.json',ev='/tmp/kth/e26.pkl
     # störning: klart fler tåg än vanligt tystnar mitt på linjen
     niva={g:sorted(stor(g,t) for t in l) for g,l in allin.items()}; GR={g:max(5,v[int(len(v)*.85)]) for g,v in niva.items() if v}
     if __name__=='__main__': print('störningsgräns',GR,{g:(v[len(v)//2],v[-1]) for g,v in niva.items()})
+    # tåg i trafik som bara syns på en kort bit av banan: samma nummer gör samma bit flera varv, eller dyker upp långt därifrån kort efteråt.
+    # De har inte stått parkerade
+    NR=collections.defaultdict(list); [NR[x[0]].append(x) for x in U]; DP=[d[1:3] for d in A['dep']]+[y[1:] for y in ST if y[0] in TERM|DEPA]
+    def varv(x): return any(y is not x and not y[4] and abs(y[1]-x[1])<43200 and ds((y[2],y[3]),(x[2],x[3]))<1200 and ds((y[8],y[9]),(x[8],x[9]))<1500 for y in NR[x[0]])
+    def kort(x): return not x[4] and x[7]-x[1]<300 and not any(ds((x[2],x[3]),d)<1500 for d in DP)
+    def annan(x): y=min((y for y in NR[x[0]] if y[1]>x[7]),key=lambda y:y[1],default=None); return y and y[1]-x[7]<21600 and ds((y[2],y[3]),(x[8],x[9]))>2000
+    def fore_(x): y=max((y for y in NR[x[0]] if y[7]<x[1]),key=lambda y:y[7],default=None); return y and x[1]-y[7]<21600 and ds((x[2],x[3]),(y[8],y[9]))>2000
     for x in U:
         o=x[0]
-        if not x[10] and x[11]>700 and x[7]<hi and not tyst(x[7]):
+        if not x[10] and x[11]>700 and x[7]<hi and not tyst(x[7]) and not varv(x) and not kort(x) and not annan(x):
             p=(x[8],x[9]); d,s=near(*p)
             if s in SPL and d<700 and not [y for y in borjar(o,p,x[7]-120,x[7]+900,2500) if y is not x and not egen(y,p)]:
                 nx=next((y for y in borjar(o,p,x[7]+900,x[7]+129600,600)),None)
@@ -78,7 +85,7 @@ def build(mapp,t0='',spec=(),larm='',app='/tmp/rt/app.json',ev='/tmp/kth/e26.pkl
                 sm=next((y for y in borjar(o,p,x[7]+900,x[7]+21600,1500) if y[0]==o),None); till=''
                 if sm and (not nx or sm[1]<=nx[1]): nx=sm; till=near(sm[2],sm[3])[1]
                 E.append(dict(s=s,ty='in',till=till,a=x[7],b=nx[1] if nx else 0,o=o,o2=nx[0] if nx else '',k=x[12],fr=near(x[13],x[14])[1],st=stor(o,x[7]),m=round(d)))
-        if not x[4] and x[1]>lo and (x[5]>700 or x[6]):
+        if not x[4] and x[1]>lo and (x[5]>700 or x[6]) and not varv(x) and not fore_(x):
             p=(x[2],x[3]); d,s=near(*p)
             if s in SPL and d<700 and not slutar(o,p,x[1]-1800,x[1]+120,2500): E.append(dict(s=s,ty='ut',a=x[1],b=0,o=o,o2='',k=x[6],fr='',st=stor(o,x[1]),m=round(d)))
     # pendling: samma nummer på samma plats flera gånger samma dygn

@@ -116,6 +116,10 @@ def bygg(mapp, ut):
     except Exception as e:
         print("Sidospåren kunde inte räknas:", type(e).__name__, str(e)[:200])
     assert len(bas["stn"]["d"]) >= 85 and len(bas["stn"]["s"]) >= 20, "För lite data, sidan byts inte ut"
+    # den förra tidtabellens dagar ligger i en egen fil, som appen hämtar först när någon väljer en sådan dag. Sidan blir då mycket mindre
+    S = bas["stn"]; gam = {s: {d: v for d, v in x.items() if d < S["t0"]} for s, x in S["s"].items()}
+    (ut / "gammal.json").write_text(json.dumps(gam, ensure_ascii=False, separators=(",", ":")))
+    bas["stn"] = {**S, "s": {s: {d: v for d, v in x.items() if d >= S["t0"]} for s, x in S["s"].items()}, "g": f"gammal.json?v={S['d'][-1]}"}
     h = (ROT / "app/skal.html").read_text(); assert h.count("/*DATA*/") == 1
     h = h.replace("/*DATA*/", json.dumps(bas, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
     (ut / "index.html").write_text(h)
