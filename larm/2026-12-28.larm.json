@@ -1,0 +1,259 @@
+[
+{
+"id": "14050002018455858",
+"fran": 1798412390,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1797495077,
+1798756200
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med våren 2027. ",
+"till": 1798498726
+},
+{
+"id": "14050002020041168",
+"fran": 1798412390,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1121000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1797956579,
+1798583400
+]
+],
+"rubrik": "Avstängd hiss vid Rådmansgatan",
+"text": "En av hissarna vid Rådmansgatan, entrén mot Handelshögskolan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Tegnérgatan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798441898
+},
+{
+"id": "14050002020227600",
+"fran": 1798412390,
+"linjer": [
+"11"
+],
+"stopp": [
+"3211000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798025008,
+1798633380
+]
+],
+"rubrik": "Avstängd hiss vid Solna centrum",
+"text": "En av hissarna vid Solna centrum, entrén mot Tvärbanan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot bussterminalen.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798498726
+},
+{
+"id": "14050002020741771",
+"fran": 1798412390,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1301000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798290642,
+1798927200
+]
+],
+"rubrik": "Avstängd hiss vid Vällingby",
+"text": "Hissen vid Vällingby, mellan plattfomen för tåg mot Hässelby strand och entrén mot Vällingbyplan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Lyckselevägen.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798498726
+},
+{
+"id": "14050002021131059",
+"fran": 1798471401,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798471341,
+1798474891
+]
+],
+"rubrik": "Förlängd restid, förseningar och inställda avgångar",
+"text": "Restiden förbi Abrahamsberg kan bli förlängd med upp till 4 minuter på grund av tekniskt fel på banan. I övrigt kan förseningar och inställda avgångar förekomma.",
+"till": 1798471654
+},
+{
+"id": "14050002021133763",
+"fran": 1798471714,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798471701,
+1798474860
+]
+],
+"rubrik": "Förlängd restid, förseningar och inställda avgångar",
+"text": "Restiden förbi Abrahamsberg kan bli förlängd med upp till 5 minuter på grund av tekniskt fel på banan vid Abragamsberg. \n\nI övrigt kan förseningar och inställda avgångar förekomma.",
+"till": 1798471714
+},
+{
+"id": "14050002021134960",
+"fran": 1798471785,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798471718,
+1798474860
+]
+],
+"rubrik": "Förlängd restid, förseningar och inställda avgångar",
+"text": "Restiden förbi Abrahamsberg kan bli förlängd med upp till 5 minuter på grund av tekniskt fel på banan vid Abrahamsberg. \n\nI övrigt kan förseningar och inställda avgångar förekomma.",
+"till": 1798472182
+},
+{
+"id": "14050002021137856",
+"fran": 1798472253,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798472206,
+1798474860
+]
+],
+"rubrik": "Förlängd restid, förseningar och inställda avgångar",
+"text": "Restiden förbi Abrahamsberg kan bli förlängd med upp till 8 minuter på grund av tekniskt fel på banan vid Abrahamsberg. \n\nI övrigt kan förseningar och inställda avgångar förekomma.",
+"till": 1798472843
+},
+{
+"id": "14050002021141149",
+"fran": 1798472912,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798472884,
+1798474860
+]
+],
+"rubrik": "Förlängd restid, förseningar och inställda avgångar",
+"text": "Restiden förbi Abrahamsberg kan bli förlängd med upp till 8 minuter på grund av tekniskt fel på banan vid Abrahamsberg.\n\nI övrigt kan förseningar och inställda avgångar förekomma.\n\nPersonal är på plats för att åtgärda felet. Förseningarna beräknas att pågå till cirka kl 19:00. ",
+"till": 1798473520
+},
+{
+"id": "14050002021144109",
+"fran": 1798473589,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798473566,
+1798474860
+]
+],
+"rubrik": "Reeducerad hastighet medför förseningar",
+"text": "Tågen kör med reducerad hastighet vid Abrahamsberg i riktning mot innerstan på grund av ett tekniskt fel. Förseningar på upp till 8 minuter förekommer i båda riktningarna.\n\nTåg kan med kort varsel komma att ställas in. Var därför uppmärksam på utrop från föraren och informationen på tågens destinationsskyltar.\n\nPersonal är på plats för att åtgärda felet. Förseningarna beräknas pågå till cirka kl. 19.00.",
+"till": 1798473589
+},
+{
+"id": "14050002021144796",
+"fran": 1798473657,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798473620,
+1798474860
+]
+],
+"rubrik": "Reducerad hastighet medför förseningar",
+"text": "Tågen kör med reducerad hastighet vid Abrahamsberg i riktning mot innerstan på grund av ett tekniskt fel. Förseningar på upp till 8 minuter förekommer i båda riktningarna.\n\nTåg kan med kort varsel komma att ställas in. Var därför uppmärksam på utrop från föraren och informationen på tågens destinationsskyltar.\n\nPersonal är på plats för att åtgärda felet. Förseningarna beräknas pågå till cirka kl. 19.00.",
+"till": 1798474348
+},
+{
+"id": "14050002021147766",
+"fran": 1798474348,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798474333,
+1798477912
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans gröna linje 17, 18 och 19 på grund av tidigare tekniskt fel på banan.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1798476102
+}
+]
