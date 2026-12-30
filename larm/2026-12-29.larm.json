@@ -1,0 +1,208 @@
+[
+{
+"id": "14050002018455858",
+"fran": 1798498793,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1797495077,
+1798756200
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med våren 2027. ",
+"till": 1798585131
+},
+{
+"id": "14050002020227600",
+"fran": 1798498793,
+"linjer": [
+"11"
+],
+"stopp": [
+"3211000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798025008,
+1798633380
+]
+],
+"rubrik": "Avstängd hiss vid Solna centrum",
+"text": "En av hissarna vid Solna centrum, entrén mot Tvärbanan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot bussterminalen.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798585131
+},
+{
+"id": "14050002020741771",
+"fran": 1798498793,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1301000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798290642,
+1798927200
+]
+],
+"rubrik": "Avstängd hiss vid Vällingby",
+"text": "Hissen vid Vällingby, mellan plattfomen för tåg mot Hässelby strand och entrén mot Vällingbyplan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Lyckselevägen.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798585131
+},
+{
+"id": "14050002021323550",
+"fran": 1798546819,
+"linjer": [
+"10",
+"11"
+],
+"stopp": [
+"1051000",
+"1151000",
+"3031000",
+"3131000",
+"3161000",
+"3201000",
+"3211000",
+"3221000",
+"3231000",
+"3251000",
+"3261000",
+"3271000",
+"3411000",
+"3421000",
+"3431000",
+"3441000",
+"3451000",
+"3461000",
+"3471000",
+"3481000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798546803,
+1798550390
+]
+],
+"rubrik": "Förseningar och inställda avgångar",
+"text": "Förseningar och inställda avgångar för tunnelbanans blå linje 10 och 11 på grund av tidigare vagnfel.\n\nTåg kan med kort varsel byta destination, var uppmärksam på utrop från förare och tågens destinationsskyltar.",
+"till": 1798548851
+},
+{
+"id": "14050002021356698",
+"fran": 1798556137,
+"linjer": [
+"18"
+],
+"stopp": [
+"1881000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798556111,
+1799164440
+]
+],
+"rubrik": "Avstängd hiss vid Farsta strand",
+"text": "Hissen vid Farsta strand är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798585131
+},
+{
+"id": "14050002021426187",
+"fran": 1798576699,
+"linjer": [
+"13"
+],
+"stopp": [
+"2621000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798576641,
+1799188200
+]
+],
+"rubrik": "Avstängd hiss vid Örnsberg",
+"text": "Hissen vid Örnsberg är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798585131
+},
+{
+"id": "14050002021427879",
+"fran": 1798577300,
+"linjer": [
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798577235,
+1798583400
+]
+],
+"rubrik": "Tågen stannar inte vid Enskede gård",
+"text": "Tågen på tunnelbanans gröna linje 19 stannar inte vid Enskede gård på grund av strömavbrott. Hänvisning till närliggande stationer och alternativa resvägar.\n\nI övrigt kan förseningar och inställda avgångar förekomma.\n\nPrognos saknas.",
+"till": 1798578308
+},
+{
+"id": "14050002021430565",
+"fran": 1798578363,
+"linjer": [
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798578319,
+1798583400
+]
+],
+"rubrik": "Tågen stannar inte vid Enskede gård",
+"text": "Tågen på tunnelbanans gröna linje 19 stannar inte vid Enskede gård på grund av strömavbrott. Hänvisning till närliggande stationer och alternativa resvägar.\nFörstärkningsbussar trafikerar sträckan Globen och Sockenplan. \n\nI övrigt kan förseningar och inställda avgångar förekomma.\n\nPrognos saknas.",
+"till": 1798578967
+},
+{
+"id": "14050002021442509",
+"fran": 1798579215,
+"linjer": [
+"19"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798579130,
+1798582680
+]
+],
+"rubrik": "Tågen stannar åter vid Enskede gård",
+"text": "Tågen på tunnelbanans gröna linje 19 stannar åter vid Enskede gård efter tidigare strömavbrott.",
+"till": 1798580682
+}
+]
