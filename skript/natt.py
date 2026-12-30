@@ -108,6 +108,12 @@ def bygg(mapp, ut):
     if P:
         import start, era
         bas["start"] = start.bygg(P, E[0], bas["stn"]["t0"], {str(d) for d in era.eras()[1]}); print("börjar och tas ur:", len(bas["start"]["u"]), "tider")
+    try:
+        import trafik, era
+        bas["trf"] = trafik.norm(str(mapp), {k: v[0] for k, v in bas["pl"].items()}, bas["stn"]["t0"], {str(d) for d in era.eras()[1]})
+        print("normal trafik:", len(bas["trf"]["n"]), "delsträckor, dagar", bas["trf"]["d"])
+    except Exception as e:
+        print("Normal trafik kunde inte räknas:", type(e).__name__, str(e)[:200])
     import sido
     try:
         import era

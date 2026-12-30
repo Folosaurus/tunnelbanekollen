@@ -112,19 +112,79 @@ def spara(L, nu, st, spar):
     for i in [i for i, b in L.get("bitar", {}).items() if nu - b[-1][0] > 43200]: del L["bitar"][i]
 
 
+FG = {"0": "G", "1": "B", "2": "R"}
+
+
+def rorelser(L, nu, T, V, pl, st, glapp):
+    """vilka delsträckor som tåg faktiskt har kört, och var de vände. En passage räknas när tiden har gått och turen ligger kvar i flödet:
+    ställs turen in på vägen försvinner den innan. Vid stopp ligger nästa tur ofta kvar med tidtabellens tider fast tåget aldrig kom fram.
+    Ett tåg kan inte vara på två ställen: en tur räknas först när numrets förra tur är slut, och positionen måste stämma."""
+    if glapp or "kap" not in L: L.update(seg={}, sv={}, vd=[], mal={}, kap={}, segf=nu - 600)
+    G, B, W, M, C = L["seg"], L["sv"], L["vd"], L["mal"], L["kap"]
+    def kort(i, a, b, t, tur, t0):
+        f, c = B.get(i), C.get(i); h = c if c and c[2] != tur else f and [f[1], f[2]]
+        if f and t <= f[2]: return
+        # hann tåget från där det senast var till a? Annars är turen bara tidtabell
+        if h and h[0] != a and h[0] in st and a in st and ds(st[h[0]], st[a]) > max(0, t0 - h[1]) * 15 + 300 or h and t <= h[1]: return
+        k = FG[i[0]] + a + ">" + b; v = G.setdefault(k, [])
+        if not any(abs(t - x) < 40 for x in v): v.append(t)
+        if c and c[2] != tur:   # förra turen avbröts på vägen, och nu kör numret en annan tur: det vände där
+            y = a if a in c[3] else c[0]   # det kan ha hunnit någon station till innan det vände
+            if t - c[1] < 5400 and y not in SLUT: W.append([i, y, c[1], t])
+            del C[i]
+        elif f and f[1] == a and f[0] == b and t - f[2] < 5400 and a not in SLUT: W.append([i, a, f[2], t])   # kom från b till a och gick tillbaka mot b
+        B[i] = [a, b, t]
+    syns = {(i, tur) for i, tur, _, S in T if S}
+    for i, (K, tur, n) in list(M.items()):
+        if (i, tur) in syns: continue
+        # borta ur flödet: framme om tiden har gått, annars inställd på vägen. Räkna då in resten av stationerna
+        if K[-1][1] <= max(nu, n + 180):
+            for (a, t0), (b, t) in zip(K, K[1:]):
+                if a != b and t <= nu: kort(i, a, b, t, tur, t0)
+        else:
+            k = [x for x in K if x[1] <= n + 60]   # det sista som var säkert när turen senast syntes
+            if k: C[i] = [*k[-1], tur, [x[0] for x in K[len(k):]][:4]]
+        del M[i]
+    slut = {}
+    for i, tur, rel, S in sorted(T, key=lambda x: min([a or d for _, _, a, d in x[3] if a or d] or [0])):
+        if not tur or rel == 1 and len(S) < 2 or i[0] not in FG: continue
+        P = [(q, pl.get(s), a or d) for q, s, a, d in S if not (pl.get(s) or "").startswith("Kymlinge")]   # Kymlinge är ingen station
+        if not P: continue
+        e = slut.get(i, 0); slut[i] = max(e, P[-1][2])
+        for (q1, a, x1), (q2, b, x2) in zip(P, P[1:]):
+            if not a or not b or a == b or not 1 <= q2 - q1 <= 2 or not 0 < x2 <= nu or nu - x2 > 900 or x2 < e: continue
+            v = V.get(i)
+            if v and b in st and v[0] >= x2 and ds(v[2:4], st[b]) > (v[0] - x2) * 18 + 1500: continue
+            kort(i, a, b, x2, tur, x1 or x2)
+        # sista hållplatsen försvinner ur flödet direkt vid framkomst: minns den som gäller turen som körs nu
+        if len(P) > 1 and P[-1][2] > nu and nu >= e and (P[0][2] <= nu or P[0][0] > 1): M[i] = [[[n, t] for (_, n, t), (_, _, v) in zip(P, P[1:] + P[-1:]) if n and v > nu - 60][-40:], tur, nu]
+    for k in list(G):
+        G[k] = sorted(x for x in G[k] if nu - x < 3000)
+        if not G[k]: del G[k]
+    L["vd"] = [w for w in W if nu - w[3] < 10800]
+    for D, m in ((B, 7200), (C, 5400)):
+        for i in [i for i, f in D.items() if nu - f[2 if D is B else 1] > m]: del D[i]
+
+
 def vandningar(L, nu, T, pl, glapp):
     """dygnets vändningar: sista ankomst och nästa avgång från samma station.
     SL tar bort en tur några sekunder efter att den är klar. Därför sparas väntad ankomst och väntad nästa avgång vid varje titt,
     och vändningen skrivs in när tiden har passerat. Efter ett längre uppehåll börjar allt om, så att fel turer aldrig paras ihop."""
     if L.get("vver") != 2: L.update(vver=2, vand=[], vsist={}, vfran=nu, ank={}, nasta={}, kom={})
-    if glapp: L.update(ank={}, nasta={}, kom={}, vfran=nu)
+    if glapp or "kvar" not in L: L.update(ank={}, nasta={}, kom={}, vfran=nu, kvar=[], ut=[], gick={})
     K, N, C, W, Z = L["ank"], L["nasta"], L["kom"], L["vand"], L["vsist"]; tag = {}
     for i, tur, rel, S in T:
         if tur and rel != 1 and len(S) > 1: tag.setdefault(i, []).append((S[0][3] or S[0][2], S[-1][2] or S[-1][3], S, tur))
     def in_(i, d, s, tur):
         """tåget har gått på turen tur från hållplats s klockan d"""
-        c = C.pop(i, None)
-        if not c or c[2] == tur or not c[0] <= d or not pl.get(s) or pl.get(c[1]) != pl.get(s): return
+        c = C.pop(i, None); ny = L["gick"].get(i) != tur; L["gick"][i] = tur
+        if c and (c[2] == tur or not c[0] <= d or not pl.get(s) or pl.get(c[1]) != pl.get(s)):
+            # numret börjar om från en annan station: tåget som kom in står troligen kvar där det kom in
+            if c[2] != tur and pl.get(c[1]): L["kvar"].append([pl[c[1]], c[0], i])
+            c = None
+        if not c:
+            if ny and pl.get(s): L["ut"].append([pl[s], d, i])   # ett tåg som gick ut utan att ha kommit in
+            return
         n = pl[s]
         if d - c[0] < 3600: Z[n] = [c[0], d]   # senaste vändningen på varje station
         if n not in SLUT or d - c[0] >= 900: W.append([i, c[0], d, c[1], s, c[2], tur])
@@ -135,14 +195,19 @@ def vandningar(L, nu, T, pl, glapp):
         if i in N and N[i][0] <= nu and i in C and (not gar or gar[3] == N[i][2]) and C[i][2] != N[i][2]:
             d, s, t = N.pop(i); d = gar[0] if gar and gar[2][0][0] == 1 else d; in_(i, d, s, t)
         if gar:
-            if i in C and C[i][2] != gar[3]: in_(i, gar[0], gar[2][0][1], gar[3]) if gar[2][0][0] == 1 else C.pop(i)
+            if gar[2][0][0] == 1:
+                if i in C and C[i][2] != gar[3] or i not in C and L["gick"].get(i) != gar[3] and i not in K: in_(i, gar[0], gar[2][0][1], gar[3])
+            elif i in C and C[i][2] != gar[3]: C.pop(i)
+            L["gick"][i] = gar[3]
             K[i] = [gar[1], gar[2][-1][1], gar[3]]
         n = next((x for x in X if x[0] > nu and x[2][0][0] == 1), None)
         if n: N[i] = [n[0], n[2][0][1], n[3]]
         elif i in N and N[i][0] < nu - 1200: del N[i]
-        if i in C and nu - C[i][0] > 14400: del C[i]
+        if i in C and nu - C[i][0] > 72000: del C[i]
         if i in K and nu - K[i][0] > 3600: del K[i]
     L["vand"] = [w for w in W if nu - w[1] < 100800]
+    for k in ("kvar", "ut"): L[k] = [x for x in L[k] if nu - x[1] < 72000]
+    L["gick"] = {i: t for i, t in L["gick"].items() if i in tag}
 
 
 def steg(L, nu, V, T, A, st, pl):
@@ -207,13 +272,13 @@ def steg(L, nu, V, T, A, st, pl):
             x = f[2] or f[3]
             if f[0] <= 1 and x and x <= nu and x >= R[i]["a"] - 60: R[i]["ut"] = dict(t=x, s=f[1])
             elif f[0] > 1 and x and x <= nu and "ut" in R[i] and x >= R[i]["ut"]["t"]: R[i]["inn"] = dict(t=x, s=f[1])
-    if T: vandningar(L, nu, T, pl, glapp)
+    if T: vandningar(L, nu, T, pl, glapp); rorelser(L, nu, T, V, pl, st, glapp)
     # bara ankomster som ännu inte följts av en avgång: annars paras de ihop med fel tur i appen
     if T:
         C = L["kom"]
         for i in [i for i in R if i not in C or C[i][2] != R[i]["tur"]]: del R[i]
         for i, (a, s, tur) in C.items():
-            if i not in R: R[i] = dict(a=a, s=s, tur=tur)
+            if i not in R and nu - a < 14400: R[i] = dict(a=a, s=s, tur=tur)
     for i in [i for i, r in R.items() if nu - r["a"] > 14400]: del R[i]
     return L
 
