@@ -1,0 +1,192 @@
+[
+{
+"id": "14050002018455858",
+"fran": 1798585178,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [
+"2101000"
+],
+"orsak": 9,
+"effekt": 8,
+"giltig": [
+[
+1797495077,
+1798756200
+]
+],
+"rubrik": "Entré vid Östermalmstorg stängd",
+"text": "Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. \n\nEndast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.\n\nEntrén kommer att vara stängd till och med våren 2027. ",
+"till": 1798671554
+},
+{
+"id": "14050002020227600",
+"fran": 1798585178,
+"linjer": [
+"11"
+],
+"stopp": [
+"3211000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798025008,
+1798633380
+]
+],
+"rubrik": "Avstängd hiss vid Solna centrum",
+"text": "En av hissarna vid Solna centrum, entrén mot Tvärbanan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot bussterminalen.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798633333
+},
+{
+"id": "14050002020741771",
+"fran": 1798585178,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1301000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798290642,
+1798927200
+]
+],
+"rubrik": "Avstängd hiss vid Vällingby",
+"text": "Hissen vid Vällingby, mellan plattfomen för tåg mot Hässelby strand och entrén mot Vällingbyplan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Lyckselevägen.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798671554
+},
+{
+"id": "14050002021356698",
+"fran": 1798585178,
+"linjer": [
+"18"
+],
+"stopp": [
+"1881000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798556111,
+1799164440
+]
+],
+"rubrik": "Avstängd hiss vid Farsta strand",
+"text": "Hissen vid Farsta strand är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798671554
+},
+{
+"id": "14050002021426187",
+"fran": 1798585178,
+"linjer": [
+"13"
+],
+"stopp": [
+"2621000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798576641,
+1799188200
+]
+],
+"rubrik": "Avstängd hiss vid Örnsberg",
+"text": "Hissen vid Örnsberg är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798671554
+},
+{
+"id": "14050002021608751",
+"fran": 1798638774,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1121000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798638716,
+1799274600
+]
+],
+"rubrik": "Avstängd hiss vid Rådmansgatan",
+"text": "En av hissarna vid Rådmansgatan, entrén mot Handelshögskolan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Tegnérgatan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798671554
+},
+{
+"id": "14050002021688844",
+"fran": 1798661346,
+"linjer": [
+"17"
+],
+"stopp": [
+"1551000",
+"1601000",
+"1911000",
+"1921000",
+"1931000",
+"1941000",
+"1951000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798661328,
+1798664915
+]
+],
+"rubrik": "Trafikstörning på Gröna linjen",
+"text": "En trafikstörning har nyss inträffat på tunnelbanans gröna linje.\n\nOm du befinner dig på en station eller ombord på ett tåg: Var uppmärksam på högtalarutrop.\n\nVid behov kommer mer information att publiceras i SL-appen, på SL.se och de digitala skyltarna på station.",
+"till": 1798661469
+},
+{
+"id": "14050002021689196",
+"fran": 1798661469,
+"linjer": [
+"17"
+],
+"stopp": [
+"1011000",
+"1021000",
+"1051000",
+"1511000",
+"1521000",
+"1551000",
+"1601000",
+"1911000",
+"1921000",
+"1931000",
+"1941000",
+"1951000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798661456,
+1798664997
+]
+],
+"rubrik": "Stopp mellan Bagarmossen och Skarpnäck",
+"text": "Stopp mellan Bagarmossen och Skarpnäck i båda riktningarna för tunnelbanans gröna linje 17 på grund av vagnfel. I övrigt kan förseningar och inställda avgångar förekomma.\n\nHänvisning i till alternativa resvägar. Använd reseplaneraren för alternativa resvägar.\n\nTrafiken beräknas åter vara igång cirka kl. 21:15",
+"till": 1798661612
+}
+]
