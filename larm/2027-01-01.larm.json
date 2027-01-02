@@ -1,0 +1,226 @@
+[
+{
+"id": "14050002020741771",
+"fran": 1798757988,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1301000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798290642,
+1798927200
+]
+],
+"rubrik": "Avstängd hiss vid Vällingby",
+"text": "Hissen vid Vällingby, mellan plattfomen för tåg mot Hässelby strand och entrén mot Vällingbyplan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Lyckselevägen.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798844362
+},
+{
+"id": "14050002021356698",
+"fran": 1798757988,
+"linjer": [
+"18"
+],
+"stopp": [
+"1881000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798556111,
+1799164440
+]
+],
+"rubrik": "Avstängd hiss vid Farsta strand",
+"text": "Hissen vid Farsta strand är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798844362
+},
+{
+"id": "14050002021426187",
+"fran": 1798757988,
+"linjer": [
+"13"
+],
+"stopp": [
+"2621000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798576641,
+1799188200
+]
+],
+"rubrik": "Avstängd hiss vid Örnsberg",
+"text": "Hissen vid Örnsberg är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798844362
+},
+{
+"id": "14050002021608751",
+"fran": 1798757988,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1121000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798638716,
+1799274600
+]
+],
+"rubrik": "Avstängd hiss vid Rådmansgatan",
+"text": "En av hissarna vid Rådmansgatan, entrén mot Handelshögskolan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Tegnérgatan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798819502
+},
+{
+"id": "14050002021907560",
+"fran": 1798772374,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1511000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798772337,
+1799380620
+]
+],
+"rubrik": "Avstängd hiss vid Medborgarplatsen",
+"text": "En av hissarna vid Medborgarplatsen är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer.\n\nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798787322
+},
+{
+"id": "14050002021936135",
+"fran": 1798786639,
+"linjer": [
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798786331,
+1799447400
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan Gröna och Röda linjens plattformar och biljetthallen vid entrén mot Centralstationen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798788684
+},
+{
+"id": "14050002021949730",
+"fran": 1798792661,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 2,
+"effekt": 8,
+"giltig": [
+[
+1798792621,
+1798796213
+]
+],
+"rubrik": "Trafikstörning på Röda linjen",
+"text": "En trafikstörning har nyss inträffat på tunnelbanans röda linje.\n\nOm du befinner dig på en station eller ombord på ett tåg: Var uppmärksam på högtalarutrop.\n\nVid behov kommer mer information att publiceras i SL-appen, på SL.se och de digitala skyltarna på station.",
+"till": 1798792732
+},
+{
+"id": "14050002021951530",
+"fran": 1798793363,
+"linjer": [
+"13",
+"14"
+],
+"stopp": [],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798793086,
+1798796676
+]
+],
+"rubrik": "Enstaka förseningar och inställda avgångar",
+"text": "Enstaka förseningar och inställda avgångar kan förekomma för tunnelbanans röda linje 13 och 14 på grund av tidigare vagnfel.",
+"till": 1798794432
+},
+{
+"id": "14050002021980842",
+"fran": 1798807393,
+"linjer": [
+"13",
+"14",
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1051000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798807371,
+1799393460
+]
+],
+"rubrik": "Avstängd hiss vid T-Centralen",
+"text": "Hissen vid T-Centralen, mellan Gröna och Röda linjens plattformar och biljetthallen vid entrén mot Centralstationen, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till övriga entréer.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798815694
+},
+{
+"id": "14050002022003724",
+"fran": 1798819571,
+"linjer": [
+"17",
+"18",
+"19"
+],
+"stopp": [
+"1121000"
+],
+"orsak": 3,
+"effekt": 8,
+"giltig": [
+[
+1798819511,
+1799427840
+]
+],
+"rubrik": "Avstängd hiss vid Rådmansgatan",
+"text": "En av hissarna vid Rådmansgatan, entrén mot Tegnérgatan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Handelshögskolan.\n \nVi saknar prognos för när hissen åter kan vara i drift.\n\nHissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",
+"till": 1798844362
+}
+]
